@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="3190" viewBox="0 0 960 3190" role="img" aria-label="Claude Code v2.1.337" font-family="-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
-<rect x=".5" y=".5" width="959" height="3189" rx="12" fill="#fff" stroke="#e4e2dc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="3315" viewBox="0 0 960 3315" role="img" aria-label="Claude Code v2.1.339" font-family="-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
+<rect x=".5" y=".5" width="959" height="3314" rx="12" fill="#fff" stroke="#e4e2dc"/>
 <text x="20" y="30" font-size="13" fill="#6b6a66">Claude Code 最新版本</text>
-<text x="20" y="64" font-size="30" font-weight="600" fill="#c96442">v2.1.337</text>
-<text x="20" y="88" font-size="13" fill="#1f1f1f">2026-12-04 · 17:10 UTC</text>
+<text x="20" y="64" font-size="30" font-weight="600" fill="#c96442">v2.1.339</text>
+<text x="20" y="88" font-size="13" fill="#1f1f1f">2026-12-07 · 19:41 UTC</text>
 <text x="20" y="128" font-size="15" font-weight="600" fill="#1f1f1f">2026 年 12 月</text>
 <text x="83.1" y="155" font-size="12" fill="#6b6a66" text-anchor="middle">日</text>
 <text x="215.4" y="155" font-size="12" fill="#6b6a66" text-anchor="middle">一</text>
@@ -47,9 +47,8 @@
 <text x="570.1" y="240" font-size="10" fill="#8a5a00">修复 62</text>
 <rect x="611.9" y="229" width="42.8" height="15" rx="4" fill="#e2e0da"/>
 <text x="615.9" y="240" font-size="10" fill="#5f5e5a">其他 94</text>
-<rect x="682.4" y="168" width="124.3" height="82" rx="10" fill="#f3e3dc" stroke="#c96442" stroke-width="2"/>
+<rect x="681.9" y="167.5" width="125.3" height="83.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="688.4" y="189" font-size="13" fill="#1f1f1f" font-weight="600">4</text>
-<text x="701.7" y="188" font-size="10" font-weight="700" letter-spacing=".6" fill="#c96442">NEW</text>
 <rect x="769.6" y="174" width="31.1" height="18" rx="9" fill="#c96442"/><text x="785.1" y="187" font-size="11" fill="#fff" text-anchor="middle">120</text>
 <text x="688.4" y="207" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.337</tspan></text>
 <rect x="698.4" y="212" width="37.0" height="15" rx="4" fill="#c8e8d2"/>
@@ -62,183 +61,200 @@
 <text x="748.2" y="240" font-size="10" fill="#5f5e5a">其他 29</text>
 <rect x="814.2" y="167.5" width="125.3" height="83.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="820.7" y="189" font-size="13" fill="#6b6a66">5</text>
-<rect x="20.5" y="257.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="20.5" y="257.5" width="125.3" height="100.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="27.0" y="279" font-size="13" fill="#6b6a66">6</text>
-<rect x="152.8" y="257.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="159.3" y="279" font-size="13" fill="#6b6a66">7</text>
-<rect x="285.1" y="257.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="153.3" y="258" width="124.3" height="99" rx="10" fill="#f3e3dc" stroke="#c96442" stroke-width="2"/>
+<text x="159.3" y="279" font-size="13" fill="#1f1f1f" font-weight="600">7</text>
+<text x="172.6" y="278" font-size="10" font-weight="700" letter-spacing=".6" fill="#c96442">NEW</text>
+<rect x="240.4" y="264" width="31.1" height="18" rx="9" fill="#c96442"/><text x="256.0" y="277" font-size="11" fill="#fff" text-anchor="middle">123</text>
+<text x="159.3" y="297" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.339</tspan></text>
+<rect x="169.3" y="302" width="37.0" height="15" rx="4" fill="#c8e8d2"/>
+<text x="173.3" y="313" font-size="10" fill="#1d6b3f">新增 7</text>
+<rect x="209.3" y="302" width="42.8" height="15" rx="4" fill="#cddff7"/>
+<text x="213.3" y="313" font-size="10" fill="#1f5fb8">改进 16</text>
+<rect x="169.3" y="319" width="42.8" height="15" rx="4" fill="#f6e1ad"/>
+<text x="173.3" y="330" font-size="10" fill="#8a5a00">修复 29</text>
+<rect x="215.1" y="319" width="37.0" height="15" rx="4" fill="#f6cdc9"/>
+<text x="219.1" y="330" font-size="10" fill="#a32d2d">移除 2</text>
+<rect x="169.3" y="336" width="42.8" height="15" rx="4" fill="#e2e0da"/>
+<text x="173.3" y="347" font-size="10" fill="#5f5e5a">其他 69</text>
+<rect x="285.1" y="257.5" width="125.3" height="100.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="291.6" y="279" font-size="13" fill="#6b6a66">8</text>
-<rect x="417.4" y="257.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="417.4" y="257.5" width="125.3" height="100.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="423.9" y="279" font-size="13" fill="#6b6a66">9</text>
-<rect x="549.6" y="257.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="549.6" y="257.5" width="125.3" height="100.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="556.1" y="279" font-size="13" fill="#6b6a66">10</text>
-<rect x="681.9" y="257.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="681.9" y="257.5" width="125.3" height="100.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="688.4" y="279" font-size="13" fill="#6b6a66">11</text>
-<rect x="814.2" y="257.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="814.2" y="257.5" width="125.3" height="100.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="820.7" y="279" font-size="13" fill="#6b6a66">12</text>
-<rect x="20.5" y="335.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="27.0" y="357" font-size="13" fill="#6b6a66">13</text>
-<rect x="152.8" y="335.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="159.3" y="357" font-size="13" fill="#6b6a66">14</text>
-<rect x="285.1" y="335.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="291.6" y="357" font-size="13" fill="#6b6a66">15</text>
-<rect x="417.4" y="335.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="357" font-size="13" fill="#6b6a66">16</text>
-<rect x="549.6" y="335.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="556.1" y="357" font-size="13" fill="#6b6a66">17</text>
-<rect x="681.9" y="335.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="688.4" y="357" font-size="13" fill="#6b6a66">18</text>
-<rect x="814.2" y="335.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="820.7" y="357" font-size="13" fill="#6b6a66">19</text>
-<rect x="20.5" y="413.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="27.0" y="435" font-size="13" fill="#6b6a66">20</text>
-<rect x="152.8" y="413.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="159.3" y="435" font-size="13" fill="#6b6a66">21</text>
-<rect x="285.1" y="413.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="291.6" y="435" font-size="13" fill="#6b6a66">22</text>
-<rect x="417.4" y="413.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="435" font-size="13" fill="#6b6a66">23</text>
-<rect x="549.6" y="413.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="556.1" y="435" font-size="13" fill="#6b6a66">24</text>
-<rect x="681.9" y="413.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="688.4" y="435" font-size="13" fill="#6b6a66">25</text>
-<rect x="814.2" y="413.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="820.7" y="435" font-size="13" fill="#6b6a66">26</text>
-<rect x="20.5" y="491.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="27.0" y="513" font-size="13" fill="#6b6a66">27</text>
-<rect x="152.8" y="491.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="159.3" y="513" font-size="13" fill="#6b6a66">28</text>
-<rect x="285.1" y="491.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="291.6" y="513" font-size="13" fill="#6b6a66">29</text>
-<rect x="417.4" y="491.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="513" font-size="13" fill="#6b6a66">30</text>
-<rect x="549.6" y="491.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="556.1" y="513" font-size="13" fill="#6b6a66">31</text>
-<rect x="20" y="585" width="51" height="22" rx="5" fill="#c8e8d2"/><text x="28" y="600" font-size="12" fill="#1d6b3f">新增 5</text>
-<text x="28" y="627" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="627" font-size="12.5" fill="#1f1f1f">为 mod 的窗格添加了 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">overflowY="scroll"</tspan>，在 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">ui.key</tspan> 中添加了未绑定的和弦，为正在运行的 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Progress</tspan> 添加了微调器，并在 mod 的 Markdown 中添加了可点击的文件路径</text>
-<text x="28" y="647" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="647" font-size="12.5" fill="#1f1f1f">在终端中添加了“<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin</tspan> install &lt;git地址&gt;”：输入或粘贴<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git@</tspan>、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">https://</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">owner/repo</tspan>地址来安装插件并立即使用</text>
-<text x="28" y="667" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="667" font-size="12.5" fill="#1f1f1f">为模组添加了图片卡：在终端中，<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Button</tspan>可以将<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Box</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Image</tspan>元素作为一个控件</text>
-<text x="28" y="687" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="687" font-size="12.5" fill="#1f1f1f">在挂钩接收的 MCP 服务器详细信息中添加了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">built_in</tspan>：Claude Desktop 将其设置在自己的服务器上，其中一些服务器运行命令或控制计算机</text>
-<text x="28" y="707" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="707" font-size="12.5" fill="#1f1f1f">为桌面、云和远程控制会话中的运行技能添加了“在后台运行”，第三方提供商除外；其 frontmatter 中的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">background: false</tspan>使其保持在对话中</text>
-<rect x="20" y="721" width="58" height="22" rx="5" fill="#cddff7"/><text x="28" y="736" font-size="12" fill="#1f5fb8">改进 22</text>
-<text x="28" y="763" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="763" font-size="12.5" fill="#1f1f1f">改进了终端、桌面应用程序和 VS Code 会话以及<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan>的内存使用</text>
-<text x="28" y="783" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="783" font-size="12.5" fill="#1f1f1f">改进了网关、云提供商和自托管运行器上的自动模式：当其安全检查被拒绝或可能被阻止时，克劳德或会话的错误会这样说明以及谁可以修复它</text>
-<text x="28" y="803" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="803" font-size="12.5" fill="#1f1f1f">改进了对途中损坏的流式回复的检测，因此在不完整的输入上运行的工具调用更少</text>
-<text x="28" y="823" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="823" font-size="12.5" fill="#1f1f1f">改进了第三方提供商压缩后或遥测或功能标志关闭后的 MCP 工具调用：Claude 现在知道它已加载哪些工具并可以再次加载它们</text>
-<text x="28" y="843" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="843" font-size="12.5" fill="#1f1f1f">改进了单击路径时显示的文件：它滚动到末尾，ctrl+x 选项卡可让您通过键盘滚动并关闭它，回复中的路径仅在可以打开的位置加下划线</text>
-<text x="28" y="863" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="863" font-size="12.5" fill="#1f1f1f">改进的 mod 窗格：选项卡保持其滚动位置，不适合的选项卡会被计数（<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">+5 more</tspan>），并且当文本字段具有焦点时 PgUp 和 PgDn 滚动</text>
-<text x="28" y="883" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="883" font-size="12.5" fill="#1f1f1f">改进了通过<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude plugin install</tspan>在另一个终端或通过 SessionStart 挂钩安装的插件：打开的会话现在可以在没有<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/reload-plugins</tspan>的情况下加载它们</text>
-<text x="28" y="903" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="903" font-size="12.5" fill="#1f1f1f">改进了许多对话框中的关键提示：一个顺序和措辞，第一个 Ctrl+C 说明第二个的作用</text>
-<text x="28" y="923" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="923" font-size="12.5" fill="#1f1f1f">改进了自动模式，可以在更多会话中阅读“是”等简短回复以及克劳德的问题，包括远程控制以及团队和企业云会话</text>
-<text x="28" y="943" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="943" font-size="12.5" fill="#1f1f1f">改进了权限提示的间距和措辞：shell 命令和计划模式更短，命令集分开</text>
-<text x="28" y="963" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="963" font-size="12.5" fill="#1f1f1f">改进了代码模式脚本进行多次 MCP 调用的长全屏会话中的内存使用情况</text>
-<text x="28" y="983" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="983" font-size="12.5" fill="#1f1f1f">将对话中的大多数警告、错误和通知更改为以 ∷ 标记开头，以便更容易将它们与 Claude 的回复区分开来</text>
-<text x="28" y="1003" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1003" font-size="12.5" fill="#1f1f1f">更改了“claude 插件配置”、“claude 插件安装 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--config</tspan>” 和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin install</tspan>，以拒绝您的组织阻止的插件的选项</text>
-<text x="28" y="1023" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1023" font-size="12.5" fill="#1f1f1f">更改了 ← 和 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/background</tspan> 以在您保存的登录名属于另一个组织时拒绝从 shell 中使用 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_OAUTH_TOKEN</tspan> 的会话</text>
-<text x="28" y="1043" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1043" font-size="12.5" fill="#1f1f1f">更改了提示上方的数字快捷方式，例如调查的数字快捷方式，以忽略粘贴或从历史记录中调用的数字；它以文本形式保留在提示中</text>
-<text x="28" y="1063" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1063" font-size="12.5" fill="#1f1f1f">更改了企业管理控制台组织的登录方式，以保留计算机的托管允许规则和默认模式及其状态行和 MCP 服务器列表，除非控制台有自己的</text>
-<text x="28" y="1083" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1083" font-size="12.5" fill="#1f1f1f">更改了 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan> 和 SDK 运行，以在自动模式无法检查操作时以 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">is_error: true</tspan> 结束并退出 1；设置<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</tspan>以选择退出</text>
-<text x="28" y="1103" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1103" font-size="12.5" fill="#1f1f1f">更改了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">allowedMcpServers</tspan>以不再阻止 Claude Code 自己的 Artifacts 服务器； <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">deniedMcpServers</tspan> 和您组织的 Artifacts 设置仍然有效</text>
-<text x="28" y="1123" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1123" font-size="12.5" fill="#1f1f1f">更改了将终端窗口带到前面的单击，以便在全屏模式下也对指针下的选项卡、代理行或建议进行操作</text>
-<text x="28" y="1143" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1143" font-size="12.5" fill="#1f1f1f">更改了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">←</tspan>以在清空提示或浏览提示历史记录后立即按第一次打开代理视图，而不是要求第二次按</text>
-<text x="28" y="1163" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1163" font-size="12.5" fill="#1f1f1f">更改了自托管运行器，以在主机请求其他模型提供者、默认为计划或接受编辑模式或在托管设置中禁止自动模式时告知 Anthropic 的服务</text>
-<text x="28" y="1183" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1183" font-size="12.5" fill="#1f1f1f">更改对话框以减少行数：文本字段没有边框，输出样式和主题菜单更加紧凑</text>
-<rect x="20" y="1197" width="58" height="22" rx="5" fill="#f6e1ad"/><text x="28" y="1212" font-size="12" fill="#8a5a00">修复 64</text>
-<text x="28" y="1239" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1239" font-size="12.5" fill="#1f1f1f">修复了更多克劳德和工件发布提示在其他人可以打开工件时将工件称为私有的情况</text>
-<text x="28" y="1259" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1259" font-size="12.5" fill="#1f1f1f">修复了 Claude 在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git status</tspan>速度慢的文件夹中压缩后丢失 git 分支和状态的问题</text>
-<text x="28" y="1279" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1279" font-size="12.5" fill="#1f1f1f">修复了从 Claude 的回复中复制的多行命令，在 shell 模式下粘贴时其左边距无法正确运行</text>
-<text x="28" y="1299" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1299" font-size="12.5" fill="#1f1f1f">修复了长粘贴的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">!</tspan>命令在再次粘贴以展开后运行两次</text>
-<text x="28" y="1319" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1319" font-size="12.5" fill="#1f1f1f">修复了在语法突出显示关闭的情况下显示带有选项卡或数千个小块的长差异时的冻结问题</text>
-<text x="28" y="1339" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1339" font-size="12.5" fill="#1f1f1f">修复了后台会话在启动缓慢时重新启动时出现“会话未响应”的问题</text>
-<text x="28" y="1359" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1359" font-size="12.5" fill="#1f1f1f">修复了工作树会话和子代理拒绝命名路径或分支的命令，例如<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">tests/eval</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">x/source</tspan></text>
-<text x="28" y="1379" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1379" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/loop</tspan>和其他仅会话计划任务在分叉仍处于打开状态的会话后运行两次的问题</text>
-<text x="28" y="1399" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1399" font-size="12.5" fill="#1f1f1f">修复了克劳德代码在第一个提示之前被杀死后留在会话列表中的空远程控制会话</text>
-<text x="28" y="1419" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1419" font-size="12.5" fill="#1f1f1f">修复了会话名称拆分波斯语、乌尔都语或印地语单词以及以零宽度连接符或非连接符连接表情符号的问题</text>
-<text x="28" y="1439" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1439" font-size="12.5" fill="#1f1f1f">修复了云和自托管会话，告诉 Claude 工作流程在重新启动后丢失，此时可以在不重新运行已完成的代理的情况下恢复工作流程</text>
-<text x="28" y="1459" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1459" font-size="12.5" fill="#1f1f1f">修复了当队友有自己的水平时，进程中队友的旋转器显示领先者的努力，以及以领先者的努力运行的回合之间的压实度</text>
-<text x="28" y="1479" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1479" font-size="12.5" fill="#1f1f1f">修复了当 git 的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">color.ui</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">color.diff</tspan>为<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">always</tspan>时<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/diff</tspan>显示“无差异内容”而不是文件更改的问题</text>
-<text x="28" y="1499" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1499" font-size="12.5" fill="#1f1f1f">修复了外部编辑器 (Ctrl+G) 打开或 Claude Code 暂停 (Ctrl+Z) 时语音听写保持不变的问题</text>
-<text x="28" y="1519" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1519" font-size="12.5" fill="#1f1f1f">修复了当 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--allowedTools</tspan> 或 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--tools</tspan> 包含旧工具名称或裸露的 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">*</tspan> 时启动停止的问题，并且某些列表在退出时打印的恢复命令被拒绝（2.1.333 中的回归）</text>
-<text x="28" y="1539" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1539" font-size="12.5" fill="#1f1f1f">修复了使用限制的云会话，为每个新通知发送拒绝的请求</text>
-<text x="28" y="1559" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1559" font-size="12.5" fill="#1f1f1f">修复了从 Terminal.app 附加的后台会话在发送通知时触发 macOS 提示以控制终端的问题</text>
-<text x="28" y="1579" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1579" font-size="12.5" fill="#1f1f1f">修复了在 Anthropic 企业管理控制台中管理的组织的 Amazon Bedrock 代理<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/login</tspan>后被拒绝的消息：Claude Code 现在可以重新启动进入对话</text>
-<text x="28" y="1599" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1599" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude auth login</tspan>在令牌更新缓慢后丢失新登录的情况</text>
-<text x="28" y="1619" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1619" font-size="12.5" fill="#1f1f1f">修复了 macOS 上的计算机无法键入以换行符结尾的多行文本的问题</text>
-<text x="28" y="1639" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1639" font-size="12.5" fill="#1f1f1f">修复了 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/feedback</tspan>、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/bug</tspan> 和 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/share</tspan> 停留在“正在提交报告...”并在无法构建报告时丢失您输入的内容的问题</text>
-<text x="28" y="1659" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1659" font-size="12.5" fill="#1f1f1f">修复了当监视结束时已停止等待监视器监视的后台子代理不会在终端中唤醒的问题</text>
-<text x="28" y="1679" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1679" font-size="12.5" fill="#1f1f1f">修复了从 VS Code、Claude Desktop 或远程控制登录到 MCP 服务器时删除另一个会话已存储的仍在工作的登录信息的问题</text>
-<text x="28" y="1699" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1699" font-size="12.5" fill="#1f1f1f">修复了 Claude Code 在包含您的电子邮件地址和 SEC 网站链接时拒绝通过 MCP 工具发送电子邮件、消息和日历邀请的问题</text>
-<text x="28" y="1719" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1719" font-size="12.5" fill="#1f1f1f">修复了当名称包含非英文字母（例如 Report.txt）时，Claude 在云会话中无法按名称识别附加文件的问题</text>
-<text x="28" y="1739" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1739" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/feedback</tspan>忽略对其答案的点击，提出发送太大的成绩单，并且没有说明您选择的成绩单何时被遗漏的问题</text>
-<text x="28" y="1759" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1759" font-size="12.5" fill="#1f1f1f">修复了 IDE 扩展和桌面应用程序的只读帮助程序进程在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/list-agents</tspan>和“claudeagents”中显示为会话并接受无人阅读的消息</text>
-<text x="28" y="1779" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1779" font-size="12.5" fill="#1f1f1f">修复了 Windows 上的命令在负载较重的计算机上退出时有时会比 Claude Code 的寿命更长的问题</text>
-<text x="28" y="1799" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1799" font-size="12.5" fill="#1f1f1f">修复了一些菜单、对话框和调查忽略打开后按下的按键的问题</text>
-<text x="28" y="1819" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1819" font-size="12.5" fill="#1f1f1f">修复了从代理视图返回、使用<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/tui</tspan>或恢复会话后在全屏模式下压缩之前的消息消失的问题</text>
-<text x="28" y="1839" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1839" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/code-review</tspan>跳过某些 REVIEW.md 规则的问题：超过 150,000 字节，位于名称中带有方括号或括号的文件夹中，有时位于大型存储库的每个文件夹中</text>
-<text x="28" y="1859" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1859" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin help</tspan>关闭时不将其命令列表留在屏幕上的问题</text>
-<text x="28" y="1879" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1879" font-size="12.5" fill="#1f1f1f">修复了在选项卡、链接、建议或代理行出现后，或者在列表中按“N more”后，全屏模式下的点击被忽略的问题</text>
-<text x="28" y="1899" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1899" font-size="12.5" fill="#1f1f1f">修复了意外错误后<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin tag</tspan>挂在“准备标签...”上，并将其报告的部分内容绘制为 Markdown 的问题</text>
-<text x="28" y="1919" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1919" font-size="12.5" fill="#1f1f1f">修复了自绘制屏幕后 MCP 服务器发生更改时<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/mcp</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin</tspan>中的启用、禁用和清除身份验证出错的问题</text>
-<text x="28" y="1939" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1939" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/desktop</tspan>在转录保存关闭时退出并丢失对话的问题；它还命名了 Claude Desktop 不会使用的启动标志</text>
-<text x="28" y="1959" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1959" font-size="12.5" fill="#1f1f1f">修复了传送远程控制会话打开空会话而不是说没有任何内容可复制的问题</text>
-<text x="28" y="1979" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1979" font-size="12.5" fill="#1f1f1f">修复了当<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude</tspan>在另一个 Claude 代码会话打开的终端中运行时退出时丢失的对话</text>
-<text x="28" y="1999" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1999" font-size="12.5" fill="#1f1f1f">修复了桌面应用程序“代码”选项卡中的只读侧聊天，告诉 Claude CLAUDE.md 和规则文件不再存在</text>
-<text x="28" y="2019" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2019" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin</tspan>使用页面遗漏了插件技能的问题：它现在列出了它们并像技能列表一样计算它们的上下文成本</text>
-<text x="28" y="2039" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2039" font-size="12.5" fill="#1f1f1f">修复了当服务器在启动时限制第二个请求时，MCP 服务器（测试版）的技能会消失的问题</text>
-<text x="28" y="2059" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2059" font-size="12.5" fill="#1f1f1f">修复了当回合在克劳德回复开始之前被取消时，后台会话在重新启动后再次运行回合的问题</text>
-<text x="28" y="2079" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2079" font-size="12.5" fill="#1f1f1f">修复了 LLM 网关后面的 Artifact 工具的登录错误，告诉人们取消设置其会话所需的凭据</text>
-<text x="28" y="2099" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2099" font-size="12.5" fill="#1f1f1f">修复了当韩语、俄语或类似键盘打开时，Mac 上的计算机使用选择所有文本而不是粘贴、复制或保存的问题</text>
-<text x="28" y="2119" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2119" font-size="12.5" fill="#1f1f1f">修复了克劳德在全屏模式之外工作时，Ctrl+R 在打开的斜杠命令屏幕后面启动提示历史记录搜索的问题</text>
-<text x="28" y="2139" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2139" font-size="12.5" fill="#1f1f1f">修复了后台子代理等待自己的命令或监视器时触发的“克劳德正在等待您的输入”通知（anthropics/claude-code#98373）</text>
-<text x="28" y="2159" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2159" font-size="12.5" fill="#1f1f1f">修复了当重启后再次运行较早的消息时，云会话会丢失自上次压缩以来的消息</text>
-<text x="28" y="2179" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2179" font-size="12.5" fill="#1f1f1f">修复了当 API 拒绝顾问模型时每条消息的对话都会失败的问题；现在无需顾问即可重试请求</text>
-<text x="28" y="2199" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2199" font-size="12.5" fill="#1f1f1f">修复了新建的工件页面，用于记录定时条目（例如剂量或喂食），从而节省页面加载时间而不是条目时间；早期构建的页面仍然可以</text>
-<text x="28" y="2219" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2219" font-size="12.5" fill="#1f1f1f">修复了未启用最新 Opus 模型时在无头运行中 Amazon Bedrock (Mantle) 上<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--model default</tspan>失败的问题</text>
-<text x="28" y="2239" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2239" font-size="12.5" fill="#1f1f1f">修复了云中编辑和“克劳德远程控制”会话在文件名包含括号或星号时显示另一个文件的更改的差异</text>
-<text x="28" y="2259" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2259" font-size="12.5" fill="#1f1f1f">修复了设置了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC</tspan>时丢失的终端标题：每个终端标题都接受一个模型请求，而<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_DISABLE_TERMINAL_TITLE</tspan>会阻止它们（</text>
-<text x="38" y="2276" font-size="12.5" fill="#1f1f1f">anthropics/claude-code#106307）</text>
-<text x="28" y="2296" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2296" font-size="12.5" fill="#1f1f1f">修复了 VS Code 终端中的 Claude Code 在窗口重新加载后与编辑器保持断开连接的问题，并且在重新加载或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/clear</tspan>后不再听到新的编辑器错误</text>
-<text x="28" y="2316" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2316" font-size="12.5" fill="#1f1f1f">修复了 Ctrl+C 两次从思维模式选择器退出克劳德代码而不是关闭选择器的问题</text>
-<text x="28" y="2336" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2336" font-size="12.5" fill="#1f1f1f">修复了自动模式在安全检查无法运行时拒绝 VS Code、桌面应用程序的“代码”选项卡和后台代理中的操作的问题：Claude 现在要求您批准其中的大部分操作</text>
-<text x="28" y="2356" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2356" font-size="12.5" fill="#1f1f1f">修复了登录企业管理控制台组织的 Claude 应用程序网关的人员缺少支出限制警告以及<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/usage</tspan>中缺少限制的问题</text>
-<text x="28" y="2376" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2376" font-size="12.5" fill="#1f1f1f">修复了当语言设置包含某个区域（例如“葡萄牙语（巴西）”或“巴西葡萄牙语”）时语音听写回落为英语的问题</text>
-<text x="28" y="2396" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2396" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin</tspan>在关闭计算机时不告诉您使用无法保存的问题</text>
-<text x="28" y="2416" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2416" font-size="12.5" fill="#1f1f1f">修复了删除<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin</tspan>中的市场，在删除被拒绝时关闭其插件，或卸载确认未列出的插件的问题</text>
-<text x="28" y="2436" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2436" font-size="12.5" fill="#1f1f1f">修复了当挂钩仍在运行并且 mod 重新绘制时，按、键入文本或选择 mod 按钮、链接、字段或列表会丢失的问题</text>
-<text x="28" y="2456" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2456" font-size="12.5" fill="#1f1f1f">修复了克劳德更改文件夹后，在回复中单击文件路径时显示“无法读取文件”的问题</text>
-<text x="28" y="2476" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2476" font-size="12.5" fill="#1f1f1f">修复了由于对话中较早的消息被标记而导致后来的消息被阻止的许多情况</text>
-<text x="28" y="2496" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2496" font-size="12.5" fill="#1f1f1f">修复了放弃在长消息深处开始的文字记录视图（<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">ctrl+o</tspan>）中进行搜索时发生的崩溃</text>
-<text x="28" y="2516" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2516" font-size="12.5" fill="#1f1f1f">修复了全屏模式下的文字记录搜索有时会报告匹配项而不滚动到它的问题</text>
-<rect x="20" y="2530" width="58" height="22" rx="5" fill="#e2e0da"/><text x="28" y="2545" font-size="12" fill="#5f5e5a">其他 29</text>
-<text x="28" y="2572" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2572" font-size="12.5" fill="#1f1f1f">自托管运行器：修复了当 git 在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--push-outcome-on-release</tspan>下拒绝推送分支时恢复的会话没有分支的问题，除非本地分支有未推送的提交</text>
-<text x="28" y="2592" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2592" font-size="12.5" fill="#1f1f1f">Windows：修复了 Git Bash 中长 Bash 命令被缩短的问题，并改进了错误注释和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">cd</tspan>到临时文件夹中、在 Bedrock、Vertex、Foundry、网关登录以及遥测关闭的情况下的问题</text>
-<text x="28" y="2612" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2612" font-size="12.5" fill="#1f1f1f">自托管运行器：将重新打开的会话更改为在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--release-idle-session-min</tspan>处释放（如果时间更早），无需运行任何内容； <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">ready_idle_sessions</tspan> 指标对此类会话进行计数</text>
-<text x="28" y="2632" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2632" font-size="12.5" fill="#1f1f1f">[VSCode] 在同一面板中等待在另一个会话后面的会话的通知中添加了一个“查看”按钮</text>
-<text x="28" y="2652" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2652" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了会话调查在发送失败时丢失键入的注释并感谢您的问题</text>
-<text x="28" y="2672" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2672" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了许多权限卡、消息框、差异图标和对话框（例如 MCP 服务器和管理插件）忽略按键或单击的情况</text>
-<text x="28" y="2692" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2692" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在命令输出、差异和权限卡中显示为代码或标记为异常的普通文本：颜色、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">wsl.exe</tspan>文本、换行符以及新外观中的制表符和大引号</text>
-<text x="28" y="2712" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2712" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在远程窗口中切换选项卡后，以及在新外观中，在 Claude 工作时关闭菜单或从 Open diff 快速返回后，键入内容无法到达消息框的问题</text>
-<text x="28" y="2732" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2732" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了保存的会话隐藏在您选择不信任的文件夹中以及遗漏日志末尾的崩溃错误</text>
-<text x="28" y="2752" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2752" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在移动或重新加载繁忙的聊天面板后，“正在加载...”在某些会话中停留数秒的问题，并使得当 VS Code 在繁忙的计算机上启动时会话列表加载得更快</text>
-<text x="28" y="2772" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2772" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了某些会话中丢失的面板部分，主要是新外观：工具行、链接工具提示、停止命令的输出和后台代理的步骤</text>
-<text x="28" y="2792" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2792" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了语音听写在快速停止并使用 SoX 或 arecord 重新启动后使麦克风保持打开状态，以及在某些 Mac 上第一个窗口中缺少其按钮的问题</text>
-<text x="28" y="2812" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2812" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了 Escape 在问题的“其他”字段中不执行任何操作，并且编辑卡未说明您何时在其 diff 选项卡中更改编辑的问题</text>
-<text x="28" y="2832" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2832" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了有关缺少登录到组织网关时提示<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/login</tspan>的错误，该错误不会在面板中启动它，并在组织设置无法加载时添加“重试”</text>
-<text x="28" y="2852" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2852" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在回复权限提示、单击对话、使用“查找”或关闭对话框后光标跳转到未发送消息的开头的问题</text>
-<text x="28" y="2872" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2872" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了编辑器选项卡中的聊天在编辑移动所选行后发送旧行号以供选择的问题</text>
-<text x="28" y="2892" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2892" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在更新登录时重新加载或关闭窗口或选项卡后在 Windows 上注销的大多数情况</text>
-<text x="28" y="2912" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2912" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了屏幕阅读器在返回会话时缺少等待提示，或者在加载保存的会话时缺少回复，以及按下某些链接后 VoiceOver 离开面板的问题</text>
-<text x="28" y="2932" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2932" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了从侧边栏加载打开的云会话时显示空白聊天的问题</text>
-<text x="28" y="2952" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2952" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在 ripgrep 丢失或超时时输入 @ 菜单后文件搜索堆积并导致 CPU 繁忙的问题</text>
-<text x="28" y="2972" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2972" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了标签中包含代码、地址或括号的图表，以新外观显示其来源</text>
-<text x="28" y="2992" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2992" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了 Windows 上当 Enter 跟在死键后面时消息的最后一个字符丢失的问题，例如美国国际键盘上的引号</text>
-<text x="28" y="3012" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3012" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了单击会话时会话跳转到会话列表顶部的问题</text>
-<text x="28" y="3032" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3032" font-size="12.5" fill="#1f1f1f">[VSCode] 改进了新外观：会话视图遵循 VS Code 自己的列表，标题栏中包含“新会话”和“新组”，并且大多数工具文本只能通过“在编辑器中打开”在编辑器中打开</text>
-<text x="28" y="3052" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3052" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了建议的差异：保存一个接受编辑而无需先单击，并且其接受和拒绝图标立即显示在 Claude 选项卡旁边</text>
-<text x="28" y="3072" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3072" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了权限请求，使其在停止使用打开的菜单后立即显示，而不是最多 20 秒后显示，除非正在使用屏幕阅读器</text>
-<text x="28" y="3092" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3092" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">vscode://anthropic.claude-code/open</tspan> 链接以再次接受超过 5,000 个字符的提示</text>
-<text x="28" y="3112" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3112" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了插件安装，仅询问没有默认值的必需选项，保存后没有重新启动横幅</text>
-<text x="28" y="3132" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3132" font-size="12.5" fill="#1f1f1f">[VSCode] 删除了在新外观中读取和搜索的权限卡中有关在项目外部读取的警告</text>
-<line x1="20" x2="940" y1="3154" y2="3154" stroke="#e4e2dc"/>
-<text x="20" y="3174" font-size="11" fill="#6b6a66">全部 120 条 → gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.337</text>
+<rect x="20.5" y="364.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="27.0" y="386" font-size="13" fill="#6b6a66">13</text>
+<rect x="152.8" y="364.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="159.3" y="386" font-size="13" fill="#6b6a66">14</text>
+<rect x="285.1" y="364.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="291.6" y="386" font-size="13" fill="#6b6a66">15</text>
+<rect x="417.4" y="364.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="423.9" y="386" font-size="13" fill="#6b6a66">16</text>
+<rect x="549.6" y="364.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="556.1" y="386" font-size="13" fill="#6b6a66">17</text>
+<rect x="681.9" y="364.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="688.4" y="386" font-size="13" fill="#6b6a66">18</text>
+<rect x="814.2" y="364.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="820.7" y="386" font-size="13" fill="#6b6a66">19</text>
+<rect x="20.5" y="442.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="27.0" y="464" font-size="13" fill="#6b6a66">20</text>
+<rect x="152.8" y="442.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="159.3" y="464" font-size="13" fill="#6b6a66">21</text>
+<rect x="285.1" y="442.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="291.6" y="464" font-size="13" fill="#6b6a66">22</text>
+<rect x="417.4" y="442.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="423.9" y="464" font-size="13" fill="#6b6a66">23</text>
+<rect x="549.6" y="442.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="556.1" y="464" font-size="13" fill="#6b6a66">24</text>
+<rect x="681.9" y="442.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="688.4" y="464" font-size="13" fill="#6b6a66">25</text>
+<rect x="814.2" y="442.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="820.7" y="464" font-size="13" fill="#6b6a66">26</text>
+<rect x="20.5" y="520.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="27.0" y="542" font-size="13" fill="#6b6a66">27</text>
+<rect x="152.8" y="520.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="159.3" y="542" font-size="13" fill="#6b6a66">28</text>
+<rect x="285.1" y="520.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="291.6" y="542" font-size="13" fill="#6b6a66">29</text>
+<rect x="417.4" y="520.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="423.9" y="542" font-size="13" fill="#6b6a66">30</text>
+<rect x="549.6" y="520.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="556.1" y="542" font-size="13" fill="#6b6a66">31</text>
+<rect x="20" y="614" width="51" height="22" rx="5" fill="#c8e8d2"/><text x="28" y="629" font-size="12" fill="#1d6b3f">新增 7</text>
+<text x="28" y="656" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="656" font-size="12.5" fill="#1f1f1f">将 Haiku 5.5 添加到 Bedrock、Vertex 和 Foundry 上的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/model</tspan></text>
+<text x="28" y="676" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="676" font-size="12.5" fill="#1f1f1f">在与开始时不同的帐户或组织上继续对话之前，在终端中添加了提示，并提供退出、更改登录名或在副本中继续的选项</text>
+<text x="28" y="696" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="696" font-size="12.5" fill="#1f1f1f">在“此会话属于另一个帐户”对话框中添加了“不再询问”选项，并使用 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1</tspan> 关闭该对话框 (anthropics/claude-code#113656)</text>
+<text x="28" y="716" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="716" font-size="12.5" fill="#1f1f1f">在代码模式中添加了远程控制、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/background</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/fork</tspan></text>
+<text x="28" y="736" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="736" font-size="12.5" fill="#1f1f1f">添加了查看实时输出以在远程控制会话中运行命令</text>
+<text x="28" y="756" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="756" font-size="12.5" fill="#1f1f1f">添加了一条警告，表明自动模式的内置安全检查正在结束，在直接或通过网关连接到 Anthropic 的会话中，并且不会获得替代它的服务器端检查</text>
+<text x="28" y="776" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="776" font-size="12.5" fill="#1f1f1f">添加了关于在自动模式的内置安全检查结束后编辑工具输入的挂钩、直接或通过网关连接到 Anthropic 的会话将会发生什么变化的警告</text>
+<rect x="20" y="790" width="58" height="22" rx="5" fill="#cddff7"/><text x="28" y="805" font-size="12" fill="#1f5fb8">改进 16</text>
+<text x="28" y="832" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="832" font-size="12.5" fill="#1f1f1f">改进的子代理启动：克劳德现在不太可能在没有询问的情况下选择比你的会话更昂贵的模型</text>
+<text x="28" y="852" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="852" font-size="12.5" fill="#1f1f1f">改进了内存使用，特别是在包含大量文件的文件夹中，例如主文件夹</text>
+<text x="28" y="872" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="872" font-size="12.5" fill="#1f1f1f">改进了克劳德的多项选择题：输入任何选项即可用自己的话回答，Esc 会将您输入的内容移动到提示符处</text>
+<text x="28" y="892" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="892" font-size="12.5" fill="#1f1f1f">改进了直接连接到 Anthropic 时在回复期间切换到自动模式的功能：更少的剩余编辑和命令需要批准</text>
+<text x="28" y="912" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="912" font-size="12.5" fill="#1f1f1f">改进了当服务器错误切断响应时 Vertex 和 Foundry 的恢复：<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan>和子代理现在在重试之间等待并重试直至重试限制</text>
+<text x="28" y="932" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="932" font-size="12.5" fill="#1f1f1f">更改了每个平台的二进制文件以提前编译；它们忽略<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">BUN_INSPECT</tspan>和大多数<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">BUN_OPTIONS</tspan>标志，并且在 Linux 和 macOS 上需要至少 540 KB 的堆栈限制</text>
+<text x="28" y="952" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="952" font-size="12.5" fill="#1f1f1f">更改了权限提示和问题，以便在您有未发送的消息时等待：发送、清除或隐藏它 (Ctrl+S) 来回答</text>
+<text x="28" y="972" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="972" font-size="12.5" fill="#1f1f1f">更改远程控制默认打开前在终端中询问；管理员仍然可以使用 MDM 中的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">remoteControlAtStartup</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">managed-settings.json</tspan>将其打开</text>
+<text x="28" y="992" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="992" font-size="12.5" fill="#1f1f1f">更改了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">disableRemoteControl</tspan>的读取方式：要将远程控制恢复到现在关闭的位置，请从设置文件中删除<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">disableRemoteControl: true</tspan></text>
+<text x="28" y="1012" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1012" font-size="12.5" fill="#1f1f1f">更改了自动模式，以便在安全检查无法运行时在更多情况下询问您，而不是拒绝：有关操作以及沙盒命令尝试访问的新主机</text>
+<text x="28" y="1032" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1032" font-size="12.5" fill="#1f1f1f">更改了对从本地市场文件夹加载的插件的编辑，以默认首先询问并接受编辑模式</text>
+<text x="28" y="1052" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1052" font-size="12.5" fill="#1f1f1f">将 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/plugin install &lt;name&gt;@&lt;marketplace&gt;</tspan> 更改为在您键入时立即在用户范围内安装，而不是打开详细信息屏幕</text>
+<text x="28" y="1072" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1072" font-size="12.5" fill="#1f1f1f">更改了打开的会话以自行加载新安装的插件，而不是询问或等待<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/reload-plugins</tspan></text>
+<text x="28" y="1092" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1092" font-size="12.5" fill="#1f1f1f">更改了在代码模式关闭的情况下恢复代码模式会话：它通常会永久转移到普通工具而不是被拒绝</text>
+<text x="28" y="1112" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1112" font-size="12.5" fill="#1f1f1f">更改了在启用 Bash 沙箱的情况下在公司代理后面发送 HTTP 挂钩的方式；在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">sandbox.network.allowedDomains</tspan>中列出每个钩子的主机</text>
+<text x="28" y="1132" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1132" font-size="12.5" fill="#1f1f1f">将启动时有关组织托管设置的问题更改为在“不，退出 Claude Code”时打开</text>
+<rect x="20" y="1146" width="58" height="22" rx="5" fill="#f6e1ad"/><text x="28" y="1161" font-size="12" fill="#8a5a00">修复 29</text>
+<text x="28" y="1188" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1188" font-size="12.5" fill="#1f1f1f">修复了工作树被删除的问题，尽管工作刚刚保存在其中，工作流程正在其中运行，或者会话已在其中启动</text>
+<text x="28" y="1208" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1208" font-size="12.5" fill="#1f1f1f">修复了编辑重写以混合 CRLF 和 LF 的文件结尾的每一行</text>
+<text x="28" y="1228" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1228" font-size="12.5" fill="#1f1f1f">修复了当连接断开且克劳德无法完成时部分显示的回复消失的问题</text>
+<text x="28" y="1248" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1248" font-size="12.5" fill="#1f1f1f">修复了暂停后或恢复会话后的第一条消息偶尔会发送两次并计入两次使用情况的问题</text>
+<text x="28" y="1268" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1268" font-size="12.5" fill="#1f1f1f">修复了休息后的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/btw</tspan>，使您的下一条消息再次为整个对话付费；它现在遵循<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">promptCacheTtl</tspan>，而不是<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">subagentPromptCacheTtl</tspan></text>
+<text x="28" y="1288" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1288" font-size="12.5" fill="#1f1f1f">修复了重复计划任务在恢复或重新启动后跳过运行，并在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">*/11</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">*/55</tspan>分钟计划上触发额外时间的问题</text>
+<text x="28" y="1308" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1308" font-size="12.5" fill="#1f1f1f">修复了项目路径较长时对话不会保存在加密的 Linux 主文件夹中的问题</text>
+<text x="28" y="1328" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1328" font-size="12.5" fill="#1f1f1f">修复了您在权限提示时粘贴、听写或输入日语、中文或韩语的文本丢失的问题：它现在会转到您的消息中</text>
+<text x="28" y="1348" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1348" font-size="12.5" fill="#1f1f1f">修复了 Ctrl+C 和 Ctrl+D 在权限提示下、MCP 服务器表单和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude setup-token</tspan>中不执行任何操作的问题：按两次，它们现在取消或退出</text>
+<text x="28" y="1368" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1368" font-size="12.5" fill="#1f1f1f">修复了更多菜单、列表和表单在打开后忽略按键和单击，以及 Windows 上的后台会话执行相同操作的问题</text>
+<text x="28" y="1388" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1388" font-size="12.5" fill="#1f1f1f">修复了当慢速连接中断时逐行发送的多行粘贴</text>
+<text x="28" y="1408" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1408" font-size="12.5" fill="#1f1f1f">修复了压缩后重新打开的全屏会话中的 Page Up 跳过消息的问题</text>
+<text x="28" y="1428" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1428" font-size="12.5" fill="#1f1f1f">修复了鼠标滚轮滚动列表和面板时指针在全屏状态下未结束的问题</text>
+<text x="28" y="1448" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1448" font-size="12.5" fill="#1f1f1f">修复了 Linux 上 VS Code 和 JetBrains 终端中全屏单击鼠标中键粘贴两次的问题</text>
+<text x="28" y="1468" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1468" font-size="12.5" fill="#1f1f1f">修复了在命令的第一秒内按下 Ctrl+B 时不会将命令移动到后台的问题</text>
+<text x="28" y="1488" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1488" font-size="12.5" fill="#1f1f1f">修复了手机上过早出现的使用限制警告，并且对于使用积分无法覆盖的团队和企业成员来说，终端中从未出现过该警告</text>
+<text x="28" y="1508" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1508" font-size="12.5" fill="#1f1f1f">修复了删除单位的数字环境变量：<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">64k</tspan>现在表示 64000，而像<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">60s</tspan>这样的持续时间将被忽略，而不是读为 60</text>
+<text x="28" y="1528" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1528" font-size="12.5" fill="#1f1f1f">修复了某些用<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">=</tspan>编写的标志中<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~</tspan>未展开的问题，例如<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--settings=~/settings.json</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--debug-file=~/debug.log</tspan></text>
+<text x="28" y="1548" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1548" font-size="12.5" fill="#1f1f1f">修复了 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/add-dir</tspan>、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/cd</tspan> 和 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/export</tspan> 不接受引用或拖入路径的问题</text>
+<text x="28" y="1568" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1568" font-size="12.5" fill="#1f1f1f">修复了 Markdown 文件的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan>导入在逗号或句点后面时未加载的问题，以及<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">@agent-name</tspan>提及在句点后面时被忽略的问题</text>
+<text x="28" y="1588" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1588" font-size="12.5" fill="#1f1f1f">修复了当<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">$EDITOR</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">$VISUAL</tspan>包含引号时外部编辑器无法在 macOS 和 Linux 上打开的问题</text>
+<text x="28" y="1608" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1608" font-size="12.5" fill="#1f1f1f">修复了 MCP 提示命令拆分带引号的参数，以及 Claude 在失败的 MCP 工具结果中看不到图像的问题</text>
+<text x="28" y="1628" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1628" font-size="12.5" fill="#1f1f1f">修复了克劳德将编辑内容与其其他文件一起发送到页面时被拒绝的工件更新</text>
+<text x="28" y="1648" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1648" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/code-review</tspan>显示“无效工具参数”的问题，而不是在标签太长时接受其发现结果</text>
+<text x="28" y="1668" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1668" font-size="12.5" fill="#1f1f1f">修复了当回合结束且没有文本时，停止钩子会在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">last_assistant_message</tspan>中接收较早回合的回复</text>
+<text x="28" y="1688" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1688" font-size="12.5" fill="#1f1f1f">修复了克劳德在发送到同一台计算机上的另一个会话的消息丢失时没有被告知的问题，因为该会话在阅读之前就结束了</text>
+<text x="28" y="1708" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1708" font-size="12.5" fill="#1f1f1f">修复了桌面应用程序在重新启动、睡眠或使用限制后自动“继续”在手机和 claude.ai 上显示为您自己的消息并启用远程控制的问题</text>
+<text x="28" y="1728" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1728" font-size="12.5" fill="#1f1f1f">修复了在您按“停止云会话中的所有任务”后，克劳德自行开始回复的问题</text>
+<text x="28" y="1748" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1748" font-size="12.5" fill="#1f1f1f">修复了当 stdin 是没有任何连接的命名管道时<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude --bg</tspan>在 Windows 上崩溃的问题； <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">-p</tspan> 现在会发出警告，stream-json 输入会出现错误</text>
+<rect x="20" y="1762" width="51" height="22" rx="5" fill="#f6cdc9"/><text x="28" y="1777" font-size="12" fill="#a32d2d">移除 2</text>
+<text x="28" y="1804" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1804" font-size="12.5" fill="#1f1f1f">删除了自动模式在第一次在工作目录之外读取之前的一次性问题； <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">permissions.blockReadsOutsideWorkingDirectories</tspan> 仍然阻止此类读取</text>
+<text x="28" y="1824" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1824" font-size="12.5" fill="#1f1f1f">从终端中克劳德的问题中删除了选项预览和“谈论这个”行</text>
+<rect x="20" y="1838" width="58" height="22" rx="5" fill="#e2e0da"/><text x="28" y="1853" font-size="12" fill="#5f5e5a">其他 69</text>
+<text x="28" y="1880" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1880" font-size="12.5" fill="#1f1f1f">Mods：向<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">$.model.complete</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">$.model.stream</tspan>添加了消息、工具和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">from</tspan>选项； <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">from</tspan> 从缓存的前缀继续对话</text>
+<text x="28" y="1900" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1900" font-size="12.5" fill="#1f1f1f">自托管运行器：添加了无法复制主机配置时的启动警告；在下次更新之前修复原因</text>
+<text x="28" y="1920" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1920" font-size="12.5" fill="#1f1f1f">远程控制：修复了更改并使用默认分支而不是会话工作树所在的分支创建 PR</text>
+<text x="28" y="1940" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1940" font-size="12.5" fill="#1f1f1f">远程控制：修复了当您将最后一个答案作为消息输入时，在问题卡上选择的答案丢失的问题</text>
+<text x="28" y="1960" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1960" font-size="12.5" fill="#1f1f1f">远程控制：修复了当您在 claude.ai/code 上关注会话时，使用<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/goal</tspan>设置的目标不显示的问题</text>
+<text x="28" y="1980" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1980" font-size="12.5" fill="#1f1f1f">Windows：修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.claude.json</tspan>在云驱动器中仅在线且无法读取时被替换为默认设置的问题</text>
+<text x="28" y="2000" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2000" font-size="12.5" fill="#1f1f1f">Windows：修复了 VS Code 中工作树被拒绝的问题；他们现在使用主结帐的信任、自动内存和 MCP 服务器，因此必须再次添加您在工作树中添加的服务器</text>
+<text x="28" y="2020" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2020" font-size="12.5" fill="#1f1f1f">自托管运行器：修复了当令牌在几分钟内无法更新时运行会话结束以及会话无法在 SHA-256 git 存储库上启动的问题</text>
+<text x="28" y="2040" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2040" font-size="12.5" fill="#1f1f1f">恢复了 2.1.337 修复，以解决云会话中在使用限制下重复拒绝请求的问题，因为它可能会使 Claude 在您按下“停止”后再次启动</text>
+<text x="28" y="2060" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2060" font-size="12.5" fill="#1f1f1f">Linux：更改了 Claude Code 需要启动的内容：在 7 GB 以下的某些 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">ulimit -d</tspan> 值下，或者在 Rosetta 下作为 x64 且其缓存开启时，它可能无法以 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">vm.overcommit_memory=2</tspan> </text>
+<text x="38" y="2077" font-size="12.5" fill="#1f1f1f">启动</text>
+<text x="28" y="2097" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2097" font-size="12.5" fill="#1f1f1f">macOS：更改了计算机使用要求 macOS 14 或更高版本，并拒绝 Claude 桌面应用程序拒绝的应用程序列表中的应用程序</text>
+<text x="28" y="2117" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2117" font-size="12.5" fill="#1f1f1f">Windows：将 Claude Code 的临时路径更改为长名称，其中<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">%TEMP%</tspan>具有短名称 (8.3)；命名短路径的钩子和权限规则也应该命名长路径</text>
+<text x="28" y="2137" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2137" font-size="12.5" fill="#1f1f1f">Mods：将 mod 自己的代码更改为无需 JIT 即可运行，因此繁重的计算需要更长的时间</text>
+<text x="28" y="2157" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2157" font-size="12.5" fill="#1f1f1f">自托管运行器：更改（破坏）<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--trust-workspace false</tspan>：更新之前，将会话所需的允许规则、文件夹（完整路径）、沙箱主机和模型放入主机的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">settings.json</tspan>中</text>
+<text x="28" y="2177" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2177" font-size="12.5" fill="#1f1f1f">自托管运行器：更改（破坏）如何从 Kubernetes ConfigMap 或 Secret 读取只读配置：在更新之前检查其设置、规则、钩子和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">env</tspan></text>
+<text x="28" y="2197" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2197" font-size="12.5" fill="#1f1f1f">自托管运行器：更改了 Kubernetes 安装的配置：挂钩脚本需要 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">defaultMode: 0755</tspan>，并且将配置链接或复制到会话中的步骤应该仅添加不存在的文件</text>
+<text x="28" y="2217" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2217" font-size="12.5" fill="#1f1f1f">自托管运行器：更改了使用<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--proxy-authorization-*</tspan>和 Bash 沙箱发送 HTTP 挂钩的方式；在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">sandbox.network.allowedDomains</tspan>中列出每个钩子的主机</text>
+<text x="28" y="2237" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2237" font-size="12.5" fill="#1f1f1f">自托管运行器：更改了包装器脚本必须传递的变量：固定列表现在需要<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">SESSION_INGRESS_URL</tspan>、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_RUNNER_API_BASE_URL</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_RUNNER_FORWARDER_ORIGIN</tspan></text>
+<text x="28" y="2257" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2257" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了新安装以在面板的新外观中启动；要返回，请在设置中关闭<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claudeCode.newLook</tspan></text>
+<text x="28" y="2277" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2277" font-size="12.5" fill="#1f1f1f">[VSCode] 新外观添加了建议任务：Claude 可以建议后续任务，一键在新会话中启动它</text>
+<text x="28" y="2297" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2297" font-size="12.5" fill="#1f1f1f">[VSCode] 在新外观的聊天中添加了“查找”功能，使用 Ctrl+F（macOS 上为 Cmd+F）</text>
+<text x="28" y="2317" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2317" font-size="12.5" fill="#1f1f1f">[VSCode] 添加了一种方法，让 Claude 在您询问或主题明显发生变化时以新外观重命名其会话</text>
+<text x="28" y="2337" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2337" font-size="12.5" fill="#1f1f1f">[VSCode] 在新外观中添加了表单，用于应答要求您输入的 MCP 服务器</text>
+<text x="28" y="2357" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2357" font-size="12.5" fill="#1f1f1f">[VSCode] 向新外观添加了切换到下一个或上一个会话的命令，并转到下一个或上一个提示</text>
+<text x="28" y="2377" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2377" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了当您在 Claude 要求编辑文件时键入文件时，Claude 的编辑从打开的文件中丢失或在下次保存时丢失的大多数情况</text>
+<text x="28" y="2397" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2397" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了当 Claude 在 VS Code 的合并编辑器打开时读取文件时，合并冲突的双方都会从文件中丢失的问题</text>
+<text x="28" y="2417" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2417" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了窗口重新加载时丢失排队消息（它们返回时未发送）、切换会话时开始的答案以及关闭选项卡时 Claude 未完成的回复</text>
+<text x="28" y="2437" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2437" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了当 Claude Code 意外停止时排队消息丢失以及信任文件夹后消息保持未发送的问题</text>
+<text x="28" y="2457" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2457" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">UserPromptSubmit</tspan>挂钩运行时停止它时消息丢失的问题</text>
+<text x="28" y="2477" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2477" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在丢失远程连接或崩溃后窗口重新加载时聊天选项卡不会返回的问题：现在会提供重新打开它们的通知</text>
+<text x="28" y="2497" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2497" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了当另一个扩展使用相同命令名称时 Claude Code 无法启动的大多数情况</text>
+<text x="28" y="2517" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2517" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了更新删除窗口正在运行的版本后打开聊天失败的问题</text>
+<text x="28" y="2537" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2537" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了一个权限提示或对话框中的错误，导致整个聊天面板在重新加载之前无法使用</text>
+<text x="28" y="2557" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2557" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在选择模型或模式、关闭会话历史记录或在新窗口中打开克劳德的侧边栏后输入的文本丢失或登陆编辑器的问题</text>
+<text x="28" y="2577" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2577" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了克劳德建议的编辑从您正在输入的文件中获取键盘的大多数情况</text>
+<text x="28" y="2597" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2597" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了权限提示忽略前半秒的点击，并在您选择“是”或按 Esc 时丢失输入的单词的问题</text>
+<text x="28" y="2617" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2617" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了在另一个会话的差异或计划旁边显示的权限请求</text>
+<text x="28" y="2637" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2637" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了建议的差异：接受一项更改也会将其他更改标记为已接受的相同文本，并且在新外观中，关闭选项卡会拒绝编辑</text>
+<text x="28" y="2657" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2657" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了远程窗口（SSH、WSL、开发容器）中的回复仅在完成后才出现的问题；正如克劳德所写，它们现在显示</text>
+<text x="28" y="2677" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2677" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了远程窗口中的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">localhost</tspan>链接打开您自己计算机的端口而不是转发的端口</text>
+<text x="28" y="2697" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2697" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了会话列表中缺少的会话：Claude 移入工作树的会话以及仅从其他会话获取消息的会话</text>
+<text x="28" y="2717" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2717" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了“倒带”在长时间会话中仅列出最新提示，以及“分叉”和“倒带”删除提示的图像和文件的问题</text>
+<text x="28" y="2737" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2737" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了云会话在加载时没有“取消”按钮，并且在打开它们时不显示等待您回答的问题</text>
+<text x="28" y="2757" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2757" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了远程控制在窗口重新加载时结束的问题，并且已完成的回复在打开时显示为仍在工作几秒钟</text>
+<text x="28" y="2777" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2777" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了回复中的文件链接打开另一个工作区文件夹的同名文件，或者说文件位于代理工作树中时已被移动或删除的问题</text>
+<text x="28" y="2797" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2797" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了后台代理在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/clear</tspan>用其步骤填充新聊天后继续运行并在代理地图中丢失的问题</text>
+<text x="28" y="2817" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2817" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了粘贴为图片的电子表格单元格、附加的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.jsonl</tspan>、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.tf</tspan>和其他文本文件被拒绝以及 Windows 上的 Excel 附加的 CSV 文件丢失重音字母的问题</text>
+<text x="28" y="2837" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2837" font-size="12.5" fill="#1f1f1f">[VSCode] 修复@文件菜单丢失其他工作区文件夹中的文件，以及未安装 ripgrep 时丢失文件和文件夹的问题</text>
+<text x="28" y="2857" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2857" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了语音听写在缓慢按下麦克风后立即停止的问题，并且如果在 Claude Code 开始时停止，则会丢失单词</text>
+<text x="28" y="2877" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2877" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了 Windows 集成终端中听写工具和 Shift+Insert 不会向 Claude Code 中插入任何内容的问题</text>
+<text x="28" y="2897" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2897" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了无法打开绕过权限时按住 Shift+Tab 的问题，并允许自动模式关闭的规则在权限规则对话框中丢失</text>
+<text x="28" y="2917" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2917" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了回复中显示为键入代码的长公式和矩阵，以及显示克劳德编写的其他数字的编号列表</text>
+<text x="28" y="2937" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2937" font-size="12.5" fill="#1f1f1f">[VSCode] 以新的外观改进了@文件列表：它现在列出了工作区之外的文件，以查找<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">@~/</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">@../</tspan>等路径，并查找带有空格的名称</text>
+<text x="28" y="2957" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2957" font-size="12.5" fill="#1f1f1f">[VSCode] 以新的外观改进了会话列表：搜索还可以在消息中查找文本，并且菜单具有会话的“删除”和组的“存档会话”</text>
+<text x="28" y="2977" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2977" font-size="12.5" fill="#1f1f1f">[VSCode] 改进了启动：当其他扩展启动时，新的或重新打开的会话的消息框会更快出现</text>
+<text x="28" y="2997" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2997" font-size="12.5" fill="#1f1f1f">[VSCode] 提高了 Claude 编辑文件然后运行命令时的速度：命令通常不再等待编辑器查找问题</text>
+<text x="28" y="3017" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3017" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了在新外观中倒带会话以在同一选项卡中继续，并在存档副本中包含后续消息</text>
+<text x="28" y="3037" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3037" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了新外观中的向上键以保留草稿，而不是用早期的提示替换它</text>
+<text x="28" y="3057" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3057" font-size="12.5" fill="#1f1f1f">[VSCode] 也更改了让 Claude 从终端工作的快捷方式。在 Windows 上，终端中的程序不再接收 Alt+Y</text>
+<text x="28" y="3077" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3077" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/effort</tspan>，没有级别来打开具有 Effort 滑块的模型选择器</text>
+<text x="28" y="3097" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3097" font-size="12.5" fill="#1f1f1f">[网络上的克劳德代码] 将复制会话 ID 添加到云和远程控制会话的会话菜单中</text>
+<text x="28" y="3117" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3117" font-size="12.5" fill="#1f1f1f">[网络上的克劳德代码] 修复了一些云会话无法在使用 Git SHA-256 对象格式的存储库上启动的问题</text>
+<text x="28" y="3137" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3137" font-size="12.5" fill="#1f1f1f">[网络上的克劳德代码]修复了一些云会话在其启动的分支被删除时无法重新打开的问题；如果会话被推送，它们现在会在会话自己的分支上开始</text>
+<text x="28" y="3157" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3157" font-size="12.5" fill="#1f1f1f">[Claude 网页代码] 修复了当无法从 GitHub 获取 Pull 请求时，一些由新的 Pull 请求触发的计划任务运行无法启动的问题；现在重试提取</text>
+<text x="28" y="3177" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3177" font-size="12.5" fill="#1f1f1f">[网络上的克劳德代码] 修复了在隐藏 Anthropic 托管环境的组织中提供添加云环境的计划任务表单，其中保存新环境失败的问题</text>
+<text x="28" y="3197" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3197" font-size="12.5" fill="#1f1f1f">[网络上的 Claude 代码] 修复了 Claude 无法将名为 .github 的存储库添加到大多数正在运行的云会话的问题</text>
+<text x="28" y="3217" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3217" font-size="12.5" fill="#1f1f1f">[网络上的克劳德代码] 改进了云会话无法克隆 GitHub 存储库时的错误：现在可以将单点登录、IP 允许列表或缺少 GitHub 连接列为原因</text>
+<text x="28" y="3237" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3237" font-size="12.5" fill="#1f1f1f">[远程控制] 在 claude.ai/code 上为新会话添加了一个文件夹选择器，以从运行“claude Remote-control”的子文件夹中启动（需要 Claude Code v2.1.334 或更高版本）</text>
+<text x="28" y="3257" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3257" font-size="12.5" fill="#1f1f1f">[Claude Tag] 修复了具有 Claude Tag Admin 权限的会员在活动页面上出现“无法加载预定工作”的问题；他们现在可以查看、暂停、恢复和删除频道的计划任务</text>
+<line x1="20" x2="940" y1="3279" y2="3279" stroke="#e4e2dc"/>
+<text x="20" y="3299" font-size="11" fill="#6b6a66">全部 123 条 → gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.339</text>
 </svg>
