@@ -207,8 +207,8 @@
   },
   {
    "type": "improved",
-   "en": "Changed `--add-dir` directories to register plugin marketplaces only once that directory's own trust dialog has been accepted",
-   "zh": "仅在接受该目录自己的信任对话框后，更改`--add-dir`目录以注册插件市场"
+   "en": "Changed `--add-dir` directories to contribute `extraKnownMarketplaces`, and in interactive sessions `enabledPlugins`, only once that directory's own trust dialog has been accepted",
+   "zh": "更改了`--add-dir`目录以贡献`extraKnownMarketplaces`，并且在交互式会话中`enabledPlugins`，只有在该目录自己的信任对话框被接受后"
   },
   {
    "type": "improved",
