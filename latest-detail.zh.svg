@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="2945" viewBox="0 0 960 2945" role="img" aria-label="Claude Code v2.1.348" font-family="-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
-<rect x=".5" y=".5" width="959" height="2944" rx="12" fill="#fff" stroke="#e4e2dc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="775" viewBox="0 0 960 775" role="img" aria-label="Claude Code v2.1.350" font-family="-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
+<rect x=".5" y=".5" width="959" height="774" rx="12" fill="#fff" stroke="#e4e2dc"/>
 <text x="20" y="30" font-size="13" fill="#6b6a66">Claude Code 最新版本</text>
-<text x="20" y="64" font-size="30" font-weight="600" fill="#c96442">v2.1.348</text>
-<text x="20" y="88" font-size="13" fill="#1f1f1f">2026-12-15 · 17:10 UTC</text>
+<text x="20" y="64" font-size="30" font-weight="600" fill="#c96442">v2.1.350</text>
+<text x="20" y="88" font-size="13" fill="#1f1f1f">2026-12-16 · 19:16 UTC</text>
 <text x="20" y="128" font-size="15" font-weight="600" fill="#1f1f1f">2026 年 12 月</text>
 <text x="83.1" y="155" font-size="12" fill="#6b6a66" text-anchor="middle">日</text>
 <text x="215.4" y="155" font-size="12" fill="#6b6a66" text-anchor="middle">一</text>
@@ -127,9 +127,9 @@
 <text x="748.2" y="330" font-size="10" fill="#5f5e5a">其他 31</text>
 <rect x="814.2" y="257.5" width="125.3" height="100.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="820.7" y="279" font-size="13" fill="#6b6a66">12</text>
-<rect x="20.5" y="364.5" width="125.3" height="83.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="20.5" y="364.5" width="125.3" height="132.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="27.0" y="386" font-size="13" fill="#6b6a66">13</text>
-<rect x="152.8" y="364.5" width="125.3" height="83.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="152.8" y="364.5" width="125.3" height="132.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="159.3" y="386" font-size="13" fill="#1f1f1f" font-weight="600">14</text>
 <rect x="240.4" y="371" width="31.1" height="18" rx="9" fill="#c96442"/><text x="256.0" y="384" font-size="11" fill="#fff" text-anchor="middle">109</text>
 <text x="159.3" y="404" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.347</tspan></text>
@@ -141,9 +141,8 @@
 <text x="173.3" y="437" font-size="10" fill="#8a5a00">修复 37</text>
 <rect x="215.1" y="426" width="42.8" height="15" rx="4" fill="#e2e0da"/>
 <text x="219.1" y="437" font-size="10" fill="#5f5e5a">其他 35</text>
-<rect x="285.6" y="365" width="124.3" height="82" rx="10" fill="#f3e3dc" stroke="#c96442" stroke-width="2"/>
+<rect x="285.1" y="364.5" width="125.3" height="132.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="291.6" y="386" font-size="13" fill="#1f1f1f" font-weight="600">15</text>
-<text x="313.2" y="385" font-size="10" font-weight="700" letter-spacing=".6" fill="#c96442">NEW</text>
 <rect x="372.7" y="371" width="31.1" height="18" rx="9" fill="#c96442"/><text x="388.3" y="384" font-size="11" fill="#fff" text-anchor="middle">104</text>
 <text x="291.6" y="404" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.348</tspan></text>
 <rect x="301.6" y="409" width="37.0" height="15" rx="4" fill="#c8e8d2"/>
@@ -154,149 +153,56 @@
 <text x="305.6" y="437" font-size="10" fill="#8a5a00">修复 52</text>
 <rect x="347.4" y="426" width="42.8" height="15" rx="4" fill="#e2e0da"/>
 <text x="351.4" y="437" font-size="10" fill="#5f5e5a">其他 34</text>
-<rect x="417.4" y="364.5" width="125.3" height="83.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="386" font-size="13" fill="#6b6a66">16</text>
-<rect x="549.6" y="364.5" width="125.3" height="83.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="417.9" y="365" width="124.3" height="131" rx="10" fill="#f3e3dc" stroke="#c96442" stroke-width="2"/>
+<text x="423.9" y="386" font-size="13" fill="#1f1f1f" font-weight="600">16</text>
+<text x="445.4" y="385" font-size="10" font-weight="700" letter-spacing=".6" fill="#c96442">NEW</text>
+<rect x="511.4" y="371" width="24.8" height="18" rx="9" fill="#c96442"/><text x="523.8" y="384" font-size="11" fill="#fff" text-anchor="middle">88</text>
+<text x="423.9" y="404" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.350</tspan></text>
+<rect x="433.9" y="409" width="37.0" height="15" rx="4" fill="#f6e1ad"/>
+<text x="437.9" y="420" font-size="10" fill="#8a5a00">修复 1</text>
+<text x="423.9" y="436" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.349</tspan></text>
+<rect x="433.9" y="441" width="37.0" height="15" rx="4" fill="#c8e8d2"/>
+<text x="437.9" y="452" font-size="10" fill="#1d6b3f">新增 4</text>
+<rect x="473.9" y="441" width="42.8" height="15" rx="4" fill="#cddff7"/>
+<text x="477.9" y="452" font-size="10" fill="#1f5fb8">改进 15</text>
+<rect x="433.9" y="458" width="42.8" height="15" rx="4" fill="#f6e1ad"/>
+<text x="437.9" y="469" font-size="10" fill="#8a5a00">修复 40</text>
+<rect x="479.7" y="458" width="37.0" height="15" rx="4" fill="#f6cdc9"/>
+<text x="483.7" y="469" font-size="10" fill="#a32d2d">移除 1</text>
+<rect x="433.9" y="475" width="42.8" height="15" rx="4" fill="#e2e0da"/>
+<text x="437.9" y="486" font-size="10" fill="#5f5e5a">其他 27</text>
+<rect x="549.6" y="364.5" width="125.3" height="132.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="556.1" y="386" font-size="13" fill="#6b6a66">17</text>
-<rect x="681.9" y="364.5" width="125.3" height="83.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="681.9" y="364.5" width="125.3" height="132.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="688.4" y="386" font-size="13" fill="#6b6a66">18</text>
-<rect x="814.2" y="364.5" width="125.3" height="83.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="814.2" y="364.5" width="125.3" height="132.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="820.7" y="386" font-size="13" fill="#6b6a66">19</text>
-<rect x="20.5" y="454.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="27.0" y="476" font-size="13" fill="#6b6a66">20</text>
-<rect x="152.8" y="454.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="159.3" y="476" font-size="13" fill="#6b6a66">21</text>
-<rect x="285.1" y="454.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="291.6" y="476" font-size="13" fill="#6b6a66">22</text>
-<rect x="417.4" y="454.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="476" font-size="13" fill="#6b6a66">23</text>
-<rect x="549.6" y="454.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="556.1" y="476" font-size="13" fill="#6b6a66">24</text>
-<rect x="681.9" y="454.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="688.4" y="476" font-size="13" fill="#6b6a66">25</text>
-<rect x="814.2" y="454.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="820.7" y="476" font-size="13" fill="#6b6a66">26</text>
-<rect x="20.5" y="532.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="27.0" y="554" font-size="13" fill="#6b6a66">27</text>
-<rect x="152.8" y="532.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="159.3" y="554" font-size="13" fill="#6b6a66">28</text>
-<rect x="285.1" y="532.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="291.6" y="554" font-size="13" fill="#6b6a66">29</text>
-<rect x="417.4" y="532.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="554" font-size="13" fill="#6b6a66">30</text>
-<rect x="549.6" y="532.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="556.1" y="554" font-size="13" fill="#6b6a66">31</text>
-<rect x="20" y="626" width="51" height="22" rx="5" fill="#c8e8d2"/><text x="28" y="641" font-size="12" fill="#1d6b3f">新增 5</text>
-<text x="28" y="668" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="668" font-size="12.5" fill="#1f1f1f">在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">UserPromptSubmit</tspan>挂钩的输入中添加了“附件”：随提示发送的图像和文档，以及每个图像的文件路径</text>
-<text x="28" y="688" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="688" font-size="12.5" fill="#1f1f1f">添加了在全屏模式下选择文本和打开链接的键：空提示下的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Shift+Left</tspan>显示可供选择的光标，<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Ctrl+]</tspan>打开其下方的链接</text>
-<text x="28" y="708" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="708" font-size="12.5" fill="#1f1f1f">添加了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP</tspan>：设置后，<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan>将从最新的良好备份中恢复损坏的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~/.claude.json</tspan>，而不是退出</text>
-<text x="28" y="728" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="728" font-size="12.5" fill="#1f1f1f">尽管托管挂钩无法运行、超时或返回无效 JSON，但当<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan>继续时，在 stderr 上添加了警告（在 Windows 上，仅在终端中输出文本）</text>
-<text x="28" y="748" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="748" font-size="12.5" fill="#1f1f1f">在屏幕阅读器模式下的权限提示中添加了注释字段。选择一个选项，然后按 Tab</text>
-<rect x="20" y="762" width="58" height="22" rx="5" fill="#cddff7"/><text x="28" y="777" font-size="12" fill="#1f5fb8">改进 13</text>
-<text x="28" y="804" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="804" font-size="12.5" fill="#1f1f1f">改进了浅色主题中灰色文本和彩色单词的对比度</text>
-<text x="28" y="824" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="824" font-size="12.5" fill="#1f1f1f">改进了自动模式阻止命令后的提示：现在可以允许会话使用带有管道或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">&amp;&amp;</tspan>的命令，而不仅仅是一次</text>
-<text x="28" y="844" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="844" font-size="12.5" fill="#1f1f1f">改进了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">dontAsk</tspan>模式：当权限规则允许程序但不允许通过<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">xargs</tspan>时，Claude 现在直接运行该程序而不是放弃</text>
-<text x="28" y="864" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="864" font-size="12.5" fill="#1f1f1f">通过许多插件技能改进了会话的启动时间，尤其是在慢速磁盘上</text>
-<text x="28" y="884" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="884" font-size="12.5" fill="#1f1f1f">改进了桌面和 Web 上的远程控制和云会话：它们现在显示分支距离其基础有多远，以及其拉取请求何时有新的提交需要拉取</text>
-<text x="28" y="904" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="904" font-size="12.5" fill="#1f1f1f">在 Opus 5.5 和 Fable 上以低于最大努力的方式更改了终端和云中的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/code-review</tspan>，以查找遗漏的错误并隐藏较小的发现； <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--include-nits</tspan> 或 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--include-pre-existing</tspan> 显示</text>
-<text x="38" y="921" font-size="12.5" fill="#1f1f1f">它们</text>
-<text x="28" y="941" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="941" font-size="12.5" fill="#1f1f1f">更改了自动内存，以便不再将<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">MEMORY.md</tspan>作为必须严格遵循的指令呈现给克劳德；在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan>中添加严格的规则</text>
-<text x="28" y="961" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="961" font-size="12.5" fill="#1f1f1f">更改了 VS Code 和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan>，以在 Claude 计划的聊天在控制台 API 密钥上继续之前停止。要继续，请在 VS Code 中使用<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/fork</tspan>，或使用<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--fork-session</tspan>或</text>
-<text x="38" y="978" font-size="12.5" fill="#1f1f1f"><tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--allow-account-switch</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan></text>
-<text x="28" y="998" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="998" font-size="12.5" fill="#1f1f1f">当您登录 Claude 时，更改了 OpenTelemetry 成本、令牌和 API 请求数据，以命名第三方插件及其技能；要保留这些名称，请设置<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">OTEL_LOG_TOOL_DETAILS=0</tspan></text>
-<text x="28" y="1018" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1018" font-size="12.5" fill="#1f1f1f">更改了在安装<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.credentials.json</tspan>的容器中注销的方式，以注销主机并删除其保存的插件机密</text>
-<text x="28" y="1038" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1038" font-size="12.5" fill="#1f1f1f">更改了 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan> 和管道运行：使用管道参数的技能和命令中的 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">!</tspan> shell 行，除了一个简单的单词之外，都留给 Claude 运行；在提示中传递您信任的参数</text>
-<text x="28" y="1058" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1058" font-size="12.5" fill="#1f1f1f">更改了沙盒、云和远程控制会话中的差异视图，以不显示存储库自己的 git 过滤器更改的文件内容，例如<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">nbstripout</tspan>下的笔记本</text>
-<text x="28" y="1078" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1078" font-size="12.5" fill="#1f1f1f">将 Artifact 工具更改为发布最多 23 MiB 的页面和文件，而页面和文本文件为 16 MiB，其他文件为 15 MiB</text>
-<rect x="20" y="1092" width="58" height="22" rx="5" fill="#f6e1ad"/><text x="28" y="1107" font-size="12" fill="#8a5a00">修复 52</text>
-<text x="28" y="1134" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1134" font-size="12.5" fill="#1f1f1f">修复了一些 HTTP MCP 服务器在短暂网络丢失后丢失工具的问题（2.1.347 中的回归）</text>
-<text x="28" y="1154" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1154" font-size="12.5" fill="#1f1f1f">修复了在网关或云代理后面的较新模型上失败的每条消息，该模型拒绝使用 403 命名的新 beta 标头（2.1.347 中的回归）</text>
-<text x="28" y="1174" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1174" font-size="12.5" fill="#1f1f1f">修复了在应用程序重新启动或您重新打开会话后，Claude 重新启动您已停止的后台命令、代理、监视器或 MCP 调用的问题</text>
-<text x="28" y="1194" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1194" font-size="12.5" fill="#1f1f1f">修复了每次后台命令、计划任务、队友或其他通知在限制中唤醒克劳德时重复使用限制消息的问题</text>
-<text x="28" y="1214" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1214" font-size="12.5" fill="#1f1f1f">修复了在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/compact</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">!</tspan>命令期间键入的消息作为单独轮次发送的问题，每条消息一条</text>
-<text x="28" y="1234" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1234" font-size="12.5" fill="#1f1f1f">修复了在 2.1.341 到 2.1.346 开始的对话中，克劳德在你要求自动记忆中删除密码和代码后将其删除的问题</text>
-<text x="28" y="1254" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1254" font-size="12.5" fill="#1f1f1f">修复了您刚刚在终端、VS Code 或 Claude Desktop 的“代码”选项卡中批准的计划的自动模式阻止步骤</text>
-<text x="28" y="1274" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1274" font-size="12.5" fill="#1f1f1f">修复了自动模式拒绝 Claude 对常见项目文件（例如<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">package.json</tspan>）的首次编辑，因为您的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">PreToolUse</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">PermissionRequest</tspan>挂钩提到了它们（2.1.346 中的回归）</text>
-<text x="28" y="1294" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1294" font-size="12.5" fill="#1f1f1f">修复了自动模式拒绝某些将任何内容删除为危险删除的 Bash 命令的问题</text>
-<text x="28" y="1314" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1314" font-size="12.5" fill="#1f1f1f">修复了克劳德在被告知仅在后台子代理完成后才继续时无限期等待的问题</text>
-<text x="28" y="1334" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1334" font-size="12.5" fill="#1f1f1f">修复了网关后面的自动模式，当网关在会话中稍后以无法解释的 400 或 422 拒绝消息时，最多发送消息 13 次（2.1.347 中的回归）</text>
-<text x="28" y="1354" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1354" font-size="12.5" fill="#1f1f1f">修复了当子代理返回报告时缓慢的提交或推送被移动到后台的问题，其中失败的提交挂钩可能会删除克劳德的下一个编辑</text>
-<text x="28" y="1374" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1374" font-size="12.5" fill="#1f1f1f">修复了当网关后面的非 Claude 模型需要其早期思考时，在自动模式之外恢复的会话在每条消息中都会失败并显示 400（2.1.347 中的回归）</text>
-<text x="28" y="1394" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1394" font-size="12.5" fill="#1f1f1f">修复了在压缩覆盖其早期文件备份后立即恢复的会话，以便回滚代码恢复错误的文本</text>
-<text x="28" y="1414" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1414" font-size="12.5" fill="#1f1f1f">修复了云和“克劳德远程控制”会话中的倒带：会话重新启动时<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/compact</tspan>撤消之前的一处，并且有些报告已完成，尽管服务器尚未保存它们</text>
-<text x="28" y="1434" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1434" font-size="12.5" fill="#1f1f1f">修复了当您在读取文件时停止它后，克劳德能够覆盖它没有见过的笔记本或旧型号上的任何文件</text>
-<text x="28" y="1454" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1454" font-size="12.5" fill="#1f1f1f">修复了 Claude Code 通过在更新您的令牌时停止<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">gh</tspan>调用来将您退出 GitHub CLI（<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">gh</tspan>2.103+）的问题；在 Linux 上使用 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_SUBPROCESS_ENV_SCRUB</tspan>，也更新到 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">gh</tspan> </text>
-<text x="38" y="1471" font-size="12.5" fill="#1f1f1f">2.104+</text>
-<text x="28" y="1491" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1491" font-size="12.5" fill="#1f1f1f">修复了会话重命名或自动标题有时会恢复为旧名称，以及后台会话在第一轮后被重命名的问题</text>
-<text x="28" y="1511" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1511" font-size="12.5" fill="#1f1f1f">修复了鼠标移动会中断 Claude 或在连接速度慢或繁忙的容器上以全屏模式在提示中输入<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">35;61;29M</tspan>等文本的问题</text>
-<text x="28" y="1531" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1531" font-size="12.5" fill="#1f1f1f">修复了高表格在流式传输时列宽发生变化时在全屏之外的回滚中丢失或重复文本的问题</text>
-<text x="28" y="1551" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1551" font-size="12.5" fill="#1f1f1f">修复了撤消（<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Ctrl+_</tspan>）删除键入的文本以及粘贴、完成或历史选择，并且在对话框后不执行任何操作的问题；现在，它还可以恢复被您发送的撤回提示替换的草稿</text>
-<text x="28" y="1571" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1571" font-size="12.5" fill="#1f1f1f">修复了当您按<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">↑</tspan>然后打开对话框或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Ctrl+O</tspan>时丢失的半写提示，并且<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">↑</tspan>返回没有图像的停止提示</text>
-<text x="28" y="1591" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1591" font-size="12.5" fill="#1f1f1f">修复了隐藏的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">!</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/</tspan>命令自行返回提示符并运行下一行的问题；现在等待 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Ctrl+S</tspan></text>
-<text x="28" y="1611" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1611" font-size="12.5" fill="#1f1f1f">修复了当粘贴图像后面出现新行时，提示中添加的杂散空格 (anthropics/claude-code#91929)</text>
-<text x="28" y="1631" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1631" font-size="12.5" fill="#1f1f1f">修复了插件市场更新删除您自己在市场文件夹中未推送的更改的问题；他们现在会去 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~/.claude/plugins/.trash</tspan> 一段时间</text>
-<text x="28" y="1651" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1651" font-size="12.5" fill="#1f1f1f">修复了自动插件更新将工作插件替换为无法安装 npm 软件包的插件的问题</text>
-<text x="28" y="1671" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1671" font-size="12.5" fill="#1f1f1f">修复了当 Apple 的 git 将 HTTPS 登录保留在钥匙串中时，私有存储库中的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git-subdir</tspan>插件无法在 macOS 上安装的问题</text>
-<text x="28" y="1691" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1691" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~/.claude</tspan>中的自定义代理、命令和输出样式在重新加载时间超过 3 秒时从正在运行的会话中消失的问题</text>
-<text x="28" y="1711" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1711" font-size="12.5" fill="#1f1f1f">修复了当 Claude 在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/branch</tspan>之后或将会话复制到另一个帐户后向较早的子代理发送消息时“找不到代理 ID 的记录”</text>
-<text x="28" y="1731" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1731" font-size="12.5" fill="#1f1f1f">修复了一些工作流程立即失败并出现错误“parallel() 需要一组函数，而不是承诺”</text>
-<text x="28" y="1751" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1751" font-size="12.5" fill="#1f1f1f">修复了子代理在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/cd</tspan>之后未获取新文件夹的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan>，以及未针对该文件夹的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan>、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">AGENTS.md</tspan>和规则触发<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">InstructionsLoaded</tspan>挂钩的问题</text>
-<text x="28" y="1771" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1771" font-size="12.5" fill="#1f1f1f">修复了当 shell 启动文件（例如<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.bash_profile</tspan>）更改目录时，Bash 命令有时会在错误的文件夹中运行的问题</text>
-<text x="28" y="1791" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1791" font-size="12.5" fill="#1f1f1f">修复了 macOS 和 Linux 上的沙盒命令后符号链接的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.git/hooks</tspan>或设置文件有时会被删除的问题；现在已更名，克劳德告诉你</text>
-<text x="28" y="1811" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1811" font-size="12.5" fill="#1f1f1f">修复了在 macOS 和 Linux 上停止状态行、挂钩或 shell 命令有时会终止已被赋予相同进程 ID 的不相关进程的问题</text>
-<text x="28" y="1831" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1831" font-size="12.5" fill="#1f1f1f">修复了当服务器拒绝设置消息时连接器有时没有工具的问题</text>
-<text x="28" y="1851" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1851" font-size="12.5" fill="#1f1f1f">修复了 claude.ai 连接器被插件的 MCP 服务器隐藏在交互式会话中的问题，该服务器的地址与您未登录的地址相同</text>
-<text x="28" y="1871" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1871" font-size="12.5" fill="#1f1f1f">MCP 服务器的固定表单：某些表单在登录或重新连接后被取消，第一个表单在服务器取消后保持打开状态，HTTP 工具调用在打开时 60 秒后超时</text>
-<text x="28" y="1891" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1891" font-size="12.5" fill="#1f1f1f">修复了当部署具有默认名称时，过时的模型 ID（例如<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude-haiku-4-5-20251001</tspan>）在 Microsoft Foundry 上失败的问题</text>
-<text x="28" y="1911" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1911" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">anthropic-user-profile-id</tspan>自定义标头对 Amazon Bedrock 没有影响的问题（同样通过<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude gateway</tspan>）：对于接受它的模型，ID 现在进入请求正文</text>
-<text x="28" y="1931" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1931" font-size="12.5" fill="#1f1f1f">修复了使用 TLS 通过 gRPC 将 OpenTelemetry 导出到按 IP 地址设置的收集器的问题</text>
-<text x="28" y="1951" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1951" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_MAX_TOOL_USE_CONCURRENCY</tspan>不限制同时运行多少个回复工具调用的问题</text>
-<text x="28" y="1971" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1971" font-size="12.5" fill="#1f1f1f">修复了读取工具显示许多没有字节顺序标记的 UTF-16 文件的乱码文本</text>
-<text x="28" y="1991" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1991" font-size="12.5" fill="#1f1f1f">修复了使用较新的 GitHub CLI 在云会话中检查已签出分支而不是拉取请求的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/code-review &lt;number&gt;</tspan></text>
-<text x="28" y="2011" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2011" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/permissions</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/config</tspan>在无法写入设置文件时表示已进行更改的问题</text>
-<text x="28" y="2031" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2031" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude purge</tspan>默默地将 git worktrees 的记录留在项目文件夹之外的问题；它现在对它们发出警告</text>
-<text x="28" y="2051" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2051" font-size="12.5" fill="#1f1f1f">修复了 macOS 27 上 Chrome 设置中的 Claude 永远等待，并且<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/chrome</tspan>显示未检测到已安装扩展的问题</text>
-<text x="28" y="2071" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2071" font-size="12.5" fill="#1f1f1f">修复了在未安装<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">gettext</tspan>的 Fedora 上启动 shell 直到内存耗尽的未知命令 (anthropics/claude-code#115140)</text>
-<text x="28" y="2091" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2091" font-size="12.5" fill="#1f1f1f">修复了克劳德回复中的链接在屏幕阅读器模式下不显示其地址的问题</text>
-<text x="28" y="2111" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2111" font-size="12.5" fill="#1f1f1f">修复了文件夹信任提示在屏幕阅读器模式和 Terminal.app 中不显示安全指南的地址</text>
-<text x="28" y="2131" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2131" font-size="12.5" fill="#1f1f1f">修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/tasks</tspan>中 shell 和代理页面上的计时器在屏幕阅读器模式下每秒重绘的问题</text>
-<text x="28" y="2151" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2151" font-size="12.5" fill="#1f1f1f">修复了 Ctrl+Backspace、Option+Delete 和 Ctrl+W 在屏幕阅读器模式下无法删除菜单文本字段中的单词的问题</text>
-<text x="28" y="2171" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2171" font-size="12.5" fill="#1f1f1f">修复了屏幕放大镜不跟随<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/diff</tspan>和其他插件窗格中所选行的问题。现在，当设置<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_ACCESSIBILITY=1</tspan>时，光标会移动到该行</text>
-<rect x="20" y="2185" width="58" height="22" rx="5" fill="#e2e0da"/><text x="28" y="2200" font-size="12" fill="#5f5e5a">其他 34</text>
-<text x="28" y="2227" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2227" font-size="12.5" fill="#1f1f1f">Windows：添加了一项检查，拒绝直接在 Git Bash 命令中键入主文件夹的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">rm</tspan>，但不是在脚本、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">bash -c</tspan>或 PowerShell 中键入</text>
-<text x="28" y="2247" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2247" font-size="12.5" fill="#1f1f1f">Linux：修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">pkill -f</tspan>结束运行它的 Bash 命令，以及<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">pgrep -f</tspan>查找该命令自己的 shell</text>
-<text x="28" y="2267" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2267" font-size="12.5" fill="#1f1f1f">Linux：修复了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~/.claude.json</tspan>未保存以及当文件可写但其文件夹只读时（如在沙箱中）重复首次运行设置的问题</text>
-<text x="28" y="2287" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2287" font-size="12.5" fill="#1f1f1f">远程控制：修复了“克劳德远程控制”在每次启动时重新打开存档会话，并且在管理员允许后仍然拒绝运行的问题</text>
-<text x="28" y="2307" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2307" font-size="12.5" fill="#1f1f1f">远程控制：修复了有时在登录过期时删除后台会话的问题（在 2.1.347 中回归）</text>
-<text x="28" y="2327" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2327" font-size="12.5" fill="#1f1f1f">Windows：修复了大多数情况下，当 Claude 运行 shell 命令时，编辑器和脚本无法保存大文件，或者无法移动或重写慢速 Git 存储库中的文件</text>
-<text x="28" y="2347" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2347" font-size="12.5" fill="#1f1f1f">Windows：改进了一些速度较慢的 PC 上的 Bash 命令速度，其中 Git Bash 需要 10 秒以上才能启动； <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">ssh</tspan> 现在需要一个 SSH 代理来获取带有密码的密钥</text>
-<text x="28" y="2367" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2367" font-size="12.5" fill="#1f1f1f">Mods：将<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">ui.offer</tspan>更改为在生成提示建议之前也触发，以便 mod 可以拒绝它；匹配 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">place: "toast"</tspan> 只听到祝酒词</text>
-<text x="28" y="2387" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2387" font-size="12.5" fill="#1f1f1f">自托管运行器：添加了编排器指标，显示每个<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">spawn-runner</tspan>挂钩插槽何时繁忙，以及无法报告给 Anthropic 的故障</text>
-<text x="28" y="2407" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2407" font-size="12.5" fill="#1f1f1f">自托管运行程序：修复了保留在磁盘上并填充磁盘的失败存储库下载问题</text>
-<text x="28" y="2427" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2427" font-size="12.5" fill="#1f1f1f">自托管运行器：修复了当 Gerrit 或较旧的 git 服务器准备大型存储库时<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git fetch</tspan>在两分钟后被切断的问题；现在最多等待十分钟</text>
-<text x="28" y="2447" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2447" font-size="12.5" fill="#1f1f1f">自托管运行程序：修复了自动模式因网关后面的身份验证错误而失败的问题，该网关使用 403 应答其安全检查</text>
-<text x="28" y="2467" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2467" font-size="12.5" fill="#1f1f1f">自托管运行器：更改（破坏）<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--nested-model-access</tspan>以按 2.1.346 中的方式工作：在服务器管理的设置或 Anthropic 管理的 git 下没有嵌套模型访问</text>
-<text x="28" y="2487" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2487" font-size="12.5" fill="#1f1f1f">自托管运行器：更改（破坏）没有工作区信任的 git 读取，以跳过大多数克隆的过滤器，而不是普通的 Git LFS：差异可能会失败或显示错误编辑。部分克隆可能需要完整获取</text>
-<text x="28" y="2507" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2507" font-size="12.5" fill="#1f1f1f">自托管运行器：更改（破坏）这些读取在符号链接的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.git/index</tspan>或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.git/objects</tspan>条目上失败，并在<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">timeout</tspan>等前缀之后以及在 Windows 上首先询问<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git ls-remote</tspan></text>
-<text x="28" y="2527" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2527" font-size="12.5" fill="#1f1f1f">自托管运行器：更改（破坏）了 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git</tspan> 从您自己的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git</tspan>包装器中读取的内容：它必须允许<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--exec-path</tspan>、<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">rev-parse</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">config</tspan>，并传递<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">PATH</tspan>和<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">GIT_*</tspan>变量</text>
-<text x="28" y="2547" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2547" font-size="12.5" fill="#1f1f1f">[VSCode] 添加了 Claude 在自动或绕过权限模式下使用 Bash 命令更改的文件以查看会话更改（仅限 Git 存储库）</text>
-<text x="28" y="2567" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2567" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了意外回答权限提示的问题：在消息框中输入数字、单击聊天并输入后按 Enter、或在查找中按 Enter (anthropics/claude-code#116867)</text>
-<text x="28" y="2587" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2587" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了会话忽略从状态栏中选择的 Python 环境的问题</text>
-<text x="28" y="2607" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2607" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了当您在 Windows 上的映射或<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">subst</tspan>驱动器上输入同一文件时 Claude 的编辑丢失，并倒带稍后删除 Claude 编辑时输入的未保存文本的消息</text>
-<text x="28" y="2627" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2627" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了建议的编辑：单击聊天后使用“保存”关闭差异会丢失您的更改，并且您的密钥会转到差异所覆盖的聊天；差异现在在该聊天后面打开</text>
-<text x="28" y="2647" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2647" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了关闭并重新打开 VS Code 时 Claude 选项卡中未发送的提示有时会丢失的问题</text>
-<text x="28" y="2667" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2667" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了 Claude 移入子文件夹后回复中打开另一个文件夹的同名文件的文件链接，以及无法通过远程控制打开的该子文件夹的链接</text>
-<text x="28" y="2687" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2687" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了 Claude 在编辑部分代码后将所选代码视为当前代码的问题，以及您从消息框中删除的选择在您接受或拒绝编辑后返回的问题</text>
-<text x="28" y="2707" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2707" font-size="12.5" fill="#1f1f1f">[VSCode] 修复了当 Chrome 中的 Claude 连接时，浏览器自动化后的会话标题</text>
-<text x="28" y="2727" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2727" font-size="12.5" fill="#1f1f1f">[VSCode] 更改了注销以同时关闭开放聊天中的远程控制；登录后<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/remote-control</tspan>将其重新打开</text>
-<text x="28" y="2747" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2747" font-size="12.5" fill="#1f1f1f">[VSCode] 改变了新外观：您的消息是右侧的气泡，其中包含选定的代码、终端输出和浏览器选项卡作为芯片</text>
-<text x="28" y="2767" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2767" font-size="12.5" fill="#1f1f1f">[网络上的克劳德代码] 在某些云和远程控制会话中添加了“复制对话”按钮，在复制长对话而错过某些消息时提供</text>
-<text x="28" y="2787" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2787" font-size="12.5" fill="#1f1f1f">[网络上的 Claude 代码] 在某些云会话中添加了<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/memory</tspan>，其中显示了会话加载的<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan>文件</text>
-<text x="28" y="2807" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2807" font-size="12.5" fill="#1f1f1f">[网络上的克劳德代码] 修复了在运行程序停止响应后，会话在自托管环境的管理详细信息中仍显示为“活动”的问题；他们现在读到“跑步者没有回应”</text>
-<text x="28" y="2827" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2827" font-size="12.5" fill="#1f1f1f">[网络上的克劳德代码] 改进了自托管环境的管理详细信息：它们现在指出未连接运行程序而排队的会话，或在启动失败后等待重试的会话</text>
-<text x="28" y="2847" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2847" font-size="12.5" fill="#1f1f1f">[远程控制] 修复了在桌面应用程序中阅读克劳德的回复后，手机上的会话经常保持标记为未读的问题</text>
-<text x="28" y="2867" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2867" font-size="12.5" fill="#1f1f1f">[Claude Tag] 修复了当 Claude 代表其他 Slack 线程或频道发帖时，人们会收到通知的问题；该帖子现在链接到他们的个人资料，而不是提及他们</text>
-<text x="28" y="2887" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2887" font-size="12.5" fill="#1f1f1f">[Claude Tag] 修复了拉取请求描述通常不会在机器人启动的 Slack 线程中命名标记 Claude 的人的问题</text>
-<line x1="20" x2="940" y1="2909" y2="2909" stroke="#e4e2dc"/>
-<text x="20" y="2929" font-size="11" fill="#6b6a66">全部 104 条 → gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.348</text>
+<rect x="20.5" y="503.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="27.0" y="525" font-size="13" fill="#6b6a66">20</text>
+<rect x="152.8" y="503.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="159.3" y="525" font-size="13" fill="#6b6a66">21</text>
+<rect x="285.1" y="503.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="291.6" y="525" font-size="13" fill="#6b6a66">22</text>
+<rect x="417.4" y="503.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="423.9" y="525" font-size="13" fill="#6b6a66">23</text>
+<rect x="549.6" y="503.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="556.1" y="525" font-size="13" fill="#6b6a66">24</text>
+<rect x="681.9" y="503.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="688.4" y="525" font-size="13" fill="#6b6a66">25</text>
+<rect x="814.2" y="503.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="820.7" y="525" font-size="13" fill="#6b6a66">26</text>
+<rect x="20.5" y="581.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="27.0" y="603" font-size="13" fill="#6b6a66">27</text>
+<rect x="152.8" y="581.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="159.3" y="603" font-size="13" fill="#6b6a66">28</text>
+<rect x="285.1" y="581.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="291.6" y="603" font-size="13" fill="#6b6a66">29</text>
+<rect x="417.4" y="581.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="423.9" y="603" font-size="13" fill="#6b6a66">30</text>
+<rect x="549.6" y="581.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="556.1" y="603" font-size="13" fill="#6b6a66">31</text>
+<rect x="20" y="675" width="51" height="22" rx="5" fill="#f6e1ad"/><text x="28" y="690" font-size="12" fill="#8a5a00">修复 1</text>
+<text x="28" y="717" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="717" font-size="12.5" fill="#1f1f1f">错误修复和可靠性改进</text>
+<line x1="20" x2="940" y1="739" y2="739" stroke="#e4e2dc"/>
+<text x="20" y="759" font-size="11" fill="#6b6a66">全部 1 条 → gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.350</text>
 </svg>

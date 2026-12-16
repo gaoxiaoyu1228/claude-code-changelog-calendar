@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="3557" viewBox="0 0 960 3557" role="img" aria-label="Claude Code v2.1.348" font-family="-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
-<rect x=".5" y=".5" width="959" height="3556" rx="12" fill="#fff" stroke="#e4e2dc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="877" viewBox="0 0 960 877" role="img" aria-label="Claude Code v2.1.350" font-family="-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
+<rect x=".5" y=".5" width="959" height="876" rx="12" fill="#fff" stroke="#e4e2dc"/>
 <text x="20" y="30" font-size="13" fill="#6b6a66">Claude Code latest</text>
-<text x="20" y="64" font-size="30" font-weight="600" fill="#c96442">v2.1.348</text>
-<text x="20" y="88" font-size="13" fill="#1f1f1f">2026-12-15 · 17:10 UTC</text>
+<text x="20" y="64" font-size="30" font-weight="600" fill="#c96442">v2.1.350</text>
+<text x="20" y="88" font-size="13" fill="#1f1f1f">2026-12-16 · 19:16 UTC</text>
 <text x="20" y="128" font-size="15" font-weight="600" fill="#1f1f1f">December 2026</text>
 <text x="83.1" y="155" font-size="12" fill="#6b6a66" text-anchor="middle">Sun</text>
 <text x="215.4" y="155" font-size="12" fill="#6b6a66" text-anchor="middle">Mon</text>
@@ -127,9 +127,9 @@
 <text x="702.4" y="398" font-size="10" fill="#5f5e5a">Other 31</text>
 <rect x="814.2" y="291.5" width="125.3" height="134.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="820.7" y="313" font-size="13" fill="#6b6a66">12</text>
-<rect x="20.5" y="432.5" width="125.3" height="117.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="20.5" y="432.5" width="125.3" height="166.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="27.0" y="454" font-size="13" fill="#6b6a66">13</text>
-<rect x="152.8" y="432.5" width="125.3" height="117.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="152.8" y="432.5" width="125.3" height="166.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="159.3" y="454" font-size="13" fill="#1f1f1f" font-weight="600">14</text>
 <rect x="240.4" y="439" width="31.1" height="18" rx="9" fill="#c96442"/><text x="256.0" y="452" font-size="11" fill="#fff" text-anchor="middle">109</text>
 <text x="159.3" y="472" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.347</tspan></text>
@@ -141,9 +141,8 @@
 <text x="173.3" y="522" font-size="10" fill="#8a5a00">Fixed 37</text>
 <rect x="169.3" y="528" width="50.4" height="15" rx="4" fill="#e2e0da"/>
 <text x="173.3" y="539" font-size="10" fill="#5f5e5a">Other 35</text>
-<rect x="285.6" y="433" width="124.3" height="116" rx="10" fill="#f3e3dc" stroke="#c96442" stroke-width="2"/>
+<rect x="285.1" y="432.5" width="125.3" height="166.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="291.6" y="454" font-size="13" fill="#1f1f1f" font-weight="600">15</text>
-<text x="313.2" y="453" font-size="10" font-weight="700" letter-spacing=".6" fill="#c96442">NEW</text>
 <rect x="372.7" y="439" width="31.1" height="18" rx="9" fill="#c96442"/><text x="388.3" y="452" font-size="11" fill="#fff" text-anchor="middle">104</text>
 <text x="291.6" y="472" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.348</tspan></text>
 <rect x="301.6" y="477" width="47.2" height="15" rx="4" fill="#c8e8d2"/>
@@ -154,179 +153,56 @@
 <text x="305.6" y="522" font-size="10" fill="#8a5a00">Fixed 52</text>
 <rect x="301.6" y="528" width="50.4" height="15" rx="4" fill="#e2e0da"/>
 <text x="305.6" y="539" font-size="10" fill="#5f5e5a">Other 34</text>
-<rect x="417.4" y="432.5" width="125.3" height="117.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="454" font-size="13" fill="#6b6a66">16</text>
-<rect x="549.6" y="432.5" width="125.3" height="117.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="417.9" y="433" width="124.3" height="165" rx="10" fill="#f3e3dc" stroke="#c96442" stroke-width="2"/>
+<text x="423.9" y="454" font-size="13" fill="#1f1f1f" font-weight="600">16</text>
+<text x="445.4" y="453" font-size="10" font-weight="700" letter-spacing=".6" fill="#c96442">NEW</text>
+<rect x="511.4" y="439" width="24.8" height="18" rx="9" fill="#c96442"/><text x="523.8" y="452" font-size="11" fill="#fff" text-anchor="middle">88</text>
+<text x="423.9" y="472" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.350</tspan></text>
+<rect x="433.9" y="477" width="44.6" height="15" rx="4" fill="#f6e1ad"/>
+<text x="437.9" y="488" font-size="10" fill="#8a5a00">Fixed 1</text>
+<text x="423.9" y="504" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.349</tspan></text>
+<rect x="433.9" y="509" width="47.2" height="15" rx="4" fill="#c8e8d2"/>
+<text x="437.9" y="520" font-size="10" fill="#1d6b3f">Added 4</text>
+<rect x="433.9" y="526" width="71.6" height="15" rx="4" fill="#cddff7"/>
+<text x="437.9" y="537" font-size="10" fill="#1f5fb8">Improved 15</text>
+<rect x="433.9" y="543" width="50.4" height="15" rx="4" fill="#f6e1ad"/>
+<text x="437.9" y="554" font-size="10" fill="#8a5a00">Fixed 40</text>
+<rect x="433.9" y="560" width="60.0" height="15" rx="4" fill="#f6cdc9"/>
+<text x="437.9" y="571" font-size="10" fill="#a32d2d">Removed 1</text>
+<rect x="433.9" y="577" width="50.4" height="15" rx="4" fill="#e2e0da"/>
+<text x="437.9" y="588" font-size="10" fill="#5f5e5a">Other 27</text>
+<rect x="549.6" y="432.5" width="125.3" height="166.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="556.1" y="454" font-size="13" fill="#6b6a66">17</text>
-<rect x="681.9" y="432.5" width="125.3" height="117.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="681.9" y="432.5" width="125.3" height="166.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="688.4" y="454" font-size="13" fill="#6b6a66">18</text>
-<rect x="814.2" y="432.5" width="125.3" height="117.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<rect x="814.2" y="432.5" width="125.3" height="166.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="820.7" y="454" font-size="13" fill="#6b6a66">19</text>
-<rect x="20.5" y="556.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="27.0" y="578" font-size="13" fill="#6b6a66">20</text>
-<rect x="152.8" y="556.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="159.3" y="578" font-size="13" fill="#6b6a66">21</text>
-<rect x="285.1" y="556.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="291.6" y="578" font-size="13" fill="#6b6a66">22</text>
-<rect x="417.4" y="556.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="578" font-size="13" fill="#6b6a66">23</text>
-<rect x="549.6" y="556.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="556.1" y="578" font-size="13" fill="#6b6a66">24</text>
-<rect x="681.9" y="556.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="688.4" y="578" font-size="13" fill="#6b6a66">25</text>
-<rect x="814.2" y="556.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="820.7" y="578" font-size="13" fill="#6b6a66">26</text>
-<rect x="20.5" y="634.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="27.0" y="656" font-size="13" fill="#6b6a66">27</text>
-<rect x="152.8" y="634.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="159.3" y="656" font-size="13" fill="#6b6a66">28</text>
-<rect x="285.1" y="634.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="291.6" y="656" font-size="13" fill="#6b6a66">29</text>
-<rect x="417.4" y="634.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="423.9" y="656" font-size="13" fill="#6b6a66">30</text>
-<rect x="549.6" y="634.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="556.1" y="656" font-size="13" fill="#6b6a66">31</text>
-<rect x="20" y="728" width="63" height="22" rx="5" fill="#c8e8d2"/><text x="28" y="743" font-size="12" fill="#1d6b3f">Added 5</text>
-<text x="28" y="770" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="770" font-size="12.5" fill="#1f1f1f">Added <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">attachments</tspan> to the input of <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">UserPromptSubmit</tspan> hooks: the images and documents sent with the prompt, with a file path for each image</text>
-<text x="28" y="790" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="790" font-size="12.5" fill="#1f1f1f">Added keys to select text and open links in fullscreen mode: <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Shift+Left</tspan> at an empty prompt shows a cursor to select from, and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Ctrl+]</tspan> opens the link under it</text>
-<text x="28" y="810" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="810" font-size="12.5" fill="#1f1f1f">Added <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP</tspan>: with it set, <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan> restores a damaged <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~/.claude.json</tspan> from its newest good backup instead of exiting</text>
-<text x="28" y="830" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="830" font-size="12.5" fill="#1f1f1f">Added a warning on stderr when <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan> continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows, only with text </text>
-<text x="38" y="847" font-size="12.5" fill="#1f1f1f">output in a terminal)</text>
-<text x="28" y="867" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="867" font-size="12.5" fill="#1f1f1f">Added a note field to permission prompts in screen reader mode. Select an option, then press Tab</text>
-<rect x="20" y="881" width="92" height="22" rx="5" fill="#cddff7"/><text x="28" y="896" font-size="12" fill="#1f5fb8">Improved 13</text>
-<text x="28" y="923" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="923" font-size="12.5" fill="#1f1f1f">Improved the contrast of gray text, and of colored words in the light themes</text>
-<text x="28" y="943" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="943" font-size="12.5" fill="#1f1f1f">Improved the prompt after auto mode blocks a command: commands with pipes or <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">&amp;&amp;</tspan> can now be allowed for the session, not just once</text>
-<text x="28" y="963" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="963" font-size="12.5" fill="#1f1f1f">Improved <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan> and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">dontAsk</tspan> mode: when a permission rule allows a program but not through <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">xargs</tspan>, Claude now runs the program directly instead of giving </text>
-<text x="38" y="980" font-size="12.5" fill="#1f1f1f">up</text>
-<text x="28" y="1000" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1000" font-size="12.5" fill="#1f1f1f">Improved startup time of sessions with many plugin skills, most of all on slow disks</text>
-<text x="28" y="1020" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1020" font-size="12.5" fill="#1f1f1f">Improved Remote Control and cloud sessions on desktop and web: they now show how far the branch is behind its base, and when its pull request has new </text>
-<text x="38" y="1037" font-size="12.5" fill="#1f1f1f">commits to pull</text>
-<text x="28" y="1057" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1057" font-size="12.5" fill="#1f1f1f">Changed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/code-review</tspan> in the terminal and cloud, on Opus 5.5 and Fable below max effort, to look for missed bugs and hide minor findings; <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--include-nits</tspan> or </text>
-<text x="38" y="1074" font-size="12.5" fill="#1f1f1f"><tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--include-pre-existing</tspan> shows them</text>
-<text x="28" y="1094" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1094" font-size="12.5" fill="#1f1f1f">Changed auto memory so that <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">MEMORY.md</tspan> is no longer presented to Claude as instructions it must follow exactly; put strict rules in <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan></text>
-<text x="28" y="1114" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1114" font-size="12.5" fill="#1f1f1f">Changed VS Code and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan> to stop before a Claude plan's chat continues on a Console API key. To go on, use <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/fork</tspan> in VS Code, or <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--fork-session</tspan> or </text>
-<text x="38" y="1131" font-size="12.5" fill="#1f1f1f"><tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--allow-account-switch</tspan> with <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan></text>
-<text x="28" y="1151" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1151" font-size="12.5" fill="#1f1f1f">Changed OpenTelemetry cost, token and API request data, when you're signed in to Claude, to name third-party plugins and their skills; to keep those names out, </text>
-<text x="38" y="1168" font-size="12.5" fill="#1f1f1f">set <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">OTEL_LOG_TOOL_DETAILS=0</tspan></text>
-<text x="28" y="1188" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1188" font-size="12.5" fill="#1f1f1f">Changed signing out in a container that mounts <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.credentials.json</tspan> to also sign out the host and erase its saved plugin secrets</text>
-<text x="28" y="1208" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1208" font-size="12.5" fill="#1f1f1f">Changed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude -p</tspan> and piped runs: <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">!</tspan> shell lines in skills and commands that use piped arguments, beyond one plain word, are left for Claude to run; pass </text>
-<text x="38" y="1225" font-size="12.5" fill="#1f1f1f">arguments you trust in the prompt instead</text>
-<text x="28" y="1245" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1245" font-size="12.5" fill="#1f1f1f">Changed diff views in sandboxed, cloud and Remote Control sessions to show no content for files that the repository's own git filters change, such as </text>
-<text x="38" y="1262" font-size="12.5" fill="#1f1f1f">notebooks under <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">nbstripout</tspan></text>
-<text x="28" y="1282" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1282" font-size="12.5" fill="#1f1f1f">Changed the Artifact tool to publish pages and files of up to 23 MiB, up from 16 MiB for pages and text files and 15 MiB for others</text>
-<rect x="20" y="1296" width="67" height="22" rx="5" fill="#f6e1ad"/><text x="28" y="1311" font-size="12" fill="#8a5a00">Fixed 52</text>
-<text x="28" y="1338" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1338" font-size="12.5" fill="#1f1f1f">Fixed some HTTP MCP servers losing their tools after a short network loss (regression in 2.1.347)</text>
-<text x="28" y="1358" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1358" font-size="12.5" fill="#1f1f1f">Fixed every message failing on newer models behind a gateway or cloud proxy that refuses a new beta header with a 403 naming it (regression in 2.1.347)</text>
-<text x="28" y="1378" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1378" font-size="12.5" fill="#1f1f1f">Fixed Claude restarting a background command, agent, monitor or MCP call that you had stopped, after the app restarts or you reopen the session</text>
-<text x="28" y="1398" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1398" font-size="12.5" fill="#1f1f1f">Fixed the usage limit message repeating each time a background command, scheduled task, teammate or other notice woke Claude at the limit</text>
-<text x="28" y="1418" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1418" font-size="12.5" fill="#1f1f1f">Fixed messages typed during <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/compact</tspan> or a <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">!</tspan> command being sent as separate turns, one per message</text>
-<text x="28" y="1438" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1438" font-size="12.5" fill="#1f1f1f">Fixed Claude removing passwords and codes from auto memory after you had asked it to remember them, in conversations started on 2.1.341 through 2.1.346</text>
-<text x="28" y="1458" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1458" font-size="12.5" fill="#1f1f1f">Fixed auto mode blocking steps of a plan that you had just approved in the terminal, VS Code or Claude Desktop's Code tab</text>
-<text x="28" y="1478" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1478" font-size="12.5" fill="#1f1f1f">Fixed auto mode refusing Claude's first edit to common project files, such as <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">package.json</tspan>, just because your <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">PreToolUse</tspan> or <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">PermissionRequest</tspan> hooks mention </text>
-<text x="38" y="1495" font-size="12.5" fill="#1f1f1f">them (regression in 2.1.346)</text>
-<text x="28" y="1515" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1515" font-size="12.5" fill="#1f1f1f">Fixed auto mode refusing some Bash commands that delete nothing as dangerous removals</text>
-<text x="28" y="1535" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1535" font-size="12.5" fill="#1f1f1f">Fixed Claude waiting indefinitely when told to continue only after a background subagent completes</text>
-<text x="28" y="1555" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1555" font-size="12.5" fill="#1f1f1f">Fixed auto mode behind a gateway sending a message up to 13 times when the gateway refuses it with an unexplained 400 or 422 later in a session (regression in </text>
-<text x="38" y="1572" font-size="12.5" fill="#1f1f1f">2.1.347)</text>
-<text x="28" y="1592" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1592" font-size="12.5" fill="#1f1f1f">Fixed a slow commit or push being moved to the background when a subagent reported back, where a failing commit hook could erase Claude's next edits</text>
-<text x="28" y="1612" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1612" font-size="12.5" fill="#1f1f1f">Fixed resumed sessions outside auto mode failing with a 400 at every message when a non-Claude model behind a gateway requires its earlier thinking </text>
-<text x="38" y="1629" font-size="12.5" fill="#1f1f1f">(regression in 2.1.347)</text>
-<text x="28" y="1649" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1649" font-size="12.5" fill="#1f1f1f">Fixed a session resumed right after a compaction overwriting its earlier file backups, so that rewinding code restored the wrong text</text>
-<text x="28" y="1669" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1669" font-size="12.5" fill="#1f1f1f">Fixed rewinds in cloud and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude remote-control</tspan> sessions: one to before a <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/compact</tspan> came undone when the session restarted, and some were reported as </text>
-<text x="38" y="1686" font-size="12.5" fill="#1f1f1f">done though the server hadn't saved them</text>
-<text x="28" y="1706" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1706" font-size="12.5" fill="#1f1f1f">Fixed Claude being able to overwrite a notebook that it hadn't seen, or any file on older models, after you stopped it while it was reading that file</text>
-<text x="28" y="1726" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1726" font-size="12.5" fill="#1f1f1f">Fixed Claude Code signing you out of the GitHub CLI (<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">gh</tspan> 2.103+) by stopping a <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">gh</tspan> call while it renewed your token; with <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_SUBPROCESS_ENV_SCRUB</tspan> on </text>
-<text x="38" y="1743" font-size="12.5" fill="#1f1f1f">Linux, also update to <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">gh</tspan> 2.104+</text>
-<text x="28" y="1763" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1763" font-size="12.5" fill="#1f1f1f">Fixed a session rename or automatic title sometimes reverting to the old name, and background sessions being renamed after their first turn</text>
-<text x="28" y="1783" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1783" font-size="12.5" fill="#1f1f1f">Fixed mouse movement interrupting Claude or typing text like <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">35;61;29M</tspan> into the prompt in fullscreen mode on a slow connection or busy container</text>
-<text x="28" y="1803" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1803" font-size="12.5" fill="#1f1f1f">Fixed tall tables losing or repeating text in scrollback outside fullscreen when their column widths changed while streaming</text>
-<text x="28" y="1823" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1823" font-size="12.5" fill="#1f1f1f">Fixed undo (<tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Ctrl+_</tspan>) removing typed text along with a paste, completion or history pick, and doing nothing after a dialog; it can now also restore a draft </text>
-<text x="38" y="1840" font-size="12.5" fill="#1f1f1f">replaced by a recalled prompt that you sent</text>
-<text x="28" y="1860" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1860" font-size="12.5" fill="#1f1f1f">Fixed a half-written prompt being lost when you pressed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">↑</tspan> and then opened a dialog or <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Ctrl+O</tspan>, and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">↑</tspan> bringing back a stopped prompt without its image</text>
-<text x="28" y="1880" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1880" font-size="12.5" fill="#1f1f1f">Fixed a stashed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">!</tspan> or <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/</tspan> command returning to the prompt by itself and running with the next line typed; it now waits for <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">Ctrl+S</tspan></text>
-<text x="28" y="1900" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1900" font-size="12.5" fill="#1f1f1f">Fixed a stray space being added to the prompt when a new line follows a pasted image (anthropics/claude-code#91929)</text>
-<text x="28" y="1920" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1920" font-size="12.5" fill="#1f1f1f">Fixed plugin marketplace updates deleting your own unpushed changes in the marketplace's folder; they now go to <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~/.claude/plugins/.trash</tspan> for a while</text>
-<text x="28" y="1940" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1940" font-size="12.5" fill="#1f1f1f">Fixed automatic plugin updates replacing a working plugin with one whose npm packages couldn't be installed</text>
-<text x="28" y="1960" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1960" font-size="12.5" fill="#1f1f1f">Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git-subdir</tspan> plugins in private repositories failing to install on macOS when Apple's git keeps the HTTPS login in the keychain</text>
-<text x="28" y="1980" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="1980" font-size="12.5" fill="#1f1f1f">Fixed custom agents, commands, and output styles in <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~/.claude</tspan> disappearing from a running session when reloading them took longer than 3 seconds</text>
-<text x="28" y="2000" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2000" font-size="12.5" fill="#1f1f1f">Fixed "No transcript found for agent ID" when Claude messages an earlier subagent after <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/branch</tspan> or after copying a session to another account</text>
-<text x="28" y="2020" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2020" font-size="12.5" fill="#1f1f1f">Fixed some workflows failing immediately with the error "parallel() expects an array of functions, not promises"</text>
-<text x="28" y="2040" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2040" font-size="12.5" fill="#1f1f1f">Fixed subagents not getting the new folder's <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan> after a <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/cd</tspan>, and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">InstructionsLoaded</tspan> hooks not firing for that folder's <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan>, <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">AGENTS.md</tspan> and rules</text>
-<text x="28" y="2060" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2060" font-size="12.5" fill="#1f1f1f">Fixed Bash commands sometimes running in the wrong folder when a shell startup file, such as <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.bash_profile</tspan>, changes directory</text>
-<text x="28" y="2080" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2080" font-size="12.5" fill="#1f1f1f">Fixed a symlinked <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.git/hooks</tspan> or settings file sometimes being deleted after a sandboxed command on macOS and Linux; it is now renamed, and Claude tells you</text>
-<text x="28" y="2100" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2100" font-size="12.5" fill="#1f1f1f">Fixed stopping a status line, hook, or shell command on macOS and Linux sometimes terminating an unrelated process that had been given the same process ID</text>
-<text x="28" y="2120" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2120" font-size="12.5" fill="#1f1f1f">Fixed connectors sometimes having no tools when their server refused a setup message</text>
-<text x="28" y="2140" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2140" font-size="12.5" fill="#1f1f1f">Fixed a claude.ai connector being hidden in interactive sessions by a plugin's MCP server at the same address that you hadn't signed in to</text>
-<text x="28" y="2160" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2160" font-size="12.5" fill="#1f1f1f">Fixed forms from MCP servers: some were cancelled after a sign-in or reconnect, the first stayed open after the server cancelled it, and HTTP tool calls </text>
-<text x="38" y="2177" font-size="12.5" fill="#1f1f1f">timed out after 60 seconds while one was open</text>
-<text x="28" y="2197" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2197" font-size="12.5" fill="#1f1f1f">Fixed dated model IDs such as <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude-haiku-4-5-20251001</tspan> failing on Microsoft Foundry when the deployment has its default name</text>
-<text x="28" y="2217" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2217" font-size="12.5" fill="#1f1f1f">Fixed the <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">anthropic-user-profile-id</tspan> custom header having no effect on Amazon Bedrock, also through <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude gateway</tspan>: the ID now goes in the request body, </text>
-<text x="38" y="2234" font-size="12.5" fill="#1f1f1f">for models that accept it</text>
-<text x="28" y="2254" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2254" font-size="12.5" fill="#1f1f1f">Fixed OpenTelemetry export over gRPC with TLS to a collector set by IP address</text>
-<text x="28" y="2274" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2274" font-size="12.5" fill="#1f1f1f">Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_MAX_TOOL_USE_CONCURRENCY</tspan> not limiting how many of a reply's tool calls run at once</text>
-<text x="28" y="2294" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2294" font-size="12.5" fill="#1f1f1f">Fixed the Read tool showing garbled text for many UTF-16 files that have no byte-order mark</text>
-<text x="28" y="2314" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2314" font-size="12.5" fill="#1f1f1f">Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/code-review &lt;number&gt;</tspan> reviewing the checked-out branch instead of that pull request in cloud sessions with a newer GitHub CLI</text>
-<text x="28" y="2334" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2334" font-size="12.5" fill="#1f1f1f">Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/permissions</tspan> and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/config</tspan> saying that a change was made when the settings file couldn't be written</text>
-<text x="28" y="2354" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2354" font-size="12.5" fill="#1f1f1f">Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude purge</tspan> silently leaving the transcripts of git worktrees outside the project folder; it now warns about them</text>
-<text x="28" y="2374" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2374" font-size="12.5" fill="#1f1f1f">Fixed Claude in Chrome setup waiting forever, and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/chrome</tspan> showing the installed extension as not detected, on macOS 27</text>
-<text x="28" y="2394" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2394" font-size="12.5" fill="#1f1f1f">Fixed an unknown command starting shells until memory ran out on Fedora without <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">gettext</tspan> installed (anthropics/claude-code#115140)</text>
-<text x="28" y="2414" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2414" font-size="12.5" fill="#1f1f1f">Fixed links in Claude's replies not showing their address in screen reader mode</text>
-<text x="28" y="2434" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2434" font-size="12.5" fill="#1f1f1f">Fixed the folder trust prompt not showing the security guide's address in screen reader mode and in Terminal.app</text>
-<text x="28" y="2454" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2454" font-size="12.5" fill="#1f1f1f">Fixed the timers on shell and agent pages in <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/tasks</tspan> redrawing every second in screen reader mode</text>
-<text x="28" y="2474" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2474" font-size="12.5" fill="#1f1f1f">Fixed Ctrl+Backspace, Option+Delete and Ctrl+W not deleting a word in menu text fields in screen reader mode</text>
-<text x="28" y="2494" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2494" font-size="12.5" fill="#1f1f1f">Fixed screen magnifiers not following the selected row in <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/diff</tspan> and other plugin panes. The cursor now moves to that row when <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE_CODE_ACCESSIBILITY=1</tspan> </text>
-<text x="38" y="2511" font-size="12.5" fill="#1f1f1f">is set</text>
-<rect x="20" y="2525" width="67" height="22" rx="5" fill="#e2e0da"/><text x="28" y="2540" font-size="12" fill="#5f5e5a">Other 34</text>
-<text x="28" y="2567" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2567" font-size="12.5" fill="#1f1f1f">Windows: Added a check that refuses an <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">rm</tspan> of your home folder typed directly in a Git Bash command, though not one in a script, <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">bash -c</tspan> or PowerShell</text>
-<text x="28" y="2587" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2587" font-size="12.5" fill="#1f1f1f">Linux: Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">pkill -f</tspan> ending the Bash command that ran it, and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">pgrep -f</tspan> finding that command's own shell</text>
-<text x="28" y="2607" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2607" font-size="12.5" fill="#1f1f1f">Linux: Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">~/.claude.json</tspan> not being saved, and first-run setup repeating, when the file is writable but its folder is read-only, as in a sandbox</text>
-<text x="28" y="2627" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2627" font-size="12.5" fill="#1f1f1f">Remote Control: Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">claude remote-control</tspan> reopening an archived session at each start, and still refusing to run after an administrator had allowed it</text>
-<text x="28" y="2647" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2647" font-size="12.5" fill="#1f1f1f">Remote Control: Fixed deleting a background session sometimes signing you out when your login had expired (regression in 2.1.347)</text>
-<text x="28" y="2667" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2667" font-size="12.5" fill="#1f1f1f">Windows: Fixed most cases of editors and scripts failing to save large files, or to move or rewrite files in a slow Git repository, while Claude runs shell </text>
-<text x="38" y="2684" font-size="12.5" fill="#1f1f1f">commands</text>
-<text x="28" y="2704" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2704" font-size="12.5" fill="#1f1f1f">Windows: Improved Bash command speed on some slow PCs where Git Bash takes over 10 seconds to start; <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">ssh</tspan> there now needs an SSH agent for keys with a </text>
-<text x="38" y="2721" font-size="12.5" fill="#1f1f1f">passphrase</text>
-<text x="28" y="2741" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2741" font-size="12.5" fill="#1f1f1f">Mods: Changed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">ui.offer</tspan> to also fire before a prompt suggestion is generated, so that a mod can decline it; match <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">place: "toast"</tspan> to hear only toasts</text>
-<text x="28" y="2761" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2761" font-size="12.5" fill="#1f1f1f">Self-hosted runner: Added orchestrator metrics that show when every <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">spawn-runner</tspan> hook slot is busy, and failures that could not be reported to Anthropic</text>
-<text x="28" y="2781" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2781" font-size="12.5" fill="#1f1f1f">Self-hosted runner: Fixed failed repository downloads staying on the disk and filling it</text>
-<text x="28" y="2801" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2801" font-size="12.5" fill="#1f1f1f">Self-hosted runner: Fixed <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git fetch</tspan> being cut off after two minutes while Gerrit or an older git server prepares a large repository; it now waits up to ten </text>
-<text x="38" y="2818" font-size="12.5" fill="#1f1f1f">minutes</text>
-<text x="28" y="2838" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2838" font-size="12.5" fill="#1f1f1f">Self-hosted runner: Fixed auto mode turns failing with an authentication error behind a gateway that answers its safety check with a 403</text>
-<text x="28" y="2858" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2858" font-size="12.5" fill="#1f1f1f">Self-hosted runner: Changed (breaking) <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--nested-model-access</tspan> to work as in 2.1.346: no nested model access under server-managed settings or </text>
-<text x="38" y="2875" font-size="12.5" fill="#1f1f1f">Anthropic-managed git</text>
-<text x="28" y="2895" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2895" font-size="12.5" fill="#1f1f1f">Self-hosted runner: Changed (breaking) git reads without workspace trust to skip most of a clone's filters, not plain Git LFS: diffs can fail or show false </text>
-<text x="38" y="2912" font-size="12.5" fill="#1f1f1f">edits. Partial clones may need a full fetch</text>
-<text x="28" y="2932" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2932" font-size="12.5" fill="#1f1f1f">Self-hosted runner: Changed (breaking) those reads to fail on a symlinked <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.git/index</tspan> or <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">.git/objects</tspan> entry, and to ask first for <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git ls-remote</tspan>, after a </text>
-<text x="38" y="2949" font-size="12.5" fill="#1f1f1f">prefix like <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">timeout</tspan> and on Windows</text>
-<text x="28" y="2969" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="2969" font-size="12.5" fill="#1f1f1f">Self-hosted runner: Changed (breaking) what those <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git</tspan> reads need from your own <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">git</tspan> wrapper: it must allow <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">--exec-path</tspan>, <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">rev-parse</tspan> and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">config</tspan>, and pass on </text>
-<text x="38" y="2986" font-size="12.5" fill="#1f1f1f"><tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">PATH</tspan> and <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">GIT_*</tspan> variables</text>
-<text x="28" y="3006" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3006" font-size="12.5" fill="#1f1f1f">[VSCode] Added files that Claude changes with Bash commands in auto or bypass permissions mode to Review Session Changes (Git repositories only)</text>
-<text x="28" y="3026" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3026" font-size="12.5" fill="#1f1f1f">[VSCode] Fixed permission prompts being answered by accident: by a number typed in the message box, by Enter after you click in the chat and type, or by </text>
-<text x="38" y="3043" font-size="12.5" fill="#1f1f1f">Enter in Find (anthropics/claude-code#116867)</text>
-<text x="28" y="3063" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3063" font-size="12.5" fill="#1f1f1f">[VSCode] Fixed sessions ignoring the Python environment selected from the status bar</text>
-<text x="28" y="3083" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3083" font-size="12.5" fill="#1f1f1f">[VSCode] Fixed Claude's edit being lost when you typed in the same file on a mapped or <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">subst</tspan> drive on Windows, and rewinding a later message deleting unsaved </text>
-<text x="38" y="3100" font-size="12.5" fill="#1f1f1f">text that you typed while Claude edited</text>
-<text x="28" y="3120" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3120" font-size="12.5" fill="#1f1f1f">[VSCode] Fixed proposed edits: closing the diff with Save after clicking the chat lost your changes, and your keys went to a chat that the diff covered; the </text>
-<text x="38" y="3137" font-size="12.5" fill="#1f1f1f">diff now opens behind that chat</text>
-<text x="28" y="3157" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3157" font-size="12.5" fill="#1f1f1f">[VSCode] Fixed an unsent prompt in a Claude tab sometimes being lost when VS Code is closed and reopened</text>
-<text x="28" y="3177" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3177" font-size="12.5" fill="#1f1f1f">[VSCode] Fixed file links in replies opening a same-named file of another folder after Claude moved into a subfolder, and links into that subfolder not </text>
-<text x="38" y="3194" font-size="12.5" fill="#1f1f1f">opening over Remote Control</text>
-<text x="28" y="3214" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3214" font-size="12.5" fill="#1f1f1f">[VSCode] Fixed Claude treating selected code as current after it had edited part of it, and a selection that you had removed from the message box coming back </text>
-<text x="38" y="3231" font-size="12.5" fill="#1f1f1f">after you accept or reject an edit</text>
-<text x="28" y="3251" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3251" font-size="12.5" fill="#1f1f1f">[VSCode] Fixed sessions being titled after browser automation when Claude in Chrome is connected</text>
-<text x="28" y="3271" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3271" font-size="12.5" fill="#1f1f1f">[VSCode] Changed signing out to also turn off Remote Control in open chats; <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/remote-control</tspan> turns it back on after you sign in</text>
-<text x="28" y="3291" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3291" font-size="12.5" fill="#1f1f1f">[VSCode] Changed the new look: your messages are bubbles on the right, with selected code, terminal output and browser tabs as chips inside them</text>
-<text x="28" y="3311" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3311" font-size="12.5" fill="#1f1f1f">[Claude Code on the web] Added a Copy conversation button to some cloud and Remote Control sessions, offered when copying a long one misses some </text>
-<text x="38" y="3328" font-size="12.5" fill="#1f1f1f">messages</text>
-<text x="28" y="3348" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3348" font-size="12.5" fill="#1f1f1f">[Claude Code on the web] Added <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">/memory</tspan> to some cloud sessions, where it shows the <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">CLAUDE.md</tspan> files that the session loaded</text>
-<text x="28" y="3368" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3368" font-size="12.5" fill="#1f1f1f">[Claude Code on the web] Fixed sessions still showing as Active in a self-hosted environment's admin details after their runner stopped responding; they now </text>
-<text x="38" y="3385" font-size="12.5" fill="#1f1f1f">read "Runner not responding"</text>
-<text x="28" y="3405" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3405" font-size="12.5" fill="#1f1f1f">[Claude Code on the web] Improved a self-hosted environment's admin details: they now point out sessions queued with no runner connected, or waiting to retry </text>
-<text x="38" y="3422" font-size="12.5" fill="#1f1f1f">after a failed start</text>
-<text x="28" y="3442" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3442" font-size="12.5" fill="#1f1f1f">[Remote Control] Fixed a session often staying marked unread on your phone after you read Claude's reply in the desktop app</text>
-<text x="28" y="3462" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3462" font-size="12.5" fill="#1f1f1f">[Claude Tag] Fixed people being notified when Claude posted in another Slack thread or channel on their behalf; the post now links to their profile instead of </text>
-<text x="38" y="3479" font-size="12.5" fill="#1f1f1f">mentioning them</text>
-<text x="28" y="3499" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="3499" font-size="12.5" fill="#1f1f1f">[Claude Tag] Fixed pull request descriptions often not naming the person who tagged Claude in a Slack thread started by a bot</text>
-<line x1="20" x2="940" y1="3521" y2="3521" stroke="#e4e2dc"/>
-<text x="20" y="3541" font-size="11" fill="#6b6a66">All 104 entries → gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.348</text>
+<rect x="20.5" y="605.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="27.0" y="627" font-size="13" fill="#6b6a66">20</text>
+<rect x="152.8" y="605.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="159.3" y="627" font-size="13" fill="#6b6a66">21</text>
+<rect x="285.1" y="605.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="291.6" y="627" font-size="13" fill="#6b6a66">22</text>
+<rect x="417.4" y="605.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="423.9" y="627" font-size="13" fill="#6b6a66">23</text>
+<rect x="549.6" y="605.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="556.1" y="627" font-size="13" fill="#6b6a66">24</text>
+<rect x="681.9" y="605.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="688.4" y="627" font-size="13" fill="#6b6a66">25</text>
+<rect x="814.2" y="605.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="820.7" y="627" font-size="13" fill="#6b6a66">26</text>
+<rect x="20.5" y="683.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="27.0" y="705" font-size="13" fill="#6b6a66">27</text>
+<rect x="152.8" y="683.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="159.3" y="705" font-size="13" fill="#6b6a66">28</text>
+<rect x="285.1" y="683.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="291.6" y="705" font-size="13" fill="#6b6a66">29</text>
+<rect x="417.4" y="683.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="423.9" y="705" font-size="13" fill="#6b6a66">30</text>
+<rect x="549.6" y="683.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
+<text x="556.1" y="705" font-size="13" fill="#6b6a66">31</text>
+<rect x="20" y="777" width="60" height="22" rx="5" fill="#f6e1ad"/><text x="28" y="792" font-size="12" fill="#8a5a00">Fixed 1</text>
+<text x="28" y="819" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="819" font-size="12.5" fill="#1f1f1f">Bug fixes and reliability improvements</text>
+<line x1="20" x2="940" y1="841" y2="841" stroke="#e4e2dc"/>
+<text x="20" y="861" font-size="11" fill="#6b6a66">All 1 entries → gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.350</text>
 </svg>
