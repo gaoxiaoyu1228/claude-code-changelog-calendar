@@ -1,4 +1,5 @@
 ﻿date,version,type,en,zh
+2026-12-16,2.1.351,fixed,Bug fixes and reliability improvements,错误修复和可靠性改进
 2026-12-16,2.1.350,fixed,Bug fixes and reliability improvements,错误修复和可靠性改进
 2026-12-16,2.1.349,new,"Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",添加了从 MCP 服务器订阅事件（在 Pro、Max 和 Ultra 上选择加入测试版）。请参阅 https://code.claude.com/docs/en/mcp，并在 https://github.com/anthropics/claude-code/issues 分享反馈
 2026-12-16,2.1.349,new,"Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`",添加了 Claude Platform，这是一个内置插件，可在您在 Pro、Max 和 Ultra 上的交互式终端会话中构建时搜索 Claude API 文档；在`/plugin`中将其关闭
