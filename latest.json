@@ -1,20 +1,720 @@
 {
- "generated": "2026-12-18T01:49:12Z",
+ "generated": "2026-12-18T20:51:30Z",
  "note": "Source: Anthropic's official CHANGELOG.md (https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) and npm publish times, synced daily. Original text © Anthropic. Dates and times are UTC. Curated by @ Xiaoyu Gao: https://github.com/gaoxiaoyu1228/claude-code-changelog-calendar",
  "latest": {
-  "version": "2.1.352",
-  "date": "2026-12-17",
-  "published": "2026-12-17T15:32:57.374Z",
-  "url": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.352",
+  "version": "2.1.353",
+  "date": "2026-12-18",
+  "published": "2026-12-18T17:37:34.129Z",
+  "url": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.353",
   "counts": {
-   "new": 10,
-   "improved": 18,
-   "fixed": 56,
+   "new": 8,
+   "improved": 24,
+   "fixed": 71,
    "removed": 1,
-   "other": 27
+   "other": 33
   }
  },
  "releases": [
+  {
+   "version": "2.1.353",
+   "date": "2026-12-18",
+   "published": "2026-12-18T17:37:34.129Z",
+   "url": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.353",
+   "counts": {
+    "new": 8,
+    "improved": 24,
+    "fixed": 71,
+    "removed": 1,
+    "other": 33
+   },
+   "entries": [
+    {
+     "type": "new",
+     "en": "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+     "zh": "将`earlier_results`添加到`claude -p --output-format json`：当后台工作开始另一个回合时，先前回合的答案"
+    },
+    {
+     "type": "new",
+     "en": "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
+     "zh": "添加了`ctrl+x d`以拒绝被阻止的站点或命令并继续下一个提示"
+    },
+    {
+     "type": "new",
+     "en": "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off",
+     "zh": "在 Ghostty 和 kitty 中的全屏文字记录中添加了图像缩略图，第三方提供商除外；单击放大，或设置`CLAUDE_CODE_IMAGE_THUMBNAILS=0`将其关闭"
+    },
+    {
+     "type": "new",
+     "en": "Added tooltips that show a link's address on hover in fullscreen, except on third-party providers",
+     "zh": "添加了在全屏悬停时显示链接地址的工具提示（第三方提供商除外）"
+    },
+    {
+     "type": "new",
+     "en": "Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers",
+     "zh": "在 Ghostty、kitty 和 foot 中的全屏按钮和链接上添加了手形指针，第三方提供商除外"
+    },
+    {
+     "type": "new",
+     "en": "Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch",
+     "zh": "添加了 Claude Opus 4.1 的退役警告，该版本于 2027 年 1 月 8 日在 Bedrock 上退役，并于 2026 年 9 月 14 日在 Vertex 上退役；使用`/model`进行切换"
+    },
+    {
+     "type": "new",
+     "en": "Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key",
+     "zh": "在`claude doctor`中添加了 Chrome 中的 Claude 部分，该部分显示您组织的策略何时禁用它并命名策略密钥"
+    },
+    {
+     "type": "new",
+     "en": "Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting",
+     "zh": "在 macOS 和 Linux 上为您自己的设置中的 Windows 样式沙箱路径添加了`claude doctor`警告，以及针对关闭您自己的沙箱设置的托管`sandbox.enabled: false`"
+    },
+    {
+     "type": "improved",
+     "en": "Improved the Bash permission prompt: for an `rm -r` on its own with a relative path, such as `rm -rf build`, it shows the folder the command runs in",
+     "zh": "改进了 Bash 权限提示：对于具有相对路径的`rm -r`，例如`rm -rf build`，它显示命令运行的文件夹"
+    },
+    {
+     "type": "improved",
+     "en": "Improved the prompt after auto mode blocks a command: it shows Claude's description of the command, and comes up only when auto mode gives a reason for the block",
+     "zh": "改进了自动模式阻止命令后的提示：它显示克劳德对该命令的描述，并且仅当自动模式给出阻止原因时才会出现"
+    },
+    {
+     "type": "improved",
+     "en": "Improved workflows: in cloud and Remote Control sessions they can continue by themselves after a restart, and a resumed one no longer reruns agents that had finished out of order",
+     "zh": "改进的工作流程：在云和远程控制会话中，它们可以在重新启动后自行继续，并且恢复的会话不再重新运行已无序完成的代理"
+    },
+    {
+     "type": "improved",
+     "en": "Improved auto-compact on Bedrock, Vertex and Foundry, and with telemetry off: it no longer starts too late with code or non-English text, and Claude reads messages sent during it right after",
+     "zh": "改进了 Bedrock、Vertex 和 Foundry 上的自动压缩，并且在遥测关闭的情况下：它不再以代码或非英语文本开始太晚，克劳德会立即读取在此过程中发送的消息"
+    },
+    {
+     "type": "improved",
+     "en": "Improved `claude --resume` in sessions that you used in the desktop app: the app's notes to Claude are now one line, not shown as your own message",
+     "zh": "改进了您在桌面应用程序中使用的会话中的`claude --resume`：应用程序给 Claude 的注释现在是一行，而不是显示为您自己的消息"
+    },
+    {
+     "type": "improved",
+     "en": "Improved CPU usage during a turn, most of all with many permission rules",
+     "zh": "提高了回合中的 CPU 使用率，最重要的是有许多权限规则"
+    },
+    {
+     "type": "improved",
+     "en": "Improved the `/claude-api` skill: guides for Managed Agents in C# and for batches and files in Ruby and Rust, and code that fits the current Anthropic SDKs and uses their built-in helpers",
+     "zh": "改进了`/claude-api`技能：C# 中的托管代理以及 Ruby 和 Rust 中的批处理和文件的指南，以及适合当前 Anthropic SDK 并使用其内置帮助程序的代码"
+    },
+    {
+     "type": "improved",
+     "en": "Changed `x-api-key` on requests with `ANTHROPIC_AUTH_TOKEN` and a custom `ANTHROPIC_BASE_URL`: only `ANTHROPIC_API_KEY`, `apiKeyHelper` or a custom header sets it; set one if your proxy answers 401",
+     "zh": "使用`ANTHROPIC_AUTH_TOKEN`和自定义`ANTHROPIC_BASE_URL`更改了请求上的`x-api-key`：仅`ANTHROPIC_API_KEY`、`apiKeyHelper`或自定义标头设置它；如果您的代理回答 401，则设置为 1"
+    },
+    {
+     "type": "improved",
+     "en": "Changed auto mode to show Claude the block rules from your settings (`permissions.deny`, `autoMode.soft_deny`, `autoMode.hard_deny`), on every provider, so it runs into them less often",
+     "zh": "更改了自动模式，以向 Claude 显示每个提供商的设置（`permissions.deny`、`autoMode.soft_deny`、`autoMode.hard_deny`）中的阻止规则，因此很少会遇到这些规则"
+    },
+    {
+     "type": "improved",
+     "en": "Changed MCP sign-ins from a link that Claude gives you: after you finish in your browser, Claude Code asks you to confirm, with No selected; sessions that can't ask are sent to `/mcp`",
+     "zh": "通过 Claude 为您提供的链接更改了 MCP 登录：在浏览器中完成后，Claude Code 要求您确认，选择“否”；无法询问的会话将发送到`/mcp`"
+    },
+    {
+     "type": "improved",
+     "en": "Changed the folder trust dialog at launch to show only the folder or repository being trusted, one warning and a docs link, in place of lists of its rules, hooks and settings files",
+     "zh": "更改了启动时的文件夹信任对话框，仅显示受信任的文件夹或存储库、一个警告和一个文档链接，而不是其规则、挂钩和设置文件的列表"
+    },
+    {
+     "type": "improved",
+     "en": "Changed the prompt about a site that the sandbox blocked to two short lines under the blocked call; a green line confirms a site that you allowed",
+     "zh": "将沙箱屏蔽站点的提示改为屏蔽呼叫下方两行短线；绿线确认您允许的站点"
+    },
+    {
+     "type": "improved",
+     "en": "Changed a sandbox site's \"always allow\" to end as soon as you delete its rule in `/permissions`, with no restart, in foreground sessions",
+     "zh": "更改了沙箱站点的“始终允许”，一旦您在`/permissions`中删除其规则，就会在前台会话中结束，而无需重新启动"
+    },
+    {
+     "type": "improved",
+     "en": "Changed `/background` to ask first when a running sandboxed command would lose its network access",
+     "zh": "更改了`/background`以在运行的沙盒命令将失去网络访问权限时首先询问"
+    },
+    {
+     "type": "improved",
+     "en": "Changed web fetches to show as a single tool call, without a subagent row under the prompt or a separate \"Message from @web-fetch\" line",
+     "zh": "将 Web 获取更改为显示为单个工具调用，提示下没有子代理行或单独的“来自 @web-fetch 的消息”行"
+    },
+    {
+     "type": "improved",
+     "en": "Changed most animations to hold still when your Mac's Reduce Motion setting is on. To bring them back, turn off \"Reduce motion\" in `/config`",
+     "zh": "将大多数动画更改为在 Mac 的“减少运动”设置打开时保持静止。要将它们恢复，请关闭`/config`中的“减少运动”"
+    },
+    {
+     "type": "improved",
+     "en": "Changed dialogs such as `/model` to dim the transcript in fullscreen, except on third-party providers; set `CLAUDE_CODE_DIM_BEHIND_DIALOGS=0` to turn this off",
+     "zh": "更改了诸如`/model`之类的对话框，以在全屏模式下使成绩单变暗，第三方提供商除外；设置 `CLAUDE_CODE_DIM_BEHIND_DIALOGS=0` 将其关闭"
+    },
+    {
+     "type": "improved",
+     "en": "Changed invisible characters to show as `U+` codes, which copied text includes, except on third-party providers; set `CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS=0` to turn this off",
+     "zh": "将不可见字符更改为显示为`U+`代码，复制文本包含这些代码，第三方提供商除外；设置 `CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS=0` 将其关闭"
+    },
+    {
+     "type": "improved",
+     "en": "Changed desktop notifications on most claude.ai accounts to show the session's name and the start of Claude's reply; to hide them, turn off \"Show previews in local notifications\" in `/config`",
+     "zh": "更改了大多数 claude.ai 帐户上的桌面通知，以显示会话名称和 Claude 回复的开始；要隐藏它们，请关闭`/config`中的“在本地通知中显示预览”"
+    },
+    {
+     "type": "improved",
+     "en": "Changed `disableAllHooks`, `disableSkillShellExecution` and `\"skipWebFetchPreflight\": false` in user settings to win over a project's `.claude/settings.json`, but not over `settings.local.json`",
+     "zh": "更改了用户设置中的 `disableAllHooks`、`disableSkillShellExecution` 和 `\"skipWebFetchPreflight\": false` 以赢得项目的 `.claude/settings.json`，但不超过 `settings.local.json`"
+    },
+    {
+     "type": "improved",
+     "en": "Changed `mcp_tool` hooks to block the action they guard in some cases when their server's connection or session is lost; set `\"onFailure\": \"continue\"` on the hook to let the action go ahead",
+     "zh": "更改了`mcp_tool`挂钩，以在服务器连接或会话丢失时阻止它们在某些情况下保护的操作；设置“onFailure”：“继续”钩子以让操作继续进行"
+    },
+    {
+     "type": "improved",
+     "en": "Changed Claude Code to ask for approval when a gateway's managed settings turn on `sandbox.autoAllowBashIfSandboxed`",
+     "zh": "更改了克劳德代码，以在网关的托管设置打开`sandbox.autoAllowBashIfSandboxed`时请求批准"
+    },
+    {
+     "type": "improved",
+     "en": "Changed `claude plugin disable --all` to leave built-in plugins that are on by default alone; if an earlier run turned one off, run `claude plugin enable cc-plugin-<name>@builtin`",
+     "zh": "更改了“claudeplugindisable--all”以保留默认情况下单独打开的内置插件；如果之前的运行关闭了，请运行 `claude plugin enable cc-plugin-<name>@builtin`"
+    },
+    {
+     "type": "improved",
+     "en": "Changed native installs, from January 6, 2027, to stay on their version when a release channel moves back to a release before 2.1.353; `claude install <version>` still installs it",
+     "zh": "从 2027 年 1 月 6 日起，更改了本机安装，以便在发布渠道移回到 2.1.353 之前的版本时保留其版本； `claude install <version>` 仍然安装它"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)",
+     "zh": "修复了无效的托管“沙箱”值，例如`false`，打开沙箱并阻止 macOS 上的所有网站（2.1.352 中的回归）"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed a plugin's settings, secrets and data being deleted before managed `pluginRedirects` could move the plugin, when its old marketplace stopped listing it and `forceRemoveDeletedPlugins` was on",
+     "zh": "修复了当旧市场停止列出插件且`forceRemoveDeletedPlugins`开启时，在托管`pluginRedirects`移动插件之前删除插件的设置、机密和数据的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed subagents starting in an empty folder after the folder Claude Code was started in is renamed or removed (regression in 2.1.348)",
+     "zh": "修复了在 Claude Code 启动的文件夹被重命名或删除后在空文件夹中启动的子代理（2.1.348 中的回归）"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `--teleport` refusing to switch to a cloud session's branch after a push from elsewhere, such as GitHub's Update branch: it now takes the session's own last commit (regression in 2.1.348)",
+     "zh": "修复了`--teleport`在从其他地方（例如 GitHub 的更新分支）推送后拒绝切换到云会话的分支的问题：它现在采用会话自己的最后一次提交（2.1.348 中的回归）"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `find` commands in the Bash tool that use both `-prune` and `-delete` deleting files in the pruned folder (macOS and Linux); such commands are now refused",
+     "zh": "修复了 Bash 工具中使用`-prune`和`-delete`删除已修剪文件夹中文件的`find`命令（macOS 和 Linux）；此类命令现在被拒绝"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `/rewind` overwriting or deleting files that only the previous conversation edited, after `/resume` into a conversation with no checkpoints",
+     "zh": "修复了在`/resume`进入没有检查点的对话后，`/rewind`覆盖或删除仅前一个对话编辑的文件的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `/rewind` restoring the wrong text on macOS and Windows after resuming a compacted session without a restart, and, in resumed sessions, skipping files changed by a prompt you had taken back",
+     "zh": "修复了在不重新启动的情况下恢复压缩会话后，`/rewind`在 macOS 和 Windows 上恢复错误文本的问题，并且在恢复的会话中，跳过由您撤回的提示更改的文件"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude overwriting your saved edits to a small file after you @-mentioned other lines of it, and to a Jupyter notebook that you saved while Claude was reading it",
+     "zh": "修复了克劳德在您@提到小文件的其他行后将您保存的编辑覆盖到小文件中的问题，以及您在克劳德阅读时保存的 Jupyter 笔记本的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `claude purge` deleting memory and other files shared with a similarly named project (it now leaves and lists them), and skipping some subfolders' sessions",
+     "zh": "修复了`claude purge`删除与类似命名的项目共享的内存和其他文件（现在保留并列出它们），并跳过一些子文件夹的会话"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed sandboxed commands losing the end of an HTTPS download when the server closes the connection first, as it does for Python's `urllib` (anthropics/claude-code#99650)",
+     "zh": "修复了当服务器首先关闭连接时，沙盒命令会丢失 HTTPS 下载的结尾，就像 Python 的`urllib`一样 (anthropics/claude-code#99650)"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed a queued message, a background task's report or an active `/goal` restarting work you had stopped, on Bedrock, Vertex and Foundry, or with telemetry off",
+     "zh": "修复了在 Bedrock、Vertex 和 Foundry 上或在遥测关闭的情况下排队的消息、后台任务的报告或活动的`/goal`重新启动您已停止的工作"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed background commands being stopped when the terminal is closed while a session is still moving to the background",
+     "zh": "修复了当会话仍在后台移动时终端关闭时后台命令停止的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude missing finished background commands and agent results when you stop background agents with Ctrl+X Ctrl+K",
+     "zh": "修复了当您使用 Ctrl+X Ctrl+K 停止后台代理时 Claude 丢失已完成的后台命令和代理结果的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `claude -p` and the SDK returning an empty result when a reply switched to a fallback model partway through",
+     "zh": "修复了当回复中途切换到回退模型时`claude -p`和 SDK 返回空结果的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `structured_output` missing from `claude -p --output-format json --json-schema` when background work or another session's message started a later turn",
+     "zh": "修复了当后台工作或另一个会话的消息稍后开始时，`claude -p --output-format json --json-schema`中缺少“structed_output”的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed every later message in a conversation failing with an API error after Claude made a tool call with very deeply nested input",
+     "zh": "修复了 Claude 使用非常深层嵌套的输入进行工具调用后，对话中的每条后续消息均因 API 错误而失败的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed every turn failing with a 400 error when the system prompt was only whitespace",
+     "zh": "修复了当系统提示只有空格时每回合都会失败并出现 400 错误的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude writing made-up tool calls and test results when all tools are turned off with `--tools \"\"`",
+     "zh": "修复了当使用 `--tools \"\"` 关闭所有工具时 Claude 编写虚构的工具调用和测试结果的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude being told you refused every queued tool call when you said No to one, and, in the desktop app and VS Code, that you refused a running call when you denied another",
+     "zh": "修复了当您对一个工具说“不”时，克劳德被告知您拒绝了每个排队的工具调用，并且在桌面应用程序和 VS Code 中，当您拒绝另一个调用时，您拒绝了正在运行的调用"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed tool calls that Claude put after a short `sleep` or Playwright's `browser_wait_for` running before the wait ended, which could show Claude a stale page or file",
+     "zh": "修复了克劳德在短暂的“睡眠”后放置的工具调用或在等待结束之前运行的 Playwright 的`browser_wait_for`，这可能会向克劳德显示陈旧的页面或文件"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed auto mode denying some actions because its safety check failed when it ran on Opus 5",
+     "zh": "修复了自动模式拒绝某些操作的问题，因为它在 Opus 5 上运行时安全检查失败"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude not using an MCP web search or fetch tool in auto mode when settings deny the built-in `WebSearch` or `WebFetch`",
+     "zh": "修复了当设置拒绝内置`WebSearch`或`WebFetch`时，Claude 在自动模式下不使用 MCP Web 搜索或获取工具的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed file reads and searches that Claude had lined up but not started still asking for approval after you switch to auto mode",
+     "zh": "修复了克劳德已排队但未开始的文件读取和搜索，在切换到自动模式后仍请求批准"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed auto mode refusing a tool call once, so that Claude had to send it again, after a hook changed that call or an earlier one in the same reply",
+     "zh": "修复了自动模式拒绝工具调用一次的问题，因此在挂钩更改该调用或同一回复中的较早调用后，克劳德必须再次发送该工具调用"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed permission prompts not showing why auto mode asked about a file, Chrome or a workflow",
+     "zh": "修复了权限提示未显示自动模式询问文件、Chrome 或工作流程的原因的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `SubagentStop` hooks being unable to block a subagent that reports through `SubagentHandback` (up to `CLAUDE_CODE_STOP_HOOK_BLOCK_CAP` times); `last_assistant_message` now holds that report",
+     "zh": "修复了`SubagentStop`挂钩无法阻止通过`SubagentHandback`报告的子代理（最多`CLAUDE_CODE_STOP_HOOK_BLOCK_CAP`次）； `last_assistant_message` 现在保存该报告"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `FileChanged` hooks no longer firing for their `matcher` files after a Bash command ended in a folder outside the project",
+     "zh": "修复了 Bash 命令在项目外的文件夹中结束后，`FileChanged`挂钩不再为其`matcher`文件触发"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed attached images and files being dropped ahead of newer tool screenshots in long sessions on Bedrock, Vertex, Foundry and gateways, and Claude saying you never attached a dropped image or PDF",
+     "zh": "修复了在 Bedrock、Vertex、Foundry 和 gateway 上的长时间会话中，附加的图像和文件在较新的工具屏幕截图之前被删除的问题，并且 Claude 表示您从未附加过删除的图像或 PDF"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed idle compaction repeating after every pause, while freeing almost nothing, in sessions with many tools or large instruction files",
+     "zh": "修复了在使用许多工具或大型指令文件的会话中每次暂停后重复空闲压缩的问题，同时几乎没有释放任何内容"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude Desktop's Code tab and cloud sessions saying nothing when automatic compaction keeps failing",
+     "zh": "修复了当自动压缩持续失败时 Claude Desktop 的“代码”选项卡和云会话不显示任何内容的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed MCP tool calls failing with \"transport dropped mid-call\" or \"connection closed\" when only an HTTP server's notification stream had dropped, or while waiting for you to answer its question",
+     "zh": "修复了当仅 HTTP 服务器的通知流丢失或等待您回答其问题时，MCP 工具调用因“传输在呼叫中丢失”或“连接关闭”而失败的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude Code not reconnecting to HTTP MCP servers that answer with errors such as \"Invalid session ID\" after a restart",
+     "zh": "修复了 Claude Code 在重新启动后无法重新连接到 HTTP MCP 服务器的问题，这些服务器会回答“无效的会话 ID”等错误"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed a case where an MCP tool call could run twice after an HTTP server rejected another request's credentials",
+     "zh": "修复了 HTTP 服务器拒绝另一个请求的凭据后 MCP 工具调用可能运行两次的情况"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed the debug log missing stderr from connected local (stdio) MCP servers",
+     "zh": "修复了连接的本地 (stdio) MCP 服务器中缺少 stderr 的调试日志"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed MCP tool list changes being missed while a tool call started just after the server connected was running, and new tools disappearing when an older tool list arrived late",
+     "zh": "修复了在连接的服务器运行后立即开始工具调用时错过 MCP 工具列表更改的问题，以及当旧工具列表迟到时新工具消失的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Stop not ending an MCP tool call waiting for its server to restart, or, in cloud, SDK and Remote Control sessions, a Bash command still running after a message interrupted the turn",
+     "zh": "修复了 Stop 未结束 MCP 工具调用等待其服务器重新启动的问题，或者在云、SDK 和远程控制会话中，消息中断轮流后 Bash 命令仍在运行的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed marketplace and plugin installs and updates failing when git is set up for Git LFS but `git-lfs` is missing; installs now say when files came as LFS pointers",
+     "zh": "修复了当为 Git LFS 设置 git 但缺少`git-lfs`时，市场和插件安装和更新失败的问题；现在安装时会显示文件何时以 LFS 指针形式出现"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed holding Enter after `/plugin`, `/plugin enable`, `/plugin disable` or Uninstall accidentally installing plugins or turning the wrong one on or off",
+     "zh": "修复了在`/plugin`、“/plugin启用”、“/plugin禁用”或卸载后按住Enter键意外安装插件或打开或关闭错误的插件的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `claude plugin install --config` saying only \"already installed\" after it saved new option values (anthropics/claude-code#102304)",
+     "zh": "修复了`claude plugin install --config`在保存新选项值后仅显示“已安装”的问题 (anthropics/claude-code#102304)"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `claude plugin validate --strict` passing a `commands`, `outputStyles` or `workflows` file in `plugin.json` that never loads because of its extension (anthropics/claude-code#114158)",
+     "zh": "修复了`claude plugin validate --strict`在`plugin.json`中传递`commands`、`outputStyles`或`workflows`文件的问题，这些文件因其扩展名而永远不会加载（anthropics/claude-code#114158）"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed sometimes being signed out after pressing Ctrl+C at startup, or holding it to quit on macOS, while Claude Code was renewing your login",
+     "zh": "修复了在启动时按 Ctrl+C 或在 macOS 上按住 Ctrl+C 退出后有时会被注销的问题，而 Claude Code 正在更新您的登录信息"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed the saved login not being picked up at startup on macOS when `CLAUDE_CONFIG_DIR` is set in your own settings",
+     "zh": "修复了在您自己的设置中设置`CLAUDE_CONFIG_DIR`时，在 macOS 上启动时无法获取已保存的登录信息的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude Code staying on the Team plan until the next `/login` after an organization moved to Enterprise",
+     "zh": "修复了组织迁移到企业后，克劳德代码保留在团队计划中直到下一次“/登录”的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed organization policy and managed settings not loading behind proxies that reset connections sent with `Proxy-Connection: close` or without ALPN",
+     "zh": "修复了组织策略和托管设置未在重置使用“代理连接：关闭”或不使用 ALPN 发送的连接的代理后面加载的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Bash commands never running where a login file such as `~/.bash_profile` starts another shell with `exec`, and `module load` and `spack load` failing with \"command not found\" errors",
+     "zh": "修复了 Bash 命令永远不会运行的情况，例如 `~/.bash_profile` 等登录文件使用 `exec` 启动另一个 shell，并且 `module load` 和 `spack load` 因“找不到命令”错误而失败"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed every Bash command in the desktop app's Code tab waiting again for slow login files such as `~/.zprofile`",
+     "zh": "修复了桌面应用程序“代码”选项卡中的每个 Bash 命令再次等待缓慢登录文件，例如`~/.zprofile`"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Grep and Glob answering \"No files found\" when the session's folder, or a network or WSL folder given as `path`, doesn't exist",
+     "zh": "修复了当会话文件夹或以“路径”形式给出的网络或 WSL 文件夹不存在时，Grep 和 Glob 回答“未找到文件”的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed web searches failing when Claude wrote an allowed or blocked site as a URL or with a leading wildcard, such as `*.example.com`",
+     "zh": "修复了当 Claude 将允许或阻止的站点写为 URL 或使用前导通配符（例如`*.example.com`）时，网络搜索失败的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed WebFetch not saying that it had switched an `http://` address to HTTPS when the site refused the connection (anthropics/claude-code#100990)",
+     "zh": "修复了当网站拒绝连接时 WebFetch 没有说它已将 `http://` 地址切换为 HTTPS (anthropics/claude-code#100990)"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `@` finding no files after running `/clear` while a large repository was being indexed, or when a folder in the project's `.claude` gives an I/O error",
+     "zh": "修复了在对大型存储库进行索引时运行`/clear`后，或者当项目`.claude`中的文件夹出现 I/O 错误时`@`找不到文件的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed background sessions being unable to edit files in a git repository with no commits; they now edit the folder directly until the first commit",
+     "zh": "修复了后台会话无法在没有提交的情况下编辑 git 存储库中的文件的问题；他们现在直接编辑文件夹直到第一次提交"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `ultrathink` being ignored when the prompt starts with a file path",
+     "zh": "修复了提示以文件路径开头时忽略`ultrathink`的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `claude install` reporting success when interrupted with Ctrl+C (it now exits with code 130), and `claude doctor` reporting search as OK when the bundled ripgrep fails",
+     "zh": "修复了使用 Ctrl+C 中断时`claude install`报告成功的问题（现在以代码 130 退出），以及当捆绑的 ripgrep 失败时`claude doctor`报告搜索正常的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed Claude missing cloud scheduled tasks past the first 20 when listing them",
+     "zh": "修复了 Claude 在列出前 20 个之后丢失的云计划任务的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `/run-skill-generator` missing an app's existing run skill when started from the root of a monorepo (anthropics/claude-code#81842)",
+     "zh": "修复了从 monorepo 根目录启动时缺少应用程序现有运行技能的`/run-skill-generator`（anthropics/claude-code#81842）"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed the \"bash output unavailable\" notice blaming another Claude Code process for every failed read (anthropics/claude-code#89161)",
+     "zh": "修复了“bash 输出不可用”通知，将每次失败的读取归咎于另一个 Claude Code 进程 (anthropics/claude-code#89161)"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed a subagent with `memory` and `isolation: worktree` leaving an empty memory folder in the parent session's directory (anthropics/claude-code#103308)",
+     "zh": "修复了具有“内存”和“隔离：工作树”的子代理，在父会话目录中留下空内存文件夹（anthropics/claude-code#103308）"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed the sandbox's network prompt going missing after a queued command or message, or a teammate's report, including when several sites were blocked",
+     "zh": "修复了沙盒的网络提示在排队的命令或消息或队友的报告后丢失的问题，包括多个站点被阻止时的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed a fullscreen crash when clicking the blocked command, resizing the window or opening a background session while a sandbox prompt was showing",
+     "zh": "修复了在显示沙箱提示时单击被阻止的命令、调整窗口大小或打开后台会话时出现的全屏崩溃问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `claude agents` cutting long questions to one line, and a background session's second question disappearing after the first was answered",
+     "zh": "修复了“克劳德代理”将长问题剪成一行，以及后台会话的第二个问题在第一个问题得到回答后消失的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed instructions meant for Claude showing in the output of commands whose network access the sandbox blocked, and, in the Claude apps, in place of a nested subagent's report",
+     "zh": "修复了用于 Claude 的指令，显示在其网络访问被沙箱阻止的命令的输出中，并且在 Claude 应用程序中，代替嵌套子代理的报告"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed washed-out colors in WSL sessions started from Windows Terminal (anthropics/claude-code#96982)",
+     "zh": "修复了从 Windows 终端启动的 WSL 会话中褪色的颜色 (anthropics/claude-code#96982)"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed links such as `http://localhost:3000` breaking when Chinese, Japanese or Korean text follows the port, and non-English text that Claude copied with `pbcopy` in Claude Desktop pasting garbled",
+     "zh": "修复了诸如`http://localhost:3000`之类的链接在中文、日文或韩文文本跟随端口时中断，以及 Claude 在 Claude 桌面中使用`pbcopy`复制的非英文文本粘贴乱码的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed vim mode treating a Latin word and the Japanese, Chinese or Korean text next to it as one word (anthropics/claude-code#103206)",
+     "zh": "修复了 vim 模式将拉丁单词及其旁边的日语、中文或韩语文本视为一个单词的问题 (anthropics/claude-code#103206)"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `/diff` counting an extra blank line for each file Claude created (anthropics/claude-code#93710), and cutting long repository names in its tabs so that they looked the same",
+     "zh": "修复了`/diff`为克劳德创建的每个文件计算一个额外的空行（anthropics/claude-code#93710），并在其选项卡中剪切长存储库名称，以便它们看起来相同"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed fullscreen mode scrolling on mouse moves in urxvt after the wheel was turned (anthropics/claude-code#110876), and a blank row under full-width tool summaries (anthropics/claude-code#105395)",
+     "zh": "修复了转动轮子后鼠标在 urxvt 中移动时的全屏模式滚动 (anthropics/claude-code#110876)，以及全角工具摘要下的空白行 (anthropics/claude-code#105395)"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed `/stats` bullets not matching the chart's colors (anthropics/claude-code#85473), and inline code in replies ignoring a custom theme's `permission` color (anthropics/claude-code#73837)",
+     "zh": "修复了`/stats`项目符号与图表颜色不匹配的问题（anthropics/claude-code#85473），以及回复中的内联代码忽略自定义主题的`permission`颜色（anthropics/claude-code#73837）"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed VoiceOver skipping some short replies in screen reader mode in macOS Terminal",
+     "zh": "修复了 VoiceOver 在 macOS 终端屏幕阅读器模式下跳过一些简短回复的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed VoiceOver reading only part of the first `/` or `@` suggestion you arrow to in screen reader mode in macOS Terminal",
+     "zh": "修复了 VoiceOver 仅读取您在 macOS 终端屏幕阅读器模式下指向的第一个`/`或`@`建议的部分内容"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed VoiceOver not saying the new permission mode in screen reader mode in macOS Terminal, after Shift+Tab or approving a plan or all edits",
+     "zh": "修复了在 Shift+Tab 或批准计划或所有编辑后，VoiceOver 在 macOS 终端的屏幕阅读器模式下未说出新权限模式的问题"
+    },
+    {
+     "type": "fixed",
+     "en": "Fixed NVDA skipping parts of yes/no questions in screen reader mode on Windows",
+     "zh": "修复了 NVDA 在 Windows 屏幕阅读器模式下跳过是/否问题的部分问题"
+    },
+    {
+     "type": "removed",
+     "en": "Removed the long notice shown in the terminal the first time you switch to auto mode",
+     "zh": "删除了第一次切换到自动模式时终端中显示的长通知"
+    },
+    {
+     "type": "other",
+     "en": "Skills from MCP servers are now generally available",
+     "zh": "MCP服务器的技能现在普遍可用"
+    },
+    {
+     "type": "other",
+     "en": "Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model",
+     "zh": "Mods：向 `$.mcp.call` 添加了一个 `{ asApp: true }` 选项，以调用标记为仅应用程序的 MCP 工具 (`_meta.ui.visibility: [\"app\"]`)，该工具对模型保持隐藏状态"
+    },
+    {
+     "type": "other",
+     "en": "Agent teams: Fixed `TaskUpdate` not warning when an agent claims a task that is still blocked (anthropics/claude-code#101029)",
+     "zh": "代理团队：修复了当代理声明仍被阻止的任务时`TaskUpdate`不会发出警告的问题 (anthropics/claude-code#101029)"
+    },
+    {
+     "type": "other",
+     "en": "Mods: Fixed a theme set with `$.config.set` not applying until restart, and not showing in the next `$.config.list()` (anthropics/claude-code#102379)",
+     "zh": "Mods：修复了`$.config.set`主题集在重新启动后才应用，并且不会显示在下一个`$.config.list()`中的问题 (anthropics/claude-code#102379)"
+    },
+    {
+     "type": "other",
+     "en": "Mods: Fixed `$.mcp.call` losing `structuredContent`, `_meta` and long results when no hook may redact them (anthropics/claude-code#115958)",
+     "zh": "Mods：修复了`$.mcp.call`在没有钩子可以编辑它们时丢失“structedContent”、`_meta`和长结果的问题（anthropics/claude-code#115958）"
+    },
+    {
+     "type": "other",
+     "en": "Remote Control: Fixed `/usage`, `/goal`, `/rename` and other commands sent to a terminal session while Claude is working showing their answer only after the turn ended",
+     "zh": "远程控制：修复了当克劳德正在工作时发送到终端会话的`/usage`、`/goal`、`/rename`和其他命令仅在回合结束后显示他们的答案"
+    },
+    {
+     "type": "other",
+     "en": "Remote Control: Fixed replies appearing only once finished, not as Claude writes them, when telemetry is off (`DISABLE_TELEMETRY` or `DO_NOT_TRACK`)",
+     "zh": "远程控制：修正了当遥测关闭时仅在完成后出现的回复，而不是克劳德写的回复（`DISABLE_TELEMETRY`或`DO_NOT_TRACK`）"
+    },
+    {
+     "type": "other",
+     "en": "Remote Control: Fixed a prompt for a blocked site or command not reaching your other devices when Remote Control connected after it appeared, or staying there after you quit and resumed the session",
+     "zh": "远程控制：修复了当远程控制出现后连接时，或在退出并恢复会话后停留在那里时，被阻止的站点或命令无法到达其他设备的提示"
+    },
+    {
+     "type": "other",
+     "en": "Windows: Fixed most cases of scripts failing to move files right after you stopped a command in a slow Git repository (regression in 2.1.348)",
+     "zh": "Windows：修复了在慢速 Git 存储库中停止命令后脚本无法立即移动文件的大多数情况（2.1.348 中的回归）"
+    },
+    {
+     "type": "other",
+     "en": "Self-hosted runner: Added support for Claude Tag configurations on self-hosted environments through `claude self-hosted-agent-proxy` (public beta, Linux)",
+     "zh": "自托管运行器：通过 `claude self-hosted-agent-proxy` 添加了对自托管环境中的 Claude Tag 配置的支持（公共测试版，Linux）"
+    },
+    {
+     "type": "other",
+     "en": "Self-hosted runner: Added `--hide-token-from-sandbox` (not on Windows), which gives commands in the Bash sandbox a stand-in for the session token",
+     "zh": "自托管运行器：添加了`--hide-token-from-sandbox`（不在 Windows 上），它为 Bash 沙箱中的命令提供了会话令牌的替代品"
+    },
+    {
+     "type": "other",
+     "en": "Self-hosted runner: Fixed auto mode sessions moving to an older model behind a gateway that answers their safety check with a 403 (regression in 2.1.352)",
+     "zh": "自托管运行器：修复了自动模式会话移动到网关后面的旧模型，该模型以 403 应答其安全检查（2.1.352 中的回归）"
+    },
+    {
+     "type": "other",
+     "en": "Self-hosted runner: Changed (breaking) git reads without workspace trust to fail on a split index, which `git update-index --no-split-index` undoes, and to refuse to search submodules",
+     "zh": "自托管运行器：更改（破坏）没有工作区信任的 git 读取在拆分索引上失败，`git update-index --no-split-index`撤消了这一操作，并拒绝搜索子模块"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Added `/plugin install <plugin>@<marketplace>` and `/plugin install <plugin> --marketplace <source>`, which open that plugin's install step",
+     "zh": "[VSCode] 添加了 `/plugin install <plugin>@<marketplace>` 和 `/plugin install <plugin> --marketplace <source>`，它们打开该插件的安装步骤"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed an open window starting your MCP servers and running SessionStart hooks as often as once a minute after your login expired",
+     "zh": "[VSCode] 修复了登录过期后每分钟一次启动 MCP 服务器并运行 SessionStart 挂钩的打开窗口"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed Claude on models before Opus 4.8 sometimes repeating an edit because of an editor error that the edit had already fixed (regression in 2.1.337)",
+     "zh": "[VSCode] 修复了 Opus 4.8 之前模型上的 Claude 有时会重复编辑的问题，因为编辑器错误已修复（2.1.337 中的回归）"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed a rejected change in a proposed edit being written to the file when the rest was accepted right after, while the editor was busy",
+     "zh": "[VSCode] 修复了在编辑器忙碌时，当其余内容立即被接受时，将建议的编辑写入文件中的更改被拒绝的问题"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed a proposed diff appearing to undo the edit you had just accepted over a slow remote connection, and the permission prompt staying open after you accepted each change with its checkmark",
+     "zh": "[VSCode] 修复了一个拟议的差异，该差异似乎撤消了您刚刚通过慢速远程连接接受的编辑，并且在您接受带有复选标记的每个更改后，权限提示保持打开状态"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed Claude trying again to delete a file that you had taken out of an `rm` command in the permission prompt",
+     "zh": "[VSCode] 修复了 Claude 再次尝试删除您在权限提示中通过`rm`命令取出的文件的问题"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed Claude not knowing that a file it reads has unsaved changes when they could not be saved or Autosave is off",
+     "zh": "[VSCode] 修复了当无法保存或自动保存关闭时 Claude 不知道它读取的文件有未保存的更改的问题"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed Manual sessions reopening in another mode during planning or when they hold only slash commands, and quick Shift+Tab presses changing the mode that new sessions start in",
+     "zh": "[VSCode] 修复了手动会话在计划期间或仅包含斜杠命令时以另一种模式重新打开的问题，并且快速按 Shift+Tab 更改新会话启动的模式"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed selected lines you had removed from the message box coming back after a reload, and a prompt Claude had already received coming back when a hook blocked another one",
+     "zh": "[VSCode] 修复了您从消息框中删除的选定行在重新加载后返回的问题，以及当钩子阻止另一个钩子时克劳德已经收到返回的提示"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed dictation asking you to sign in after you signed in from another tab or a terminal, and the sign-in screen staying up after you sign in to the same account again from a terminal",
+     "zh": "[VSCode] 修复了从另一个选项卡或终端登录后要求您登录的听写问题，以及从终端再次登录同一帐户后登录屏幕保持不变的问题"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Fixed the new look ignoring `foreground` and `textPreformat.foreground` from your `workbench.colorCustomizations` (anthropics/claude-code#118110)",
+     "zh": "[VSCode] 修复了新外观忽略`workbench.colorCustomizations`中的`foreground`和`textPreformat.foreground`的问题 (anthropics/claude-code#118110)"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Changed the sandbox's question about a blocked site to show under the command that was blocked, with short answers, in place of a card above the message box",
+     "zh": "[VSCode] 更改了沙箱关于被阻止站点的问题，以显示在被阻止的命令下，并带有简短的答案，而不是消息框上方的卡片"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Changed Claude's tools for listing your open tabs and reading recent terminal commands to also work with telemetry off, and the first one also on Bedrock, Vertex and Foundry",
+     "zh": "[VSCode] 更改了 Claude 用于列出打开的选项卡和读取最近的终端命令的工具，使其也可以在遥测关闭的情况下工作，第一个工具也适用于 Bedrock、Vertex 和 Foundry"
+    },
+    {
+     "type": "other",
+     "en": "[VSCode] Changed the \"Anthropic Console\" sign-in to no longer create an API key on most setups. To create one, choose \"Anthropic Console (API key)\"",
+     "zh": "[VSCode] 更改了“Anthropic Console”登录，不再在大多数设置上创建 API 密钥。要创建一个，请选择“Anthropic Console（API 密钥）”"
+    },
+    {
+     "type": "other",
+     "en": "[Claude Code on the web] Added `with-network-secrets` for cloud environment setup scripts: put it before a command to use the environment's network secrets, such as for your company's own registry",
+     "zh": "[网络上的 Claude 代码] 为云环境设置脚本添加了 `with-network-secrets`：将其放在命令之前以使用环境的网络机密，例如用于您公司自己的注册表"
+    },
+    {
+     "type": "other",
+     "en": "[Claude Code on the web] Fixed an automatic check often telling Claude to commit and push while it waited for a subagent that was still working",
+     "zh": "[网络上的克劳德代码] 修复了一个自动检查，通常会告诉克劳德在等待仍在工作的子代理时提交和推送"
+    },
+    {
+     "type": "other",
+     "en": "[Claude Code on the web] Improved scheduled task notifications: you can now also be told when a run starts but then fails (usage limits aside), usually once until a run works again",
+     "zh": "[网络上的克劳德代码] 改进的计划任务通知：现在，您还可以在运行开始但随后失败时收到通知（除了使用限制），通常一次，直到运行再次正常运行"
+    },
+    {
+     "type": "other",
+     "en": "[Claude Code on the web] Deprecated connections from cloud sessions to servers that support only DSA or the original Diffie-Hellman: they end on or after January 4, 2027; update such servers by then",
+     "zh": "[网络上的克劳德代码] 已弃用从云会话到仅支持 DSA 或原始 Diffie-Hellman 的服务器的连接：它们将于 2027 年 1 月 4 日或之后结束；届时更新此类服务器"
+    },
+    {
+     "type": "other",
+     "en": "[Code Review] Added a \"Pull request\" choice to the cost CSV in Code Review admin settings: one row for each pull request reviewed in the dates you choose, with its review count and cost",
+     "zh": "[代码审查] 在代码审查管理设置中的成本 CSV 中添加了“拉取请求”选项：在您选择的日期中审查的每个拉取请求占一行，及其审查计数和成本"
+    },
+    {
+     "type": "other",
+     "en": "[Code Review] Changed Code Review to stop looking for errors your compiler or type checker would catch, so its comments focus on bugs that show up when the code runs",
+     "zh": "[代码审查] 更改了代码审查以停止查找编译器或类型检查器会捕获的错误，因此其注释重点关注代码运行时出现的错误"
+    }
+   ]
+  },
   {
    "version": "2.1.352",
    "date": "2026-12-17",
@@ -3130,470 +3830,6 @@
      "type": "other",
      "en": "[Claude Tag] Changed Claude Tag in Slack from beta to generally available on Team and Enterprise plans",
      "zh": "[Claude Tag] 将 Slack 中的 Claude Tag 从测试版更改为在团队和企业计划中普遍可用"
-    }
-   ]
-  },
-  {
-   "version": "2.1.341",
-   "date": "2026-12-09",
-   "published": "2026-12-09T18:20:46.534Z",
-   "url": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.341",
-   "counts": {
-    "new": 1,
-    "improved": 18,
-    "fixed": 34,
-    "other": 37
-   },
-   "entries": [
-    {
-     "type": "new",
-     "en": "Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
-     "zh": "添加了`customHeadersHelper`，这是一个将 HTTP 标头添加到模型请求的命令设置，适用于需要短期令牌的网关"
-    },
-    {
-     "type": "improved",
-     "en": "Improved compaction speed: `/compact`, auto-compact and `/rewind` now write the summary directly, without a draft first",
-     "zh": "改进的压缩速度：`/compact`、自动压缩和`/rewind`现在直接编写摘要，无需先草稿"
-    },
-    {
-     "type": "improved",
-     "en": "Improved how quickly plugins load when you have many, especially on Windows",
-     "zh": "提高了插件数量较多时的加载速度，尤其是在 Windows 上"
-    },
-    {
-     "type": "improved",
-     "en": "Improved the agents view: while it's open, agents that have finished usually stay ready for up to 4 hours instead of one",
-     "zh": "改进了特工视图：打开时，已完成的特工通常会保持长达 4 小时的准备状态，而不是 1 小时"
-    },
-    {
-     "type": "improved",
-     "en": "Improved plan approval: if you start typing while \"Yes\" is selected, your words now go to Claude as feedback",
-     "zh": "改进的计划批准：如果您在选择“是”时开始输入，您的文字现在将作为反馈发送给克劳德"
-    },
-    {
-     "type": "improved",
-     "en": "Improved Linux and WSL: Claude Code now says why when the sandbox can't start",
-     "zh": "改进的 Linux 和 WSL：Claude Code 现在会说明沙箱无法启动的原因"
-    },
-    {
-     "type": "improved",
-     "en": "Improved cloud sessions: Claude can now tell when your network settings blocked a site, so it's less likely to try other sites",
-     "zh": "改进的云会话：克劳德现在可以判断您的网络设置何时阻止了某个站点，因此不太可能尝试其他站点"
-    },
-    {
-     "type": "improved",
-     "en": "Improved managed settings: turning auto mode off for your organization now also applies to running sessions, soon after they next enter auto mode",
-     "zh": "改进的托管设置：为您的组织关闭自动模式现在也适用于正在运行的会话，在它们下次进入自动模式后不久"
-    },
-    {
-     "type": "improved",
-     "en": "Changed sandboxed commands to no longer read saved SSH, cloud and similar logins by default; allow one with `sandbox.filesystem.allowRead`, or all with `sandbox.credentials.preset` set to `\"none\"`",
-     "zh": "更改了沙盒命令，默认情况下不再读取保存的 SSH、云和类似登录信息；允许其中一个`sandbox.filesystem.allowRead`，或所有`sandbox.credentials.preset`设置为“none”"
-    },
-    {
-     "type": "improved",
-     "en": "Changed for Claude Desktop admins: hiding saved logins is paused in Desktop, except with telemetry off, or on third-party providers where Claude Code's own settings turn on the sandbox",
-     "zh": "针对 Claude Desktop 管理员的更改：隐藏保存的登录信息在 Desktop 中暂停，除非遥测关闭，或者在 Claude Code 自己的设置打开沙箱的第三方提供商上"
-    },
-    {
-     "type": "improved",
-     "en": "Changed for Claude Desktop admins: to keep access, set `sandbox.credentials.preset` to `\"none\"` in managed settings; without `parentSettingsBehavior: \"merge\"`, any setting there turns the sandbox off",
-     "zh": "对 Claude Desktop 管理员进行了更改：要保留访问权限，请在托管设置中将 `sandbox.credentials.preset` 设置为 `\"none\"`；如果没有 `parentSettingsBehavior: \"merge\"`，任何设置都会关闭沙箱"
-    },
-    {
-     "type": "improved",
-     "en": "Changed demo mode (`IS_DEMO`) and background sessions to ask for folder trust; to skip it, set `projects[\"<path>\"].hasTrustDialogAccepted` to `true` in `~/.claude.json` (use `/` in Windows paths)",
-     "zh": "更改了演示模式（`IS_DEMO`）和后台会话以请求文件夹信任；要跳过它，请在`~/.claude.json`中将`projects[\"<path>\"].hasTrustDialogAccepted`设置为`true`（在Windows路径中使用`/`）"
-    },
-    {
-     "type": "improved",
-     "en": "Changed Claude to ask before it uses a worktree of another repository, such as a submodule, that you haven't trusted",
-     "zh": "将 Claude 更改为在使用您不信任的另一个存储库（例如子模块）的工作树之前询问"
-    },
-    {
-     "type": "improved",
-     "en": "Changed `claude -p` to stop before continuing another account's or API key's session (rolling out). `--allow-account-switch` or `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` lets it continue",
-     "zh": "将 `claude -p` 更改为在继续另一个帐户或 API 密钥的会话（推出）之前停止。 `--allow-account-switch` 或 `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` 让其继续"
-    },
-    {
-     "type": "improved",
-     "en": "Changed auto mode to tell Claude to stop only the programs it started, unless you ask it to stop another",
-     "zh": "更改了自动模式以告诉克劳德仅停止它启动的程序，除非您要求它停止另一个程序"
-    },
-    {
-     "type": "improved",
-     "en": "Changed claude.ai connectors that your organization limits: tools without a setting of their own now ask before every use",
-     "zh": "更改了您的组织限制的 claude.ai 连接器：没有自己设置的工具现在在每次使用前都会询问"
-    },
-    {
-     "type": "improved",
-     "en": "Changed how MCP sign-in picks its local port: if your provider accepts only one port, set it with `--callback-port`",
-     "zh": "更改了 MCP 登录选择本地端口的方式：如果您的提供商仅接受一个端口，请使用`--callback-port`进行设置"
-    },
-    {
-     "type": "improved",
-     "en": "Changed the \"You should know\" plugin to show notes less often",
-     "zh": "更改了“你应该知道”插件以减少显示注释的频率"
-    },
-    {
-     "type": "improved",
-     "en": "Changed key hints in dialogs to lower case, such as `enter to confirm`; update any scripts that look for the old text",
-     "zh": "将对话框中的关键提示更改为小写，例如“输入确认”；更新所有查找旧文本的脚本"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode",
-     "zh": "修复了当“defaultMode”：“default”位于托管或用户设置的顶层时以自动模式启动的会话；他们现在以手动模式启动"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code",
-     "zh": "修复了当设置`DISABLE_TELEMETRY`或`DO_NOT_TRACK`时，或者当编辑器的遥测功能在 VS Code 中关闭时，claude.ai 帐户中的插件和技能不会同步的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost",
-     "zh": "修复了远程 MCP 服务器在多个会话同时使用它们后要求您重新登录，并且您对服务器问题的回答有时会丢失的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed images sometimes being dropped from the conversation",
-     "zh": "修复了图像有时会从对话中丢失的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"",
-     "zh": "修复了与许多大图像对话时压缩失败的问题，以及某些读取许多以“Autocompact is thrashing”结尾的大文件的情况"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted",
-     "zh": "修复了计划任务有时会同时在多个会话中运行，或者不在重新启动的后台会话中运行的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed background sessions sometimes repeating their first prompt or a tool call after a restart",
-     "zh": "修复了后台会话有时会在重新启动后重复其第一个提示或工具调用"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`",
-     "zh": "修复了 macOS 上的后台会话在您注销 Mac 后丢失登录和网络访问权限的问题；现在，当您下次打开“克劳德代理”时，它们会重新启动"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer",
-     "zh": "修复了自动模式拒绝 Sonnet 5.5 和 Haiku 5.5 等模型上的某些操作的问题；关于收费安全检查的通知现在正在等待您的答复"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE",
-     "zh": "修复了在桌面应用程序或 IDE 中接受计划后再次询问“始终允许”规则的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn't changed",
-     "zh": "修复了恢复的会话有时会丢失`claude -p`中的早期消息，并拒绝对未更改的文件进行编辑的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed `claude -p` printing a blank line, instead of the error, when a built-in command such as `/compact` fails",
-     "zh": "修复了当`/compact`等内置命令失败时，`claude -p`打印空行而不是错误"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed `/model` and `/fast` sometimes saying that fast mode is on when it isn't",
-     "zh": "修复了`/model`和`/fast`有时会显示快速模式已打开但实际上并未打开的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed memory growing by a gigabyte or more when Claude edits large files many times in one turn, in the desktop app, VS Code and `claude -p`",
-     "zh": "修复了当 Claude 在桌面应用程序、VS Code 和`claude -p`中多次编辑大文件时内存增长 1 GB 或更多的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed Claude working outside its worktree after you rewind or edit a message in the desktop app",
-     "zh": "修复了在桌面应用程序中倒带或编辑消息后克劳德在其工作树之外工作的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed Claude's `pkill` commands on macOS sometimes ending other sessions in the desktop app",
-     "zh": "修复了 macOS 上克劳德的`pkill`命令有时会结束桌面应用程序中的其他会话的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed `claude doctor`, `claude update`, `/status` and plugin installs hanging for up to 10 minutes when npm or git doesn't respond",
-     "zh": "修复了当 npm 或 git 没有响应时`claude doctor`、`claude update`、`/status`和插件安装挂起长达 10 分钟的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed freezes when you expand a very large diff, import another agent's settings with thousands of MCP servers, or change thousands of files that a `FileChanged` hook watches",
-     "zh": "修复了当您扩展非常大的差异、导入具有数千个 MCP 服务器的另一个代理的设置或更改`FileChanged`挂钩监视的数千个文件时的冻结问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed finished subagents not getting your messages after you move a session to the background",
-     "zh": "修复了将会话移至后台后已完成的子代理无法收到消息的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed the agents view forgetting your `/model`, `/effort` and `/fast` choices for new sessions after an update",
-     "zh": "修复了代理视图在更新后忘记新会话的`/model`、`/effort`和`/fast`选择的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed failed Xcode, Swift and Android Gradle test runs not being marked as failed when their output was piped through another command",
-     "zh": "修复了失败的 Xcode、Swift 和 Android Gradle 测试运行在通过另一个命令传送输出时不会被标记为失败的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed Claude Code sometimes undoing another program's edit to `settings.json`, and deleting mistyped permission rules before it could warn you about them",
-     "zh": "修复了克劳德代码有时会撤消另一个程序对`settings.json`的编辑，并在警告您之前删除输入错误的权限规则"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed MDM and `managed-settings.json` rules, except `cleanupPeriodDays`, being ignored when server settings hold nothing valid; they can now stop startup (`sandbox.failIfUnavailable`)",
-     "zh": "修复了 MDM 和`managed-settings.json`规则（`cleanupPeriodDays`除外）在服务器设置不包含任何有效内容时被忽略；他们现在可以停止启动（`sandbox.failIfUnavailable`）"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed settings in a macOS managed preferences profile being ignored when they're under a `Settings` key; a `cleanupPeriodDays` there now deletes older conversations",
-     "zh": "修复了 macOS 托管首选项配置文件中的设置在“设置”键下时被忽略的问题；现在，`cleanupPeriodDays`会删除旧的对话"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed Vertex requests being refused since 2.1.340 when your credential file names your own token service; if they still are, set `CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS` to its host in the environment",
-     "zh": "修复了自 2.1.340 起当您的凭证文件命名您自己的令牌服务时 Vertex 请求被拒绝的问题；如果仍然存在，请将`CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS`设置为其环境中的主机"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed Bedrock requests failing in the desktop app on networks that need a proxy, when your AWS profile assumes a role",
-     "zh": "修复了当您的 AWS 配置文件承担角色时，需要代理的网络上的桌面应用程序中的 Bedrock 请求失败的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed `claude --teleport` not accepting session links, and `/teleport` asking you to sign in again when it didn't need to",
-     "zh": "修复了`claude --teleport`不接受会话链接以及`/teleport`在不需要时要求您再次登录的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed `/code-review` not following a repository's REVIEW.md in cloud sessions",
-     "zh": "修复了云会话中`/code-review`不遵循存储库的 REVIEW.md 的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed cloud sessions sometimes leaving a message unanswered, ignoring Stop, or bringing back a message that a rewind had removed",
-     "zh": "修复了云会话有时会留下未答复的消息、忽略“停止”或带回倒回已删除的消息的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed Claude in Chrome switching to another session's browser, and saying that no browser is connected when the connection had stopped answering",
-     "zh": "修复了 Chrome 中的 Claude 切换到另一个会话的浏览器，并在连接停止应答时说没有连接浏览器的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed the terminal being left unusable when `claude attach` is killed, and the keyboard staying stuck after another program exits; pressing Enter now brings it back",
-     "zh": "修复了“claude Attach”被杀死时终端无法使用，以及另一个程序退出后键盘卡住的问题；现在按 Enter 键将其恢复"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed words like \"down\" or \"escape\" acting as keys in menus and questions when you type quickly or dictate",
-     "zh": "修复了当您快速输入或听写时，“向下”或“退出”等单词在菜单和问题中充当按键的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed fullscreen mode sometimes not copying the text you selected, and not following new output after you scroll to the bottom",
-     "zh": "修复了全屏模式有时不复制您选择的文本，并且滚动到底部后不遵循新输出的问题"
-    },
-    {
-     "type": "fixed",
-     "en": "Fixed missing items in very long lists, tables inside lists showing as plain text, and Hindi, Bengali and similar text being cut at the right edge of the window",
-     "zh": "修复了很长列表中缺失的项目、列表内的表格显示为纯文本以及印地语、孟加拉语和类似文本在窗口右边缘被剪切的问题"
-    },
-    {
-     "type": "other",
-     "en": "Remote Control: Fixed the connection ending after one refused request, and Claude starting again by itself after you press Stop all tasks",
-     "zh": "远程控制：修复了在拒绝一个请求后连接结束，以及在您按“停止所有任务”后克劳德自行重新启动的问题"
-    },
-    {
-     "type": "other",
-     "en": "Remote Control: Fixed session titles changing after a reconnect, and new names not reaching VS Code or the Claude apps",
-     "zh": "远程控制：修复了重新连接后会话标题发生变化以及新名称未到达 VS Code 或 Claude 应用程序的问题"
-    },
-    {
-     "type": "other",
-     "en": "Remote Control: Fixed phones and the web not telling you when a safeguard switched the conversation to another model",
-     "zh": "远程控制：固定电话和网络不会告诉您安全人员何时将对话切换到另一个模式"
-    },
-    {
-     "type": "other",
-     "en": "Windows: Fixed commands that Claude runs continuing after you quit the app, and background commands after you rewind",
-     "zh": "Windows：修复了退出应用程序后克劳德继续运行的命令以及倒回后的后台命令"
-    },
-    {
-     "type": "other",
-     "en": "Windows: Fixed folders that you trusted in VS Code being asked about again in a terminal, and the other way round",
-     "zh": "Windows：修复了您在 VS Code 中信任的文件夹在终端中再次被询问的问题，反之亦然"
-    },
-    {
-     "type": "other",
-     "en": "Gateway: Changed the gateway to start with a warning, instead of not starting, when a `desktop` setting is one that Claude Desktop has removed",
-     "zh": "网关：当克劳德桌面已删除“桌面”设置时，将网关更改为以警告启动，而不是不启动"
-    },
-    {
-     "type": "other",
-     "en": "Windows: Changed Bash to refuse most commands whose backslashes a `PreToolUse` hook doubled. Remove such a hook: since 2.1.340 it isn't needed, and it can make `rm` delete the wrong files",
-     "zh": "Windows：更改 Bash 以拒绝大多数反斜杠`PreToolUse`挂钩加倍的命令。删除这样的钩子：从 2.1.340 开始就不需要了，它会让 `rm` 删除错误的文件"
-    },
-    {
-     "type": "other",
-     "en": "Windows: Changed Bash commands to ask before they write, move or delete shortcuts (`.lnk`) and system files",
-     "zh": "Windows：更改了 Bash 命令，以便在写入、移动或删除快捷方式 (`.lnk`) 和系统文件之前进行询问"
-    },
-    {
-     "type": "other",
-     "en": "Self-hosted runner: Added `--health-host 127.0.0.1`, a `/readyz` page on the orchestrator, and metrics for refused model requests and for how sessions are released",
-     "zh": "自托管运行器：添加了`--health-host 127.0.0.1`、编排器上的`/readyz`页面，以及拒绝模型请求和会话释放方式的指标"
-    },
-    {
-     "type": "other",
-     "en": "Self-hosted runner: Added startup warnings for hooks that can't run and host config that can't be read",
-     "zh": "自托管运行器：添加了针对无法运行的挂钩和无法读取的主机配置的启动警告"
-    },
-    {
-     "type": "other",
-     "en": "Self-hosted runner: Fixed sessions failing to start when Anthropic's API asked the runner to wait, when their tool lists were very long, and after some failed or leftover git fetches",
-     "zh": "自托管运行器：修复了当 Anthropic 的 API 要求运行器等待、工具列表很长以及一些失败或剩余的 git 获取之后会话无法启动的问题"
-    },
-    {
-     "type": "other",
-     "en": "Self-hosted runner: Fixed all sessions ending when the runner ran out of open files, and sessions left running after the runner had an internal error",
-     "zh": "自托管运行器：修复了运行器用完打开文件时结束的所有会话，以及运行器出现内部错误后继续运行的会话"
-    },
-    {
-     "type": "other",
-     "en": "Self-hosted runner: Fixed sessions' worktrees being deleted when the server or a proxy refused the session, and sessions picking up another conversation",
-     "zh": "自托管运行器：修复了当服务器或代理拒绝会话并且会话拾取另一个对话时会话的工作树被删除的问题"
-    },
-    {
-     "type": "other",
-     "en": "Self-hosted runner: Fixed the runner not exiting while a program that a post-session hook started still runs, and ignoring time limits and shutdowns when a hook prints without end",
-     "zh": "自托管运行器：修复了当会话后挂钩启动的程序仍在运行时运行器不退出的问题，以及当挂钩无结束打印时忽略时间限制和关闭的问题"
-    },
-    {
-     "type": "other",
-     "en": "Self-hosted runner: Changed the git commands that start a session; a `git` wrapper must allow new ones, such as `symbolic-ref`, `for-each-ref`, `version` and fetches into `refs/worktree/`",
-     "zh": "自托管运行器：更改了启动会话的 git 命令； `git` 包装器必须允许新的，例如 `symbolic-ref`、`for-each-ref`、`version` 并提取到 `refs/worktree/`"
-    },
-    {
-     "type": "other",
-     "en": "Self-hosted runner: Changed how sessions with very long tool lists start: a wrapper script must pass on `--session-args-file`, `--sdk-url` and `CLAUDE_CONFIG_DIR`, and start this version or newer",
-     "zh": "自托管运行器：更改了具有很长工具列表的会话的启动方式：包装器脚本必须传递`--session-args-file`、`--sdk-url`和`CLAUDE_CONFIG_DIR`，并启动此版本或更高版本"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed text in the message box being lost when a session reopens after a window reload, or when the Claude tab moves to another window",
-     "zh": "[VSCode] 修复了窗口重新加载后重新打开会话或 Claude 选项卡移至另一个窗口时消息框中文本丢失的问题"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed chats and session history going missing when the open folder is the top of a Windows network share",
-     "zh": "[VSCode] 修复了当打开的文件夹位于 Windows 网络共享顶部时聊天和会话历史记录丢失的问题"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed chats not starting on Amazon Bedrock when the AWS sign-in takes longer than a minute; its link and code now show while you wait",
-     "zh": "[VSCode] 修复了当 AWS 登录时间超过一分钟时聊天无法在 Amazon Bedrock 上启动的问题；现在在您等待时会显示其链接和代码"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed pasted text over 50,000 characters being refused: up to about 150 KB is now attached",
-     "zh": "[VSCode] 修复了超过 50,000 个字符的粘贴文本被拒绝的问题：现在附加最多约 150 KB"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed \"Something went wrong\" errors when another extension or a page translator changes the chat's text",
-     "zh": "[VSCode] 修复了当另一个扩展程序或页面翻译器更改聊天文本时出现“出现问题”的错误"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed new sessions starting at Extra high effort after you moved the effort slider up to Max",
-     "zh": "[VSCode] 修复了将努力滑块移至最大后以超高努力开始的新会话"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed `@terminal` mentions sending another terminal's output, or none",
-     "zh": "[VSCode] 修复了 `@terminal` 提到发送另一个终端的输出，或者没有"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed links that open Claude Code cutting off or garbling their prompt",
-     "zh": "[VSCode] 修复了打开 Claude Code 的链接会切断或乱码其提示"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed Claude in the terminal not knowing which file is open until you click in it",
-     "zh": "[VSCode] 修复了终端中的 Claude 在单击文件之前不知道打开了哪个文件的问题"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Fixed Claude continuing to run after you archive an idle chat from Session history",
-     "zh": "[VSCode] 修复了从会话历史记录中归档空闲聊天后 Claude 继续运行的问题"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Improved the speed of long chats, and of session history with many sessions",
-     "zh": "[VSCode] 提高了长聊天以及许多会话的会话历史记录的速度"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Changed permission prompts and questions to leave the keyboard in the message box, so you can keep typing when one appears",
-     "zh": "[VSCode] 更改了权限提示和问题，将键盘保留在消息框中，这样您就可以在出现时继续输入"
-    },
-    {
-     "type": "other",
-     "en": "[VSCode] Changed chats to start only in folders that you trust, including your home folder",
-     "zh": "[VSCode] 将聊天更改为仅在您信任的文件夹中启动，包括您的主文件夹"
-    },
-    {
-     "type": "other",
-     "en": "[Claude Code on the web] Added automatic resuming of subagents after a cloud session restarts; you can still answer their permission prompts",
-     "zh": "[网页上的 Claude 代码] 添加了云会话重新启动后自动恢复子代理的功能；您仍然可以回答他们的权限提示"
-    },
-    {
-     "type": "other",
-     "en": "[Claude Code on the web] Fixed recurring scheduled tasks sometimes being skipped when their session couldn't start, and showing as finished while subagents were still working",
-     "zh": "[网络上的克劳德代码] 修复了当会话无法启动时有时会跳过重复的计划任务，并在子代理仍在工作时显示为已完成的问题"
-    },
-    {
-     "type": "other",
-     "en": "[Claude Code on the web] Fixed the working indicator and Stop button disappearing after you set a goal with `/goal`",
-     "zh": "[网络上的克劳德代码]修复了使用`/goal`设置目标后工作指示器和停止按钮消失的问题"
-    },
-    {
-     "type": "other",
-     "en": "[Claude Code on the web] Improved the error when a session can't start in a self-hosted environment: it can now say that the repository couldn't be prepared or the branch or tag couldn't be found",
-     "zh": "[网络上的克劳德代码] 改进了会话无法在自托管环境中启动时的错误：现在可以说无法准备存储库或找不到分支或标签"
-    },
-    {
-     "type": "other",
-     "en": "[Remote Control] Added \"Compare against\" to a session's Changes pane at claude.ai/code, to compare its pushed commits with another GitHub branch",
-     "zh": "[远程控制] 在 claude.ai/code 会话的更改窗格中添加了“比较”，以将其推送的提交与另一个 GitHub 分支进行比较"
-    },
-    {
-     "type": "other",
-     "en": "[Remote Control] Improved choosing where a new session starts at claude.ai/code: you now pick a computer first, then one of its folders",
-     "zh": "[远程控制] 改进了在 claude.ai/code 上选择新会话开始位置的功能：现在您首先选择一台计算机，然后选择其中一个文件夹"
-    },
-    {
-     "type": "other",
-     "en": "[Claude Tag] Added a read-only level for github.com repositories in admin settings, so Claude can read a repository from Slack but can't push or comment",
-     "zh": "[Claude Tag] 在管理设置中为 github.com 存储库添加了只读级别，因此 Claude 可以从 Slack 读取存储库，但无法推送或评论"
-    },
-    {
-     "type": "other",
-     "en": "[Code Review] Fixed placeholder names in angle brackets, such as an ID in a URL path, sometimes missing from review comments on GitHub",
-     "zh": "[代码审查] 修复了尖括号中的占位符名称，例如 URL 路径中的 ID，有时会在 GitHub 上的审查评论中丢失"
     }
    ]
   }
