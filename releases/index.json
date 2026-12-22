@@ -1,8 +1,18 @@
 {
- "generated": "2026-12-22T07:06:10Z",
+ "generated": "2026-12-22T21:42:56Z",
  "note": "Source: Anthropic's official CHANGELOG.md (https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) and npm publish times, synced daily. Original text © Anthropic. Dates and times are UTC. Curated by @ Xiaoyu Gao: https://github.com/gaoxiaoyu1228/claude-code-changelog-calendar",
- "latest": "2.1.355",
+ "latest": "2.1.356",
  "releases": [
+  {
+   "version": "2.1.356",
+   "date": "2026-12-22",
+   "published": "2026-12-22T18:39:24.378Z",
+   "url": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.356",
+   "counts": {
+    "fixed": 1
+   },
+   "json": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/releases/2.1.356.json"
+  },
   {
    "version": "2.1.355",
    "date": "2026-12-22",
@@ -376,19 +386,6 @@
     "new": 1
    },
    "json": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/releases/2.1.322.json"
-  },
-  {
-   "version": "2.1.321",
-   "date": "2026-11-09",
-   "published": "2026-11-09T19:02:47.641Z",
-   "url": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.321",
-   "counts": {
-    "new": 2,
-    "improved": 35,
-    "fixed": 71,
-    "other": 10
-   },
-   "json": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/releases/2.1.321.json"
   }
  ],
  "full_history": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/data/all.json"

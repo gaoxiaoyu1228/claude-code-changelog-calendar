@@ -1,4 +1,5 @@
 ﻿date,version,type,en,zh
+2026-12-22,2.1.356,fixed,Bug fixes and reliability improvements,错误修复和可靠性改进
 2026-12-22,2.1.355,fixed,Bug fixes and reliability improvements,错误修复和可靠性改进
 2026-12-21,2.1.354,new,"Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",添加了 Claude Opus 5.6 (`claude-opus-5-6`)，现在是大多数计划和提供商的默认 Opus 模型 — 100 万上下文，每个 Mtok 4 美元/20 美元
 2026-12-21,2.1.354,new,"Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",添加了 Claude Sonnet 5.6 (`claude-sonnet-5-6`)，现在是大多数计划和提供商的默认 Sonnet 模型 — 100 万上下文，每个 Mtok 2 美元/10 美元
