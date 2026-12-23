@@ -1,0 +1,16 @@
+{
+ "version": "2.1.357",
+ "date": "2026-12-23",
+ "published": "2026-12-23T02:55:03.622Z",
+ "url": "https://gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.357",
+ "counts": {
+  "fixed": 1
+ },
+ "entries": [
+  {
+   "type": "fixed",
+   "en": "Bug fixes and reliability improvements",
+   "zh": "错误修复和可靠性改进"
+  }
+ ]
+}
