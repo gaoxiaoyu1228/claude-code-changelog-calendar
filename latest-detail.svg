@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="972" viewBox="0 0 960 972" role="img" aria-label="Claude Code v2.1.357" font-family="-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="972" viewBox="0 0 960 972" role="img" aria-label="Claude Code v2.1.358" font-family="-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
 <rect x=".5" y=".5" width="959" height="971" rx="12" fill="#fff" stroke="#e4e2dc"/>
 <text x="20" y="30" font-size="13" fill="#6b6a66">Claude Code latest</text>
-<text x="20" y="64" font-size="30" font-weight="600" fill="#c96442">v2.1.357</text>
-<text x="20" y="88" font-size="13" fill="#1f1f1f">2026-12-23 · 02:55 UTC</text>
+<text x="20" y="64" font-size="30" font-weight="600" fill="#c96442">v2.1.358</text>
+<text x="20" y="88" font-size="13" fill="#1f1f1f">2026-12-24 · 03:45 UTC</text>
 <text x="20" y="128" font-size="15" font-weight="600" fill="#1f1f1f">December 2026</text>
 <text x="83.1" y="155" font-size="12" fill="#6b6a66" text-anchor="middle">Sun</text>
 <text x="215.4" y="155" font-size="12" fill="#6b6a66" text-anchor="middle">Mon</text>
@@ -228,15 +228,19 @@
 <text x="291.6" y="709" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.355</tspan></text>
 <rect x="301.6" y="714" width="44.6" height="15" rx="4" fill="#f6e1ad"/>
 <text x="305.6" y="725" font-size="10" fill="#8a5a00">Fixed 1</text>
-<rect x="417.9" y="638" width="124.3" height="133" rx="10" fill="#f3e3dc" stroke="#c96442" stroke-width="2"/>
+<rect x="417.4" y="637.5" width="125.3" height="134.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="423.9" y="659" font-size="13" fill="#1f1f1f" font-weight="600">23</text>
-<text x="445.4" y="658" font-size="10" font-weight="700" letter-spacing=".6" fill="#c96442">NEW</text>
 <rect x="517.8" y="644" width="18.4" height="18" rx="9" fill="#c96442"/><text x="527.0" y="657" font-size="11" fill="#fff" text-anchor="middle">1</text>
 <text x="423.9" y="677" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.357</tspan></text>
 <rect x="433.9" y="682" width="44.6" height="15" rx="4" fill="#f6e1ad"/>
 <text x="437.9" y="693" font-size="10" fill="#8a5a00">Fixed 1</text>
-<rect x="549.6" y="637.5" width="125.3" height="134.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
-<text x="556.1" y="659" font-size="13" fill="#6b6a66">24</text>
+<rect x="550.1" y="638" width="124.3" height="133" rx="10" fill="#f3e3dc" stroke="#c96442" stroke-width="2"/>
+<text x="556.1" y="659" font-size="13" fill="#1f1f1f" font-weight="600">24</text>
+<text x="577.7" y="658" font-size="10" font-weight="700" letter-spacing=".6" fill="#c96442">NEW</text>
+<rect x="650.0" y="644" width="18.4" height="18" rx="9" fill="#c96442"/><text x="659.2" y="657" font-size="11" fill="#fff" text-anchor="middle">1</text>
+<text x="556.1" y="677" font-size="11"><tspan fill="#c96442">• </tspan><tspan fill="#c96442" font-weight="600">v2.1.358</tspan></text>
+<rect x="566.1" y="682" width="44.6" height="15" rx="4" fill="#e2e0da"/>
+<text x="570.1" y="693" font-size="10" fill="#5f5e5a">Other 1</text>
 <rect x="681.9" y="637.5" width="125.3" height="134.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="688.4" y="659" font-size="13" fill="#6b6a66">25</text>
 <rect x="814.2" y="637.5" width="125.3" height="134.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
@@ -251,8 +255,8 @@
 <text x="423.9" y="800" font-size="13" fill="#6b6a66">30</text>
 <rect x="549.6" y="778.5" width="125.3" height="71.0" rx="10" fill="#fff" stroke="#e4e2dc" stroke-width="1.0"/>
 <text x="556.1" y="800" font-size="13" fill="#6b6a66">31</text>
-<rect x="20" y="872" width="60" height="22" rx="5" fill="#f6e1ad"/><text x="28" y="887" font-size="12" fill="#8a5a00">Fixed 1</text>
-<text x="28" y="914" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="914" font-size="12.5" fill="#1f1f1f">Bug fixes and reliability improvements</text>
+<rect x="20" y="872" width="60" height="22" rx="5" fill="#e2e0da"/><text x="28" y="887" font-size="12" fill="#5f5e5a">Other 1</text>
+<text x="28" y="914" font-size="12.5" fill="#6b6a66">·</text><text x="38" y="914" font-size="12.5" fill="#1f1f1f">Windows: Improved auto mode to check an <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">rm</tspan> in Git Bash whose target isn't written out, such as <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#c96442">cd out &amp;&amp; rm -rf *</tspan>, instead of asking or refusing</text>
 <line x1="20" x2="940" y1="936" y2="936" stroke="#e4e2dc"/>
-<text x="20" y="956" font-size="11" fill="#6b6a66">All 1 entries → gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.357</text>
+<text x="20" y="956" font-size="11" fill="#6b6a66">All 1 entries → gaoxiaoyu1228.github.io/claude-code-changelog-calendar/#v2.1.358</text>
 </svg>
